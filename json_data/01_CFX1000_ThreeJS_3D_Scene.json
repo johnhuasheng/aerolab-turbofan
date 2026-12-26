@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "version": 4.5,
+    "type": "Object",
+    "generator": "AEROLAB_CFX1000_ThreeJS_Scene_Exporter",
+    "description": "CF-X1000 High-Bypass Turbofan 3D Parametric Cutaway Assembly — Directly importable in Three.js Editor (https://threejs.org/editor -> File -> Import) or via new THREE.ObjectLoader().parse(json)",
+    "unit": "engine_units (1.0 = 500 mm, Fan Outer Diameter = 4.32 units = 2160 mm)"
+  },
+  "geometries": [
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000001",
+      "type": "LatheGeometry",
+      "name": "SpinnerConeGeo",
+      "segments": 64,
+      "phiStart": 0,
+      "phiLength": 6.2831853,
+      "points": [
+        { "x": 0.002, "y": -4.02 },
+        { "x": 0.215, "y": -3.88 },
+        { "x": 0.355, "y": -3.72 },
+        { "x": 0.462, "y": -3.52 },
+        { "x": 0.538, "y": -3.30 },
+        { "x": 0.590, "y": -3.08 },
+        { "x": 0.140, "y": -3.08 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000002",
+      "type": "LatheGeometry",
+      "name": "FanHubDiskGeo",
+      "segments": 56,
+      "phiStart": 0,
+      "phiLength": 6.2831853,
+      "points": [
+        { "x": 0.150, "y": -3.14 },
+        { "x": 0.595, "y": -3.14 },
+        { "x": 0.605, "y": -2.82 },
+        { "x": 0.500, "y": -2.82 },
+        { "x": 0.480, "y": -2.55 },
+        { "x": 0.150, "y": -2.55 },
+        { "x": 0.150, "y": -3.14 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000003",
+      "type": "BoxGeometry",
+      "name": "WideChordFanBladeGeo",
+      "width": 0.58,
+      "height": 1.56,
+      "depth": 0.048,
+      "widthSegments": 2,
+      "heightSegments": 8,
+      "depthSegments": 1
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000004",
+      "type": "LatheGeometry",
+      "name": "OuterNacelleCutawayGeo",
+      "segments": 64,
+      "phiStart": 2.0071286,
+      "phiLength": 4.2760567,
+      "points": [
+        { "x": 2.06, "y": -3.95 },
+        { "x": 2.19, "y": -3.95 },
+        { "x": 2.37, "y": -3.35 },
+        { "x": 2.41, "y": -1.80 },
+        { "x": 2.33, "y": 0.80 },
+        { "x": 2.09, "y": 3.40 },
+        { "x": 1.73, "y": 5.38 },
+        { "x": 1.62, "y": 5.38 },
+        { "x": 1.98, "y": 3.40 },
+        { "x": 2.22, "y": 0.80 },
+        { "x": 2.30, "y": -1.80 },
+        { "x": 2.26, "y": -3.35 },
+        { "x": 2.06, "y": -3.95 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000005",
+      "type": "LatheGeometry",
+      "name": "CoreCasingCutawayGeo",
+      "segments": 64,
+      "phiStart": 2.0071286,
+      "phiLength": 4.2760567,
+      "points": [
+        { "x": 0.96, "y": -2.50 },
+        { "x": 1.03, "y": -2.15 },
+        { "x": 1.04, "y": -0.65 },
+        { "x": 0.69, "y": 1.68 },
+        { "x": 0.92, "y": 2.02 },
+        { "x": 0.92, "y": 2.98 },
+        { "x": 0.78, "y": 3.18 },
+        { "x": 0.86, "y": 3.95 },
+        { "x": 1.12, "y": 5.85 },
+        { "x": 0.82, "y": 7.18 },
+        { "x": 0.76, "y": 7.18 },
+        { "x": 1.06, "y": 5.85 },
+        { "x": 0.80, "y": 3.95 },
+        { "x": 0.72, "y": 3.18 },
+        { "x": 0.86, "y": 2.98 },
+        { "x": 0.86, "y": 2.02 },
+        { "x": 0.63, "y": 1.68 },
+        { "x": 0.98, "y": -0.65 },
+        { "x": 0.96, "y": -2.50 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000006",
+      "type": "CylinderGeometry",
+      "name": "LPShaftGeo",
+      "radiusTop": 0.145,
+      "radiusBottom": 0.145,
+      "height": 9.28,
+      "radialSegments": 48,
+      "heightSegments": 1,
+      "openEnded": false
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000007",
+      "type": "LatheGeometry",
+      "name": "HPShaftHollowGeo",
+      "segments": 48,
+      "phiStart": 0,
+      "phiLength": 6.2831853,
+      "points": [
+        { "x": 0.195, "y": -0.96 },
+        { "x": 0.275, "y": -0.96 },
+        { "x": 0.305, "y": 2.50 },
+        { "x": 0.275, "y": 4.02 },
+        { "x": 0.195, "y": 4.02 },
+        { "x": 0.195, "y": -0.96 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000008",
+      "type": "LatheGeometry",
+      "name": "AnnularCombustorLinerGeo",
+      "segments": 56,
+      "phiStart": 2.0071286,
+      "phiLength": 4.2760567,
+      "points": [
+        { "x": 0.53, "y": 2.02 },
+        { "x": 0.80, "y": 2.02 },
+        { "x": 0.81, "y": 2.38 },
+        { "x": 0.72, "y": 3.06 },
+        { "x": 0.49, "y": 3.06 },
+        { "x": 0.49, "y": 2.98 },
+        { "x": 0.69, "y": 2.98 },
+        { "x": 0.77, "y": 2.38 },
+        { "x": 0.76, "y": 2.08 },
+        { "x": 0.53, "y": 2.08 },
+        { "x": 0.53, "y": 2.02 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000009",
+      "type": "TorusGeometry",
+      "name": "FuelManifoldRingGeo",
+      "radius": 0.96,
+      "tube": 0.024,
+      "radialSegments": 16,
+      "tubularSegments": 72,
+      "arc": 6.2831853
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000010",
+      "type": "CylinderGeometry",
+      "name": "CompressorStageDiskGeo",
+      "radiusTop": 0.56,
+      "radiusBottom": 0.56,
+      "height": 0.14,
+      "radialSegments": 48,
+      "heightSegments": 1,
+      "openEnded": false
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000011",
+      "type": "CylinderGeometry",
+      "name": "TurbineStageDiskGeo",
+      "radiusTop": 0.64,
+      "radiusBottom": 0.64,
+      "height": 0.16,
+      "radialSegments": 48,
+      "heightSegments": 1,
+      "openEnded": false
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000012",
+      "type": "LatheGeometry",
+      "name": "ExhaustTailPlugGeo",
+      "segments": 56,
+      "phiStart": 0,
+      "phiLength": 6.2831853,
+      "points": [
+        { "x": 0.08, "y": 6.18 },
+        { "x": 0.59, "y": 6.18 },
+        { "x": 0.54, "y": 6.65 },
+        { "x": 0.43, "y": 7.15 },
+        { "x": 0.27, "y": 7.75 },
+        { "x": 0.03, "y": 8.38 },
+        { "x": 0.00, "y": 8.38 }
+      ]
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000013",
+      "type": "BoxGeometry",
+      "name": "WingPylonGeo",
+      "width": 4.60,
+      "height": 0.95,
+      "depth": 0.26
+    },
+    {
+      "uuid": "10000000-cf10-4000-8000-000000000014",
+      "type": "CylinderGeometry",
+      "name": "AGBGearboxPodGeo",
+      "radiusTop": 0.22,
+      "radiusBottom": 0.22,
+      "height": 1.35,
+      "radialSegments": 32,
+      "heightSegments": 1,
+      "openEnded": false
+    }
+  ],
+  "materials": [
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000001",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_Spinner_Graphite",
+      "color": 2304558,
+      "roughness": 0.28,
+      "metalness": 0.35
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000002",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_CarbonTi_Blade",
+      "color": 3885384,
+      "roughness": 0.24,
+      "metalness": 0.78
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000003",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_Titanium_Alloy",
+      "color": 11188424,
+      "roughness": 0.23,
+      "metalness": 0.88,
+      "side": 2
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000004",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_Nacelle_Pearl",
+      "color": 13424610,
+      "roughness": 0.22,
+      "metalness": 0.35,
+      "side": 2
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000005",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_HPC_Inconel",
+      "color": 5081772,
+      "roughness": 0.29,
+      "metalness": 0.86,
+      "side": 2
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000006",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_Combustor_Haynes188",
+      "color": 13927498,
+      "emissive": 16728064,
+      "emissiveIntensity": 0.18,
+      "roughness": 0.36,
+      "metalness": 0.76,
+      "side": 2
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000007",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_Turbine_CMSX4",
+      "color": 11570029,
+      "roughness": 0.27,
+      "metalness": 0.89
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000008",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_Shaft_300M_Brass",
+      "color": 14332496,
+      "roughness": 0.21,
+      "metalness": 0.92
+    },
+    {
+      "uuid": "20000000-cf10-4000-8000-000000000009",
+      "type": "MeshStandardMaterial",
+      "name": "Mat_FuelManifold_Red",
+      "color": 13120040,
+      "roughness": 0.28,
+      "metalness": 0.72
+    }
+  ],
+  "object": {
+    "uuid": "30000000-cf10-4000-8000-000000000000",
+    "type": "Group",
+    "name": "AEROLAB_CFX1000_Turbofan_Assembly",
+    "layers": 1,
+    "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1],
+    "children": [
+      {
+        "uuid": "30000000-cf10-4000-8000-000000000100",
+        "type": "Group",
+        "name": "Axially_Aligned_Revolute_Subsystems",
+        "layers": 1,
+        "matrix": [0,-1,0,0, 1,0,0,0, 0,0,1,0, 0,0,0,1],
+        "children": [
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000101",
+            "type": "Mesh",
+            "name": "MOD01_Intake_Spinner_Cone",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000001",
+            "material": "20000000-cf10-4000-8000-000000000001",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000102",
+            "type": "Mesh",
+            "name": "MOD01_Titanium_Fan_Hub_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000002",
+            "material": "20000000-cf10-4000-8000-000000000003",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000103",
+            "type": "Mesh",
+            "name": "MOD09_Aerodynamic_Nacelle_Cutaway",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000004",
+            "material": "20000000-cf10-4000-8000-000000000004",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000104",
+            "type": "Mesh",
+            "name": "MOD09_Core_Engine_Casing_Cutaway",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000005",
+            "material": "20000000-cf10-4000-8000-000000000003",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000105",
+            "type": "Mesh",
+            "name": "MOD07_Low_Pressure_Main_Shaft_N1",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000006",
+            "material": "20000000-cf10-4000-8000-000000000008",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,1.46,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000106",
+            "type": "Mesh",
+            "name": "MOD07_High_Pressure_Hollow_Shaft_N2",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000007",
+            "material": "20000000-cf10-4000-8000-000000000003",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000107",
+            "type": "Mesh",
+            "name": "MOD04_Annular_Combustor_Flame_Liner",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000008",
+            "material": "20000000-cf10-4000-8000-000000000006",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000108",
+            "type": "Mesh",
+            "name": "MOD02_LPC_Stage1_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000010",
+            "material": "20000000-cf10-4000-8000-000000000005",
+            "matrix": [1.35,0,0,0, 0,1,0,0, 0,0,1.35,0, 0,-1.62,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000109",
+            "type": "Mesh",
+            "name": "MOD02_LPC_Stage3_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000010",
+            "material": "20000000-cf10-4000-8000-000000000005",
+            "matrix": [1.30,0,0,0, 0,1,0,0, 0,0,1.30,0, 0,-0.90,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000110",
+            "type": "Mesh",
+            "name": "MOD03_HPC_Stage1_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000010",
+            "material": "20000000-cf10-4000-8000-000000000005",
+            "matrix": [1.22,0,0,0, 0,1,0,0, 0,0,1.22,0, 0,-0.52,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000111",
+            "type": "Mesh",
+            "name": "MOD03_HPC_Stage3_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000010",
+            "material": "20000000-cf10-4000-8000-000000000005",
+            "matrix": [1.10,0,0,0, 0,1,0,0, 0,0,1.10,0, 0,0.20,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000112",
+            "type": "Mesh",
+            "name": "MOD03_HPC_Stage6_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000010",
+            "material": "20000000-cf10-4000-8000-000000000005",
+            "matrix": [0.98,0,0,0, 0,1,0,0, 0,0,0.98,0, 0,1.28,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000113",
+            "type": "Mesh",
+            "name": "MOD05_HPT_Stage1_SingleCrystal_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000011",
+            "material": "20000000-cf10-4000-8000-000000000007",
+            "matrix": [1.05,0,0,0, 0,1,0,0, 0,0,1.05,0, 0,3.39,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000114",
+            "type": "Mesh",
+            "name": "MOD05_HPT_Stage2_SingleCrystal_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000011",
+            "material": "20000000-cf10-4000-8000-000000000007",
+            "matrix": [1.14,0,0,0, 0,1,0,0, 0,0,1.14,0, 0,3.87,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000115",
+            "type": "Mesh",
+            "name": "MOD06_LPT_Stage2_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000011",
+            "material": "20000000-cf10-4000-8000-000000000003",
+            "matrix": [1.28,0,0,0, 0,1,0,0, 0,0,1.28,0, 0,4.82,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000116",
+            "type": "Mesh",
+            "name": "MOD06_LPT_Stage4_Rotor_Disk",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000011",
+            "material": "20000000-cf10-4000-8000-000000000003",
+            "matrix": [1.46,0,0,0, 0,1,0,0, 0,0,1.46,0, 0,5.74,0,1]
+          },
+          {
+            "uuid": "30000000-cf10-4000-8000-000000000117",
+            "type": "Mesh",
+            "name": "MOD08_Exhaust_Center_Tail_Plug",
+            "layers": 1,
+            "geometry": "10000000-cf10-4000-8000-000000000012",
+            "material": "20000000-cf10-4000-8000-000000000003",
+            "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1]
+          }
+        ]
+      },
+      {
+        "uuid": "30000000-cf10-4000-8000-000000000200",
+        "type": "Group",
+        "name": "MOD01_22x_CarbonTi_Fan_Rotor_Blades",
+        "layers": 1,
+        "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, -2.98,0,0,1],
+        "children": [
+          { "uuid": "30000000-cf10-4000-8000-000000000201", "type": "Mesh", "name": "FanBlade_01", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,0,0.58,0, 0,1,0,0, -0.58,0,0.81,0, 0,1.38,0,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000202", "type": "Mesh", "name": "FanBlade_02", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,0.31,0.50,0, 0,0.85,0.52,0, -0.58,-0.42,0.69,0, 0,1.17,0.72,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000203", "type": "Mesh", "name": "FanBlade_03", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,0.52,0.26,0, 0,0.45,0.89,0, -0.58,-0.72,0.36,0, 0,0.62,1.23,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000204", "type": "Mesh", "name": "FanBlade_04", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,0.58,-0.07,0, 0,-0.12,0.99,0, -0.58,-0.80,-0.10,0, 0,-0.17,1.37,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000205", "type": "Mesh", "name": "FanBlade_05", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,0.44,-0.38,0, 0,-0.65,0.76,0, -0.58,-0.61,-0.53,0, 0,-0.90,1.05,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000206", "type": "Mesh", "name": "FanBlade_06", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,0.14,-0.56,0, 0,-0.97,0.24,0, -0.58,-0.19,-0.79,0, 0,-1.34,0.33,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000207", "type": "Mesh", "name": "FanBlade_07", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,-0.21,-0.54,0, 0,-0.93,-0.35,0, -0.58,0.29,-0.75,0, 0,-1.29,-0.49,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000208", "type": "Mesh", "name": "FanBlade_08", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,-0.48,-0.33,0, 0,-0.57,-0.82,0, -0.58,0.67,-0.46,0, 0,-0.78,-1.14,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000209", "type": "Mesh", "name": "FanBlade_09", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,-0.58,-0.01,0, 0,-0.02,-1.00,0, -0.58,0.81,-0.02,0, 0,-0.03,-1.38,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000210", "type": "Mesh", "name": "FanBlade_10", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,-0.48,0.33,0, 0,0.57,-0.82,0, -0.58,0.67,0.46,0, 0,0.78,-1.14,1] },
+          { "uuid": "30000000-cf10-4000-8000-000000000211", "type": "Mesh", "name": "FanBlade_11", "geometry": "10000000-cf10-4000-8000-000000000003", "material": "20000000-cf10-4000-8000-000000000002", "matrix": [0.81,-0.21,0.54,0, 0,0.93,-0.35,0, -0.58,0.29,0.75,0, 0,1.29,-0.49,1] }
+        ]
+      },
+      {
+        "uuid": "30000000-cf10-4000-8000-000000000300",
+        "type": "Mesh",
+        "name": "MOD04_Primary_Fuel_Manifold_Torus",
+        "layers": 1,
+        "geometry": "10000000-cf10-4000-8000-000000000009",
+        "material": "20000000-cf10-4000-8000-000000000009",
+        "matrix": [0,0,-1,0, 0,1,0,0, 1,0,0,0, 1.86,0,0,1]
+      },
+      {
+        "uuid": "30000000-cf10-4000-8000-000000000301",
+        "type": "Mesh",
+        "name": "MOD09_Wing_Pylon_Strut",
+        "layers": 1,
+        "geometry": "10000000-cf10-4000-8000-000000000013",
+        "material": "20000000-cf10-4000-8000-000000000004",
+        "matrix": [1,0,0,0, 0,1,0,0, 0,0,1,0, 0.55,2.65,0,1]
+      },
+      {
+        "uuid": "30000000-cf10-4000-8000-000000000302",
+        "type": "Mesh",
+        "name": "MOD10_Accessory_Gearbox_AGB_Pod",
+        "layers": 1,
+        "geometry": "10000000-cf10-4000-8000-000000000014",
+        "material": "20000000-cf10-4000-8000-000000000005",
+        "matrix": [0,1,0,0, 0,0,1,0, 1,0,0,0, -1.05,-1.22,0,1]
+      }
+    ]
+  }
+}

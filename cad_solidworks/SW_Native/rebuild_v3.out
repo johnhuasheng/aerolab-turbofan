@@ -1,0 +1,273 @@
+=== building 239 parts ===
+[000] 风扇防冰整流鼻锥                     leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  223.65 kg  2.9s
+[001] 鼻锥紧固法兰螺栓 #01                 leaves 4/4  bbox err 0.0%  detail-miss 0  merged 3 bodies 1  0.03 kg  6.1s
+[002] 整体钛合金风扇轮盘                    leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  231.94 kg  3.4s
+[003] 风扇前燕尾锁紧压环                    leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  11.20 kg  2.4s
+[004] 风扇盘后增压锥鼓                     leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  76.44 kg  2.4s
+[005] 碳纤钛包边宽弦风扇叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 1  merged 2 bodies 1  6.81 kg  21.2s
+[006] 外涵出口整流导叶 #01                 leaves 3/3  bbox err 0.2%  detail-miss 1  merged 2 bodies 1  4.59 kg  20.2s
+[007] 内外涵分流鼻环 S1                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  35.19 kg  2.6s
+[008] 内外涵分流鼻环 S2                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  16.92 kg  2.5s
+[009] 内外涵分流鼻环 S3                   leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  30.58 kg  2.5s
+[010] 内外涵分流鼻环 S4                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  21.52 kg  2.4s
+[011] 内外涵分流鼻环 S5                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  6.33 kg  2.5s
+[012] 中介机匣承力支板 #01                 leaves 3/3  bbox err 4.0%  detail-miss 1  merged 2 bodies 1  3.57 kg  12.5s
+[013] LPC 进口导叶 #01                 leaves 3/3  bbox err 0.5%  detail-miss 1  merged 2 bodies 1  1.32 kg  14.5s
+[014] LPC 第1级带篦齿转子盘                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  72.68 kg  3.3s
+[015] LPC 第1级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 1  merged 2 bodies 1  1.39 kg  13.0s
+[016] LPC 第1级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 1  merged 2 bodies 1  1.09 kg  15.4s
+[017] LPC 第2级带篦齿转子盘                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  70.70 kg  3.3s
+[018] LPC 第2级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 1  merged 2 bodies 1  1.33 kg  13.4s
+[019] LPC 第2级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 1  merged 2 bodies 1  1.04 kg  14.4s
+[020] LPC 第3级带篦齿转子盘                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  68.75 kg  3.3s
+[021] LPC 第3级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 1  merged 2 bodies 1  1.28 kg  13.0s
+[022] LPC 第3级静子叶片 #01              leaves 3/3  bbox err 0.3%  detail-miss 1  merged 2 bodies 1  1.00 kg  13.1s
+[023] HPC 第1级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  58.21 kg  4.1s
+[024] HPC 第1级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 1  merged 2 bodies 1  0.76 kg  12.5s
+[025] HPC 第1级可变静子叶片 #01            leaves 2/2  bbox err 0.4%  detail-miss 1  merged 1 bodies 1  0.41 kg  11.1s
+[026] VSV 第1级联动钢环                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  5.42 kg  2.4s
+[027] VSV 调节摇臂 S1-01               leaves 3/3  bbox err 0.7%  detail-miss 0  merged 2 bodies 1  0.08 kg  5.1s
+[028] HPC 第2级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  58.43 kg  3.8s
+[029] HPC 第2级转子叶片 #01              leaves 3/3  bbox err 0.9%  detail-miss 1  merged 2 bodies 1  0.66 kg  12.5s
+[030] HPC 第2级可变静子叶片 #01            leaves 2/2  bbox err 0.4%  detail-miss 1  merged 1 bodies 1  0.35 kg  10.8s
+[031] VSV 第2级联动钢环                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  5.14 kg  2.5s
+[032] HPC 第3级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  58.67 kg  3.8s
+[033] HPC 第3级转子叶片 #01              leaves 3/3  bbox err 1.0%  detail-miss 1  merged 2 bodies 1  0.57 kg  12.6s
+[034] HPC 第3级可变静子叶片 #01            leaves 2/2  bbox err 0.4%  detail-miss 1  merged 1 bodies 1  0.30 kg  10.8s
+[035] VSV 第3级联动钢环                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  4.86 kg  2.4s
+[036] HPC 第4级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  58.86 kg  3.8s
+[037] HPC 第4级转子叶片 #01              leaves 3/3  bbox err 1.2%  detail-miss 1  merged 2 bodies 1  0.49 kg  14.1s
+[038] HPC 第4级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 1  merged 2 bodies 1  0.40 kg  13.0s
+[039] HPC 第5级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  59.10 kg  3.8s
+[040] HPC 第5级转子叶片 #01              leaves 3/3  bbox err 1.5%  detail-miss 1  merged 2 bodies 1  0.42 kg  12.6s
+[041] HPC 第5级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 1  merged 2 bodies 1  0.33 kg  13.1s
+[042] HPC 第6级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  50.74 kg  3.8s
+[043] HPC 第6级转子叶片 #01              leaves 3/3  bbox err 1.8%  detail-miss 1  merged 2 bodies 1  0.36 kg  12.6s
+[044] HPC 第6级静子叶片 #01              leaves 3/3  bbox err 0.5%  detail-miss 1  merged 2 bodies 1  0.27 kg  12.9s
+[045] VSV 液压伺服作动筒 #1               leaves 8/8  bbox err 0.0%  detail-miss 0  merged 7 bodies 1  9.52 kg  5.7s
+[046] 燃烧室外环火焰筒 S1                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  51.52 kg  2.6s
+[047] 燃烧室外环火焰筒 S2                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  24.77 kg  2.6s
+[048] 燃烧室外环火焰筒 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  44.78 kg  2.7s
+[049] 燃烧室外环火焰筒 S4                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  31.51 kg  2.6s
+[050] 燃烧室外环火焰筒 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  9.27 kg  2.8s
+[051] 燃烧室内环火焰筒 S1                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  26.77 kg  2.6s
+[052] 燃烧室内环火焰筒 S2                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  12.87 kg  2.7s
+[053] 燃烧室内环火焰筒 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  23.27 kg  2.7s
+[054] 燃烧室内环火焰筒 S4                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  16.37 kg  2.8s
+[055] 燃烧室内环火焰筒 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.82 kg  2.7s
+[056] 火焰筒头部隔热穹顶 S1                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  25.66 kg  2.7s
+[057] 火焰筒头部隔热穹顶 S2                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  12.34 kg  2.7s
+[058] 火焰筒头部隔热穹顶 S3                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  22.30 kg  2.8s
+[059] 火焰筒头部隔热穹顶 S4                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  15.69 kg  2.6s
+[060] 火焰筒头部隔热穹顶 S5                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  4.62 kg  2.7s
+[061] 陶瓷热障隔热瓦 #01                  leaves 1/1  bbox err 1.0%  detail-miss 0  merged 0 bodies 1  0.96 kg  3.0s
+[062] 主油路环形分配总管                    leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  11.22 kg  2.7s
+[063] 副油路环形分配总管                    leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  6.51 kg  2.7s
+[064] 燃烧室头部旋流器 #01                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.20 kg  2.6s
+[065] 高压雾化喷油嘴 #01                  leaves 5/5  bbox err 0.3%  detail-miss 0  merged 4 bodies 1  0.83 kg  7.6s
+[066] 喷油嘴法兰螺栓 #01-1                leaves 4/4  bbox err 0.0%  detail-miss 0  merged 3 bodies 1  0.02 kg  5.9s
+[067] 喷油嘴供油支路 1                    leaves 3/3  bbox err 1.5%  detail-miss 1  merged 2 bodies 1  0.12 kg  5.6s
+[068] 高能电嘴点火器 #1                   leaves 3/3  bbox err 0.3%  detail-miss 0  merged 2 bodies 1  0.65 kg  4.9s
+[069] HPT 第1级导向叶片 #01              leaves 3/3  bbox err 1.3%  detail-miss 1  merged 2 bodies 1  1.61 kg  15.2s
+[070] HPT 第1级粉末合金涡轮盘               leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  96.18 kg  4.0s
+[071] HPT 第1级带冠单晶叶片 #01            leaves 6/6  bbox err 1.5%  detail-miss 1  merged 5 bodies 1  1.31 kg  23.1s
+[072] HPT 第2级导向叶片 #01              leaves 3/3  bbox err 1.1%  detail-miss 1  merged 2 bodies 1  1.60 kg  16.5s
+[073] HPT 第2级粉末合金涡轮盘               leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  88.95 kg  3.6s
+[074] HPT 第2级带冠单晶叶片 #01            leaves 6/6  bbox err 1.4%  detail-miss 1  merged 5 bodies 1  1.36 kg  23.5s
+[075] HPT 盘间穿心螺栓 #01               leaves 4/4  bbox err 0.0%  detail-miss 0  merged 3 bodies 1  0.18 kg  6.4s
+[076] LPT 第1级导向叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 1  merged 2 bodies 1  1.50 kg  14.9s
+[077] LPT 第1级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  92.13 kg  3.6s
+[078] LPT 第1级带冠涡轮叶片 #01            leaves 6/6  bbox err 1.2%  detail-miss 1  merged 5 bodies 1  1.65 kg  22.9s
+[079] LPT 第2级导向叶片 #01              leaves 3/3  bbox err 0.6%  detail-miss 1  merged 2 bodies 1  1.62 kg  15.2s
+[080] LPT 第2级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  96.60 kg  4.1s
+[081] LPT 第2级带冠涡轮叶片 #01            leaves 6/6  bbox err 1.1%  detail-miss 1  merged 5 bodies 1  1.76 kg  22.0s
+[082] LPT 第3级导向叶片 #01              leaves 3/3  bbox err 0.5%  detail-miss 1  merged 2 bodies 1  1.75 kg  17.0s
+[083] LPT 第3级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  101.16 kg  4.0s
+[084] LPT 第3级带冠涡轮叶片 #01            leaves 6/6  bbox err 0.9%  detail-miss 1  merged 5 bodies 1  1.86 kg  22.9s
+[085] LPT 第4级导向叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 1  merged 2 bodies 1  1.87 kg  15.3s
+[086] LPT 第4级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  91.16 kg  4.0s
+[087] LPT 第4级带冠涡轮叶片 #01            leaves 6/6  bbox err 0.9%  detail-miss 1  merged 5 bodies 1  1.97 kg  23.6s
+[088] 涡轮后承力机匣内毂                    leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  300.72 kg  3.4s
+[089] TRF 排气承力支板 #01               leaves 3/3  bbox err 2.9%  detail-miss 1  merged 2 bodies 1  6.88 kg  15.6s
+[090] 贯通式低压转子主轴 (LP Shaft)         leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  578.24 kg  3.2s
+[091] 风扇端 24 齿渐开线花键套               leaves 25/25  bbox err 0.0%  detail-miss 0  merged 24 bodies 1  22.36 kg  35.7s
+[092] 低压涡轮端渐开线花键套                  leaves 25/25  bbox err 0.0%  detail-miss 0  merged 24 bodies 1  32.60 kg  32.7s
+[093] 风扇主轴防松锁紧大圆螺母                 leaves 13/13  bbox err 0.0%  detail-miss 0  merged 12 bodies 1  7.41 kg  18.9s
+[094] 大直径空心高压主轴 (HP Shaft)         leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  685.85 kg  2.7s
+[095] 高压轴 24 齿主动锥齿轮                leaves 25/25  bbox err 0.5%  detail-miss 0  merged 24 bodies 1  8.50 kg  36.1s
+[096] 径向传动上从动锥齿轮                   leaves 21/21  bbox err 0.3%  detail-miss 0  merged 20 bodies 1  11.05 kg  29.7s
+[097] 轴承腔四刃迷宫气封环 #1                leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  5.13 kg  2.7s
+[098] 轴承腔四刃迷宫气封环 #2                leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  5.13 kg  2.8s
+[099] 轴承腔四刃迷宫气封环 #3                leaves 1/1  bbox err 0.2%  detail-miss 0  merged 0 bodies 1  8.66 kg  2.7s
+[100] 轴承腔四刃迷宫气封环 #4                leaves 1/1  bbox err 0.2%  detail-miss 0  merged 0 bodies 1  8.66 kg  2.8s
+[101] 轴承腔四刃迷宫气封环 #5                leaves 1/1  bbox err 0.2%  detail-miss 0  merged 0 bodies 1  8.66 kg  2.8s
+[102] 轴承腔四刃迷宫气封环 #6                leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  5.42 kg  3.0s
+[103] 前轴承腔圆锥支承壳 S1                 leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  26.56 kg  2.9s
+[104] 前轴承腔圆锥支承壳 S2                 leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  12.77 kg  2.9s
+[105] 前轴承腔圆锥支承壳 S3                 leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  23.09 kg  3.0s
+[106] 前轴承腔圆锥支承壳 S4                 leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  16.24 kg  2.7s
+[107] 前轴承腔圆锥支承壳 S5                 leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  4.78 kg  2.9s
+[108] 高压前轴承支承座锥 S1                 leaves 1/1  bbox err 0.4%  detail-miss 0  merged 0 bodies 1  13.01 kg  2.7s
+[109] 高压前轴承支承座锥 S2                 leaves 1/1  bbox err 0.7%  detail-miss 0  merged 0 bodies 1  6.25 kg  2.8s
+[110] 高压前轴承支承座锥 S3                 leaves 1/1  bbox err 0.5%  detail-miss 0  merged 0 bodies 1  11.31 kg  2.8s
+[111] 高压前轴承支承座锥 S4                 leaves 1/1  bbox err 0.6%  detail-miss 0  merged 0 bodies 1  7.96 kg  3.0s
+[112] 高压前轴承支承座锥 S5                 leaves 1/1  bbox err 0.7%  detail-miss 0  merged 0 bodies 1  2.34 kg  2.8s
+[113] #1 风扇主推力球轴承 · 内圈             leaves 1/1  bbox err 0.5%  detail-miss 0  merged 0 bodies 1  4.77 kg  2.8s
+[114] #1 风扇主推力球轴承 · 外圈             leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  19.37 kg  2.8s
+[115] #1 风扇主推力球轴承 · 黄铜实体保持架        leaves 16/16  bbox err 0.0%  detail-miss 0  merged 15 bodies 1  5.14 kg  30.3s
+[116] #1 风扇主推力球轴承 · 钢珠 #01         leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  0.59 kg  2.9s
+[117] #1 风扇主推力球轴承 · 滑油喷射润滑嘴        leaves 2/2  bbox err 0.8%  detail-miss 0  merged 0 bodies 2  0.08 kg  3.8s
+[118] #2 低压前滚柱轴承 · 内圈              leaves 1/1  bbox err 0.5%  detail-miss 0  merged 0 bodies 1  4.77 kg  2.8s
+[119] #2 低压前滚柱轴承 · 外圈              leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  19.37 kg  2.7s
+[120] #2 低压前滚柱轴承 · 黄铜实体保持架         leaves 16/16  bbox err 0.0%  detail-miss 0  merged 15 bodies 1  5.14 kg  30.4s
+[121] #2 低压前滚柱轴承 · 滚子 #01          leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  0.79 kg  2.8s
+[122] #3 高压前推力球轴承 · 内圈             leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  8.18 kg  2.7s
+[123] #3 高压前推力球轴承 · 外圈             leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  26.87 kg  2.6s
+[124] #3 高压前推力球轴承 · 黄铜实体保持架        leaves 16/16  bbox err 0.0%  detail-miss 0  merged 15 bodies 1  7.24 kg  30.5s
+[125] #4 高压后滚柱轴承 · 内圈              leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  8.18 kg  3.0s
+[126] #4 高压后滚柱轴承 · 外圈              leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  26.87 kg  2.9s
+[127] #4 高压后滚柱轴承 · 黄铜实体保持架         leaves 16/16  bbox err 0.0%  detail-miss 0  merged 15 bodies 1  7.24 kg  31.1s
+[128] #5 低压后滚柱轴承 · 内圈              leaves 1/1  bbox err 0.5%  detail-miss 0  merged 0 bodies 1  5.05 kg  3.0s
+[129] #5 低压后滚柱轴承 · 外圈              leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  20.00 kg  2.9s
+[130] #5 低压后滚柱轴承 · 黄铜实体保持架         leaves 16/16  bbox err 0.0%  detail-miss 0  merged 15 bodies 1  5.32 kg  31.5s
+[131] 16瓣波瓣混合器扇段 S1                leaves 1/1  bbox err 1.2%  detail-miss 0  merged 0 bodies 1  25.96 kg  11.2s
+[132] 16瓣波瓣混合器扇段 S2                leaves 1/1  bbox err 1.9%  detail-miss 0  merged 0 bodies 1  12.51 kg  9.1s
+[133] 16瓣波瓣混合器扇段 S3                leaves 1/1  bbox err 0.9%  detail-miss 0  merged 0 bodies 1  22.66 kg  10.2s
+[134] 16瓣波瓣混合器扇段 S4                leaves 1/1  bbox err 1.3%  detail-miss 0  merged 0 bodies 1  15.83 kg  9.2s
+[135] 16瓣波瓣混合器扇段 S5                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  4.72 kg  9.2s
+[136] 核心尾喷管收敛段 S1                  leaves 1/1  bbox err 0.2%  detail-miss 0  merged 0 bodies 1  81.19 kg  2.6s
+[137] 核心尾喷管收敛段 S2                  leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  39.03 kg  2.6s
+[138] 核心尾喷管收敛段 S3                  leaves 1/1  bbox err 0.2%  detail-miss 0  merged 0 bodies 1  70.57 kg  2.7s
+[139] 核心尾喷管收敛段 S4                  leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  49.65 kg  2.6s
+[140] 核心尾喷管收敛段 S5                  leaves 1/1  bbox err 0.3%  detail-miss 0  merged 0 bodies 1  14.61 kg  2.8s
+[141] 核心降噪锯齿瓣 #01                  leaves 1/1  bbox err 5.1%  detail-miss 0  merged 0 bodies 1  1.04 kg  9.1s
+[142] 耐高温中心排气尾锥                    leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  1508.97 kg  2.9s
+[143] 钛铬防冰进气道唇口 S1                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  366.58 kg  2.6s
+[144] 钛铬防冰进气道唇口 S2                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  176.25 kg  2.7s
+[145] 钛铬防冰进气道唇口 S3                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  318.63 kg  2.7s
+[146] 钛铬防冰进气道唇口 S4                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  224.20 kg  2.8s
+[147] 钛铬防冰进气道唇口 S5                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  65.98 kg  2.8s
+[148] 前风扇蜂窝吸音衬层 S1                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  17.25 kg  2.8s
+[149] 前风扇蜂窝吸音衬层 S2                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  8.29 kg  2.8s
+[150] 前风扇蜂窝吸音衬层 S3                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.99 kg  2.8s
+[151] 前风扇蜂窝吸音衬层 S4                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  10.55 kg  2.7s
+[152] 前风扇蜂窝吸音衬层 S5                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  3.10 kg  2.7s
+[153] 前风扇铰链短舱门 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  353.28 kg  3.0s
+[154] 前风扇铰链短舱门 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  169.85 kg  2.9s
+[155] 前风扇铰链短舱门 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  307.07 kg  2.9s
+[156] 前风扇铰链短舱门 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  216.06 kg  2.8s
+[157] 前风扇铰链短舱门 S5                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  63.59 kg  2.9s
+[158] 中前段外涵固定罩 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  186.95 kg  2.8s
+[159] 中前段外涵固定罩 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  89.89 kg  3.0s
+[160] 中前段外涵固定罩 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  162.50 kg  3.1s
+[161] 中前段外涵固定罩 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  114.34 kg  2.8s
+[162] 中前段外涵固定罩 S5                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  33.65 kg  2.9s
+[163] 反推力平移外滑罩 (Translating Cowl) S1 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  615.65 kg  3.0s
+[164] 反推力平移外滑罩 (Translating Cowl) S2 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  296.00 kg  2.8s
+[165] 反推力平移外滑罩 (Translating Cowl) S3 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  535.12 kg  2.8s
+[166] 反推力平移外滑罩 (Translating Cowl) S4 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  376.53 kg  2.7s
+[167] 反推力平移外滑罩 (Translating Cowl) S5 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  110.82 kg  2.9s
+[168] 机务开舱液压撑杆 #1                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  0.94 kg  2.7s
+[169] 反推力导流叶栅框 #01                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.8s
+[170] 反推力导流叶栅框 #02                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.8s
+[171] 反推力导流叶栅框 #03                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.7s
+[172] 反推力导流叶栅框 #04                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.8s
+[173] 反推力导流叶栅框 #05                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.9s
+[174] 反推力导流叶栅框 #06                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.7s
+[175] 反推力导流叶栅框 #07                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  2.7s
+[176] 反推力导流叶栅框 #08                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  14.69 kg  3.0s
+[177] 反推液压作动活塞杆 #1                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  1.75 kg  2.9s
+[178] 反推外涵阻流门 #01                  leaves 4/4  bbox err 0.1%  detail-miss 0  merged 3 bodies 1  9.02 kg  6.9s
+[179] 外涵尾缘锯齿瓣 #01                  leaves 1/1  bbox err 6.7%  detail-miss 0  merged 0 bodies 1  1.30 kg  8.9s
+[180] 低压压气机机匣 S1                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  150.01 kg  3.3s
+[181] 低压压气机机匣 S2                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  72.13 kg  3.0s
+[182] 低压压气机机匣 S3                   leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  130.39 kg  3.1s
+[183] 低压压气机机匣 S4                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  91.75 kg  3.0s
+[184] 低压压气机机匣 S5                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  27.00 kg  2.9s
+[185] 高压压气机前机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  130.53 kg  2.9s
+[186] 高压压气机前机匣 S2                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  62.76 kg  2.9s
+[187] 高压压气机前机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  113.46 kg  2.9s
+[188] 高压压气机前机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  79.83 kg  2.8s
+[189] 高压压气机前机匣 S5                  leaves 1/1  bbox err 0.2%  detail-miss 0  merged 0 bodies 1  23.50 kg  2.9s
+[190] 高压压气机后机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  103.64 kg  3.0s
+[191] 高压压气机后机匣 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  49.83 kg  2.9s
+[192] 高压压气机后机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  90.09 kg  3.0s
+[193] 高压压气机后机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  63.39 kg  2.9s
+[194] 高压压气机后机匣 S5                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  18.66 kg  3.1s
+[195] 燃烧室承压外机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  121.89 kg  3.0s
+[196] 燃烧室承压外机匣 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  58.60 kg  2.8s
+[197] 燃烧室承压外机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  105.95 kg  3.4s
+[198] 燃烧室承压外机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  74.55 kg  3.3s
+[199] 燃烧室承压外机匣 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  21.94 kg  3.1s
+[200] 高压涡轮主动间隙机匣 S1                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  94.17 kg  2.9s
+[201] 高压涡轮主动间隙机匣 S2                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  45.28 kg  2.9s
+[202] 高压涡轮主动间隙机匣 S3                leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  81.85 kg  3.1s
+[203] 高压涡轮主动间隙机匣 S4                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  57.59 kg  2.7s
+[204] 高压涡轮主动间隙机匣 S5                leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  16.95 kg  2.8s
+[205] 低压涡轮锥形机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  223.28 kg  3.0s
+[206] 低压涡轮锥形机匣 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  107.35 kg  3.1s
+[207] 低压涡轮锥形机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  194.08 kg  3.0s
+[208] 低压涡轮锥形机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  136.56 kg  2.9s
+[209] 低压涡轮锥形机匣 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  40.19 kg  2.8s
+[210] 航空发动机翼吊主挂架                   leaves 3/3  bbox err 0.7%  detail-miss 0  merged 2 bodies 1  420.18 kg  6.5s
+[211] 弧形铸铝附件齿轮箱壳体 (AGB)            leaves 18/18  bbox err 0.2%  detail-miss 0  merged 17 bodies 1  191.70 kg  26.7s
+[212] 旋转径向动力传动轴 (RDS)              leaves 20/20  bbox err 0.2%  detail-miss 0  merged 19 bodies 1  8.65 kg  29.3s
+[213] 集成驱动发电机 (IDG)                leaves 12/12  bbox err 0.0%  detail-miss 0  merged 11 bodies 1  64.78 kg  8.8s
+[214] 空气涡轮起动机 (ATS)                leaves 9/9  bbox err 0.0%  detail-miss 0  merged 8 bodies 1  44.15 kg  6.7s
+[215] 高压燃油泵与计量单元 (HMU)             leaves 7/7  bbox err 0.0%  detail-miss 0  merged 6 bodies 1  27.99 kg  5.1s
+[216] 双联滑油供回油泵                     leaves 6/6  bbox err 0.0%  detail-miss 0  merged 5 bodies 1  17.60 kg  5.2s
+[217] 钛合金滑油箱总成                     leaves 5/5  bbox err 0.0%  detail-miss 0  merged 4 bodies 1  49.79 kg  4.8s
+[218] FADEC 双通道全权限数字控制器            leaves 15/15  bbox err 0.0%  detail-miss 0  merged 14 bodies 1  38.62 kg  19.1s
+[219] 五级防冰引气波纹总管                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  30.01 kg  2.6s
+[220] 九级环控高压引气总管                   leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  30.01 kg  2.4s
+[221] 高压燃油输送硬管 #01                 leaves 1/1  bbox err 0.6%  detail-miss 0  merged 0 bodies 1  2.18 kg  2.6s
+[222] 不锈钢双耳管夹 #1                   leaves 3/3  bbox err 0.0%  detail-miss 0  merged 2 bodies 1  0.08 kg  5.8s
+[223] 轴承腔滑油供油管 #02                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.08 kg  2.5s
+[224] VSV 液压控制压力管 #03              leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  6.66 kg  2.4s
+[225] 滑油回油散热管路 #04                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  2.20 kg  2.5s
+[226] FADEC 热电偶传感线束 #05            leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.05 kg  2.5s
+[227] 高压燃油输送硬管 #06                 leaves 1/1  bbox err 0.0%  detail-miss 0  merged 0 bodies 1  6.69 kg  2.3s
+[228] 轴承腔滑油供油管 #07                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  2.18 kg  2.5s
+[229] VSV 液压控制压力管 #08              leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.04 kg  2.2s
+[230] 滑油回油散热管路 #09                 leaves 1/1  bbox err 0.4%  detail-miss 0  merged 0 bodies 1  6.70 kg  2.3s
+[231] FADEC 热电偶传感线束 #10            leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  2.21 kg  2.4s
+[232] 高压燃油输送硬管 #11                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.05 kg  2.3s
+[233] 轴承腔滑油供油管 #12                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  6.73 kg  2.4s
+[234] VSV 液压控制压力管 #13              leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  2.18 kg  2.3s
+[235] 滑油回油散热管路 #14                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  4.08 kg  2.4s
+[236] FADEC 热电偶传感线束 #15            leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  6.66 kg  2.3s
+[237] 高压燃油输送硬管 #16                 leaves 1/1  bbox err 0.1%  detail-miss 0  merged 0 bodies 1  2.20 kg  2.3s
+[238] 法兰六角紧固螺栓 F1-01               leaves 4/4  bbox err 0.0%  detail-miss 0  merged 3 bodies 1  0.08 kg  6.7s
+parts done: 236/239 clean; issues: [12, 141, 179]
+subassembly MOD-01 91 comps, save err 0, 620s
+Traceback (most recent call last):
+  File "C:\Users\HJK\Desktop\项目\涡扇发动机\cad_solidworks\build_sw_web_parts.py", line 968, in main
+    build_assemblies(sw, data)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\HJK\Desktop\项目\涡扇发动机\cad_solidworks\build_sw_web_parts.py", line 918, in build_assemblies
+    comps = add_batch(asm, paths, xf)
+  File "C:\Users\HJK\Desktop\项目\涡扇发动机\cad_solidworks\build_sw_web_parts.py", line 883, in add_batch
+    res = asm.AddComponents3(names, R8(flat), cs)
+  File "C:\Users\HJK\AppData\Local\aerolab_swapi\sw_tlb.py", line 1944, in AddComponents3
+    return self._ApplyTypes_(148, 1, (12, 0), ((12, 1), (12, 1), (12, 1)), 'AddComponents3', None,Names
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    	, Transforms, CoordinateSystemNames)
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HJK\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\client\__init__.py", line 581, in _ApplyTypes_
+    self._oleobj_.InvokeTypes(dispid, 0, wFlags, retType, argTypes, *args),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.com_error: (-2147023174, 'RPC 服务器不可用。', None, None)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HJK\Desktop\项目\涡扇发动机\cad_solidworks\build_sw_web_parts.py", line 975, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\HJK\Desktop\项目\涡扇发动机\cad_solidworks\build_sw_web_parts.py", line 970, in main
+    sw.CommandInProgress = False
+    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HJK\AppData\Local\Programs\Python\Python313\Lib\site-packages\win32com\client\__init__.py", line 600, in __setattr__
+    self._oleobj_.Invoke(*(args + (value,) + defArgs))
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pywintypes.com_error: (-2147023174, 'RPC 服务器不可用。', None, None)

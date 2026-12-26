@@ -1,0 +1,116 @@
+{
+  "schema": "AEROLAB-CFX1000-CFD-FVM-LBM-v2.0",
+  "overview": {
+    "tier2_RealTimeViscousSolver": "2D Lattice Boltzmann Method (D2Q9 BGK) — Viscous Navier-Stokes & Moving-Boundary Thrust Reverser FSI",
+    "tier3_CompressibleShockSolver": "2nd-Order Conservative Finite Volume Method (MUSCL Van-Albada + Roe-HLL Riemann + SSP-RK2)",
+    "tier4_IndustrialVTKAssets": [
+      "cfd_fvm/exhaust_mach_diamonds.vtk",
+      "cfd_fvm/transonic_cascade_shock.vtk",
+      "cfd_fvm/convergence_residuals.csv",
+      "cfd_data/cfx1000_fluent_sample.csv"
+    ]
+  },
+  "d2q9LatticeBoltzmannConfig": {
+    "cascadeMode": {
+      "gridResolution": [220, 100],
+      "latticeSoundSpeed_cs": 0.57735,
+      "inletLatticeSpeed_u0": 0.105,
+      "reynoldsRange": [80, 750],
+      "aoaDegRange": [0, 26],
+      "stallSeparationThresholdDeg": 17.0,
+      "boundaryCondition": "Zou-He velocity inlet + convective outlet + half-way bounce-back airfoil wall"
+    },
+    "meridionalEngineMode": {
+      "gridResolution": [240, 96],
+      "coupledFeatures": [
+        "1:1 CF-X1000 spinner, splitter, bypass duct, core compressor/combustor/turbine walls",
+        "Momentum actuator body-force disk at Fan & HPC stations proportional to N1/N2",
+        "Real-time moving solid blocker door insertion during Thrust Reverser (REV) deployment"
+      ]
+    }
+  },
+  "fvmCaseB_ExhaustMachDiamonds": {
+    "title": "尾喷管欠膨胀超声速射流马赫环 (Axisymmetric Compressible RANS/Euler FVM)",
+    "vtkFile": "cfd_fvm/exhaust_mach_diamonds.vtk",
+    "gridDimensions": { "nx": 168, "nyMirrored": 112, "xDomain_Dnoz": [0.0, 5.6], "rDomain_Dnoz": [-1.35, 1.35] },
+    "boundaryConditions": {
+      "nozzlePressureRatio_NPR": 5.2,
+      "jetExitMach": 1.48,
+      "jetStaticPressureRatio_Pj_Pamb": 1.48,
+      "jetStaticTemp_K": 840.0,
+      "ambientStaticPressure_Pa": 101325.0,
+      "ambientTemp_K": 295.0,
+      "coflowMach": 0.28,
+      "gammaGas": 1.36
+    },
+    "shockCellSummary": {
+      "capturedMachDiamonds": 4,
+      "centerlineMachMin": 1.3715,
+      "centerlineMachMax": 2.5163,
+      "centerlinePressureRatioMin": 0.3021,
+      "centerlinePressureRatioMax": 1.7126,
+      "rk2Iterations": 2200,
+      "finalRelativeL2Residual": 0.03276
+    },
+    "centerlineShockTrainProfile": {
+      "x_over_Dnoz": [0.017,0.25,0.517,0.75,0.95,1.117,1.25,1.383,1.517,1.75,1.917,2.017,2.217,2.483,2.75,3.05,3.317,3.55,3.75,3.917,4.25,4.65,5.05,5.483],
+      "centerlineMach": [1.48,1.4799,1.5899,2.0295,2.3514,2.5163,2.3665,1.8249,1.6672,1.5601,1.4249,1.3715,1.4214,1.6327,2.0047,2.2299,2.143,1.7746,1.48,1.4371,1.5314,1.7479,1.894,2.0207],
+      "centerlinePressureRatio_P_Pinf": [1.48,1.4802,1.2682,0.6559,0.3981,0.3031,0.3614,0.8566,1.1175,1.3018,1.5839,1.7126,1.591,1.1694,0.6701,0.4621,0.5239,0.9029,1.4103,1.5211,1.3636,0.9885,0.7705,0.6625]
+    },
+    "residualConvergenceLog10": [
+      { "step": 0,    "rho": 0.000,  "rhoU": 0.000,  "rhoV": 0.000,  "rhoE": 0.000 },
+      { "step": 150,  "rho": -0.542, "rhoU": -0.761, "rhoV": 0.030,  "rhoE": -0.518 },
+      { "step": 300,  "rho": -0.584, "rhoU": -0.970, "rhoV": -0.155, "rhoE": -0.700 },
+      { "step": 600,  "rho": -0.723, "rhoU": -1.021, "rhoV": -0.442, "rhoE": -0.677 },
+      { "step": 900,  "rho": -0.779, "rhoU": -1.024, "rhoV": -0.541, "rhoE": -0.633 },
+      { "step": 1200, "rho": -0.836, "rhoU": -1.112, "rhoV": -0.556, "rhoE": -0.700 },
+      { "step": 1500, "rho": -0.901, "rhoU": -1.200, "rhoV": -0.543, "rhoE": -0.708 },
+      { "step": 1800, "rho": -1.077, "rhoU": -1.308, "rhoV": -0.716, "rhoE": -0.855 },
+      { "step": 2100, "rho": -1.385, "rhoU": -1.552, "rhoV": -0.964, "rhoE": -1.167 },
+      { "step": 2199, "rho": -1.485, "rhoU": -1.658, "rhoV": -1.048, "rhoE": -1.266 }
+    ]
+  },
+  "fvmCaseA_TransonicFanCascade": {
+    "title": "CF-X1000 宽弦风扇叶尖跨声速叶栅通道激波系 (2D Body-Fitted Curvilinear Euler FVM)",
+    "vtkFile": "cfd_fvm/transonic_cascade_shock.vtk",
+    "gridDimensions": { "nx": 136, "ny": 46, "xChordRange": [-0.55, 1.75], "pitchChordRatio": 0.86 },
+    "boundaryConditions": {
+      "inletRelativeMach": 1.42,
+      "inletStaticPressure_Pa": 101325.0,
+      "inletStaticTemp_K": 288.15,
+      "suctionBladeThicknessRatio": 0.038,
+      "adjacentBladeStaggerX": 0.18,
+      "gammaAir": 1.40
+    },
+    "shockWaveSummary": {
+      "machMin": 0.8482,
+      "machMax": 1.6727,
+      "pressureRatioMax": 2.0106,
+      "capturedFeatures": [
+        "Attached leading-edge oblique shock at x/c = 0.00 (P/Pin jump 1.00 -> 1.55)",
+        "Regular X-type shock-shock intersection at mid-passage",
+        "Suction-surface Prandtl-Meyer expansion fan accelerating flow to Ma = 1.54 (P/Pin = 0.83)",
+        "Trailing-edge recompression oblique shock at x/c = 1.00 (P/Pin jump 0.89 -> 1.56)"
+      ],
+      "rk2Iterations": 2200,
+      "finalRelativeL2Residual": 0.04517
+    },
+    "suctionSurfaceShockProfile": {
+      "x_over_c": [-0.40, -0.10, 0.00, 0.033, 0.152, 0.304, 0.507, 0.710, 0.811, 0.964, 1.031, 1.099, 1.302, 1.606],
+      "surfaceMach": [1.42, 1.42, 1.3373, 1.0994, 1.1944, 1.2908, 1.4115, 1.5410, 1.3368, 1.4684, 1.3033, 1.0965, 1.2145, 1.3953],
+      "surfacePressureRatio_P_Pin": [1.00, 1.00, 1.1135, 1.5538, 1.3572, 1.1890, 1.0019, 0.8291, 1.1046, 0.9201, 1.1655, 1.5620, 1.3459, 1.0606]
+    },
+    "residualConvergenceLog10": [
+      { "step": 0,    "rho": 0.000,  "rhoU": 0.000,  "rhoV": 0.000,  "rhoE": 0.000 },
+      { "step": 150,  "rho": -0.493, "rhoU": -0.469, "rhoV": -0.547, "rhoE": -0.480 },
+      { "step": 300,  "rho": -0.622, "rhoU": -0.633, "rhoV": -0.636, "rhoE": -0.628 },
+      { "step": 600,  "rho": -0.744, "rhoU": -0.892, "rhoV": -0.853, "rhoE": -0.823 },
+      { "step": 900,  "rho": -0.967, "rhoU": -1.221, "rhoV": -1.166, "rhoE": -1.095 },
+      { "step": 1200, "rho": -1.105, "rhoU": -1.377, "rhoV": -1.311, "rhoE": -1.230 },
+      { "step": 1500, "rho": -1.197, "rhoU": -1.521, "rhoV": -1.410, "rhoE": -1.337 },
+      { "step": 1800, "rho": -1.282, "rhoU": -1.643, "rhoV": -1.534, "rhoE": -1.439 },
+      { "step": 2100, "rho": -1.352, "rhoU": -1.708, "rhoV": -1.560, "rhoE": -1.492 },
+      { "step": 2199, "rho": -1.345, "rhoU": -1.682, "rhoV": -1.544, "rhoE": -1.477 }
+    ]
+  }
+}

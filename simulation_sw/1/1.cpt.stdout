@@ -1,0 +1,2247 @@
+Log started at 04.12.2026	22:06:19
+Number of used processors (NPROC): 28.
+Number of mesh partitions (NPART): 28.
+Total Physical Memory = 31.71 Gb, Available Physical Memory = 21.84 Gb
+Computer name:	DESKTOP-BOTHGK7
+Operating system:	Windows 11 (or higher) (Version 10.0.26200)
+
+Commandline:	"C:\SW2025\SW\SOLIDWORKS Flow Simulation\BINCFW\efdsolver.exe" /config:"C:\Users\HJK\Desktop\项目\涡扇发动机\simulation_sw\1\1.xmlconfig" /guid:2e2386bc-c26a-4c92-b8eb-84803c9a34a2 /processors:max /m /s /prjnamelm:"Flow Simulation 2025" /prjnamehabout:"Flow Simulation 2025" /companyname:"COSMOS Applications" /prjaliasid:1002 /lang:chinese-simplified /port:65030
+
+SOLIDWORKS 2025 SP5.0
+Flow Simulation 2025  x64 / 6875
+
+Project: C:\Users\HJK\Desktop\项目\涡扇发动机\simulation_sw\1\1.xmlconfig
+Configuration name: 默认
+Project name: 项目(1)TakeoffSLS
+Problem type: external-type
+Exclude cavities without flow conditions: ON
+NGK: OFF
+MBO: OFF
+-----------------------------------------------------------------------
+Mesher option run = eRunMesherNormal
+-----------------------------------------------------------------------
+
+Mesh generation started:	4.12.2026	22:6:19
+-----------------------------------------------------------------------
+Memory Working Set Current = 17.44 Mb, Memory Working Set Peak = 17.44 Mb
+Memory Private Bytes Current = 12.55 Mb, Memory Private Bytes Peak = 12.55 Mb
+Process Threads Number: 8
+-----------------------------------------------------------------------
+Mesher adjust APD = OFF; AdjustAPD_method=0; N_per_Channel = 0; N2_per_Channel = 0
+Current CPU = 0 sec
+-----------------------------------------------------------------------
+Geometries initialization:
+-----------------------------------------------------------------------
+Loading mesh settings (global/local)...
+-----------------------------------------------------------------------
+Number of geometries from DB: 1
+Geometry(0):
+	Guid = {00000000-0000-0000-0000-000000000000}
+	Fluid..
+	1 Body.
+	1 Real body.
+	-- Bodyset 0 --
+		Tolerance=0.000435398.
+		78 Face(s).
+			78 of b-spline type.
+		0 Face(s) that have no ref faces
+		7 Plane surface(s).
+		1 Cylinder surface(s).
+		70 Cone surface(s).
+		7504 Triangle(s).
+		Getting triangle connectivities from DB: 0.000 s
+		228 Edge(s).
+			228 of b-spline type.
+		BodyGeom reading: 0.009 s.
+		76 Reference Face(s).
+		7307 Reference Triangles.
+		Getting triangle connectivities from DB (Ref): 0.000 s
+		BodyGeom Ref reading: 0.001 s.
+Geometry(1):
+	Solid.
+	-- Bodyset 1 --
+	Empty
+-----------------------------------------------------------------------
+Calculating t-connected sets:
+BodySet (0):
+		Number of t-connected sets:1 (cavity=0)
+BodySet (1):
+no log info (empty stream)
+
+Calculating t-connected sets takes 0.001 s
+-----------------------------------------------------------------------
+Number of geometries in task: 2
+	G : 0	Type: Fluid	Bodies: 1		Faces: 78		Edges: 228		Triangles: 7504
+	G : 1	Type: Solid	Bodies: 0		Faces: 0		Edges: 0		Triangles: 0
+Number of bodysets in task: 2
+
+Bodies:     1
+Faces:      78
+Edges:      228
+Triangles:  7504
+-----------------------------------------------------------------------
+BodySet (0):
+	Making hash and connectivity for Bodyset ...
+		CBodyGeom:
+		Hashing triangles...Ok.
+		Hash size: {55, 22, 22}.
+		Mesh size: {55, 22, 22}.
+			axis(0) tr sizes: average=47 max=231
+			axis(1) tr sizes: average=36 max=225
+			axis(2) tr sizes: average=35 max=225
+		CBodyGeomRef:
+		Hashing triangles...Ok.
+		Hash size: {55, 22, 22}.
+		Mesh size: {55, 22, 22}.
+			axis(0) tr sizes: average=42 max=168
+			axis(1) tr sizes: average=30 max=132
+			axis(2) tr sizes: average=30 max=132
+	0.00412 s.
+Geometries reading and preparing has taken 0.018 s.
+-----------------------------------------------------------------------
+Mapped triangles:
+Hashing rough geometry(bodies) triangulation:
+BodySet (0):
+	Triangles num=7504
+	Triangles box={1.1 ,4.2 ,-0.003 ,1.08092 ,-0.003 ,1.08092}
+		3d-hash size is 175568 bytes
+BodySet (1):
+no log info (empty stream)
+
+Hashing peculiar surfaces triangles:
+Surface triangles (0):
+	Triangles num=111
+	Triangles box={1.9 ,1.9 ,-0.984789 ,0.984789 ,-0.983977 ,0.98506}
+		3d-hash size is 107512 bytes
+Surface triangles (1):
+	Triangles num=85
+	Triangles box={3 ,3 ,-0.50075 ,0.50075 ,-0.50075 ,0.50075}
+		3d-hash size is 106868 bytes
+
+MMP (mapped_tr): locals=3, allc_sz=2.01 MB (0.00 MB), used_sz=1.76 MB, blk_sz=(0.04 MB/0.27 MB), blks-min-max=4/13 (big 0/0)
+Free work mem pool...OK (0.001 s)
+Mapped triangles processed in 0.010 s.
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Getting sectors:
+Number of sectors: 0
+-----------------------------------------------------------------------
+Current CPU = 0 sec
+-----------------------------------------------------------------------
+Memory Working Set Current = 30.93 Mb, Memory Working Set Peak = 32.78 Mb
+Memory Private Bytes Current = 29.43 Mb, Memory Private Bytes Peak = 30.77 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Checking faces on CD...
+FCD = [0 0 0 0 0 0]
+FCD_conflicts = 0
+Time (check faces on CD)=0.000 s
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Mesh dimensions:
+				I[0 ]=55
+				I[1 ]=22
+				I[2 ]=22
+
+Comp. domain size:
+				a[0  ]=0.3
+				a[1  ]=9
+				a[2  ]=0
+				a[3  ]=3
+				a[4  ]=0
+				a[5  ]=3
+
+Fluid calculated			1
+Solid calculated			0
+-----------------------------------------------------------------------
+MESH Build started...
+-----------------------------------------------------------------------
+Mesh LEVEL = 6
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+CPT-mode xeps:
+	D / dh / eps [axis=0] = (8.7, 0.00181243, 1.81243e-06)
+	D / dh / eps [axis=1] = (3, 0.00172657, 1.72657e-06)
+	D / dh / eps [axis=2] = (3, 0.00172658, 1.72658e-06)
+-----------------------------------------------------------------------
+Initial allocation and brick-body-box intersection...OK (0.001 s)
+Initial triangle brick intersection...OK (0.000 s)
+Setting regions (26620 / 26620)...OK (0.000 s)
+-----------------------------------------------------------------------
+Base mesh info:
+	3D task
+	Nx=55
+	Ny=22
+	Nz=22
+	N(Nx*Ny*Nz) = 1210
+	Period    axis=[0, 0, 0]
+	Symmetry  ni=[0 0 1 0 1 0]
+	ZoomingBC ni=[0 0 0 0 0 0]
+	Nx=55
+		x[0]=0.3
+		x[1]=0.457104
+		x[2]=0.606219
+		x[3]=0.747799
+		x[4]=0.882224
+		x[5]=1.00986
+		x[6]=1.13104
+		x[7]=1.24788
+		x[8]=1.36473
+		x[9]=1.48158
+		x[10]=1.59842
+		x[11]=1.71527
+		x[12]=1.83211
+		x[13]=1.94896
+		x[14]=2.06581
+		x[15]=2.18265
+		x[16]=2.2995
+		x[17]=2.41634
+		x[18]=2.53319
+		x[19]=2.65004
+		x[20]=2.76688
+		x[21]=2.88373
+		x[22]=3.00058
+		x[23]=3.11742
+		x[24]=3.23427
+		x[25]=3.35111
+		x[26]=3.46796
+		x[27]=3.58481
+		x[28]=3.70165
+		x[29]=3.8185
+		x[30]=3.93534
+		x[31]=4.05219
+		x[32]=4.16904
+		x[33]=4.28503
+		x[34]=4.40688
+		x[35]=4.53487
+		x[36]=4.66931
+		x[37]=4.81053
+		x[38]=4.95887
+		x[39]=5.11469
+		x[40]=5.27837
+		x[41]=5.4503
+		x[42]=5.6309
+		x[43]=5.8206
+		x[44]=6.01987
+		x[45]=6.22919
+		x[46]=6.44906
+		x[47]=6.68001
+		x[48]=6.92261
+		x[49]=7.17745
+		x[50]=7.44513
+		x[51]=7.7263
+		x[52]=8.02166
+		x[53]=8.3319
+		x[54]=8.65779
+		x[55]=9
+	Ny=22
+		y[0]=0
+		y[1]=0.117732
+		y[2]=0.235432
+		y[3]=0.353133
+		y[4]=0.470833
+		y[5]=0.588533
+		y[6]=0.706233
+		y[7]=0.823933
+		y[8]=0.941633
+		y[9]=1.05933
+		y[10]=1.16983
+		y[11]=1.28571
+		y[12]=1.40723
+		y[13]=1.53467
+		y[14]=1.6683
+		y[15]=1.80843
+		y[16]=1.95539
+		y[17]=2.10949
+		y[18]=2.27109
+		y[19]=2.44056
+		y[20]=2.61827
+		y[21]=2.80463
+		y[22]=3
+	Nz=22
+		z[0]=0
+		z[1]=0.117727
+		z[2]=0.235427
+		z[3]=0.353128
+		z[4]=0.470828
+		z[5]=0.588528
+		z[6]=0.706228
+		z[7]=0.823928
+		z[8]=0.941629
+		z[9]=1.05933
+		z[10]=1.16983
+		z[11]=1.28571
+		z[12]=1.40723
+		z[13]=1.53466
+		z[14]=1.66829
+		z[15]=1.80843
+		z[16]=1.95538
+		z[17]=2.10948
+		z[18]=2.27109
+		z[19]=2.44055
+		z[20]=2.61826
+		z[21]=2.80462
+		z[22]=3
+-----------------------------------------------------------------------
+Input_mesh_settings--------------------------------
+Settings 0----------------
+	Scope: GLOBAL
+	Type:	------MESHER_SETTINGS----------
+	RefAllCells           =0
+	RefFluidCells         =0
+	RefPartCells          =0
+	RefSolidCells         =0
+	l_SSFR(Capture crit)  =4
+	l_curv(Curvature crit)=0
+	l_tol(Tolerance crit) =5
+	  k_tol               =0.00625
+	UseChannelRef         =1
+	  NCR_method          =0
+	  l_NCR               =6
+	  N_gap               =10
+	  Use d_NCR_min       =0
+	  Use d_NCR_max       =0
+	CloseThinSlotsHeight         =0
+	--END_OF_MESHER_SETTINGS-------
+End of input mesh settings-------------------------
+-----------------------------------------------------------------------
+Memory Working Set Current = 36.33 Mb, Memory Working Set Peak = 36.33 Mb
+Memory Private Bytes Current = 39.48 Mb, Memory Private Bytes Peak = 39.48 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+MMP (gbs): locals=4, allc_sz=5.60 MB (0.00 MB), used_sz=4.74 MB, blk_sz=(0.11 MB/0.83 MB), blks-min-max=2/9 (big 0/0)
+MMP (cpt_rgs): locals=0, allc_sz=0.00 MB (0.00 MB), used_sz=0.00 MB, blk_sz=(0.00 MB/0.00 MB), blks-min-max=0/0 (big 0/0)
+MMP (slv_rgs): locals=0, allc_sz=0.00 MB (0.00 MB), used_sz=0.00 MB, blk_sz=(0.00 MB/0.00 MB), blks-min-max=0/0 (big 0/0)
+MMP (msh): locals=28, allc_sz=4.65 MB (0.00 MB), used_sz=3.10 MB, blk_sz=(0.02 MB/1.56 MB), blks-min-max=1/6 (big 0/0)
+MMP (brx): locals=28, allc_sz=2.34 MB (0.00 MB), used_sz=1.85 MB, blk_sz=(0.02 MB/0.03 MB), blks-min-max=2/7 (big 0/0)
+MMP (bcf): locals=0, allc_sz=0.00 MB (0.00 MB), used_sz=0.00 MB, blk_sz=(0.00 MB/0.00 MB), blks-min-max=0/0 (big 0/0)
+MMP (xsl): locals=1, allc_sz=0.02 MB (0.00 MB), used_sz=0.00 MB, blk_sz=(0.02 MB/0.02 MB), blks-min-max=1/1 (big 0/0)
+NxNyNz = [55, 22, 22]
+base_dx=0.143636; 
+NxNyNz_reverse = [61, 21, 21]
+
+-----------------------------------------------------------------------
+Refining geometries:
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Refining by triangulation...
+Refinement input: 26620 bricks
+	Checking crit (26620 / 26620)...114 marked (0.002 s)
+	Time(refinement): 0.000 s
+Setting regions (912 / 27418)...OK (0.000 s)
+	Checking crit (912 / 27418)...131 marked (0.001 s)
+	Time(refinement): 0.001 s
+Setting regions (1872 / 29056)...OK (0.000 s)
+	Checking crit (1872 / 29056)...198 marked (0.001 s)
+	Time(refinement): 0.001 s
+Setting regions (3464 / 32087)...OK (0.000 s)
+	Checking crit (3464 / 32087)...158 marked (0.001 s)
+	Time(refinement): 0.000 s
+Setting regions (3136 / 34831)...OK (0.000 s)
+	Checking crit (3136 / 34831)...0 marked (0.001 s)
+Refinement result (4 iterations): 34831 bricks (0.013 s)
+Refinement input: 34831 bricks
+	Checking crit (34831 / 34831)...0 marked (0.000 s)
+Refinement result (0 iterations): 34831 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.002 s)
+	Adding flags...OK (0.001 s)
+	new bricks = 34831 / 34831
+	new rays   = 8212 (x=2656, y=2778, z=2778)
+	Processing rays...
+		Rays process: Total time: 0.005, count: 1, Average time: 0.005, Maximum time: 0.005
+		Sort xstacks: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Put xstacks:  Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.007 s
+	Correcting rays...
+		Lame vertices: Total time: 0.004, count: 5, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      Total time: 0.000, count: 3, Average time: 0.000, Maximum time: 0.000
+		Emit rays:     Total time: 0.001, count: 2, Average time: 0.000, Maximum time: 0.000
+		Correct ray f: Total time: 0.000, count: 2, Average time: 0.000, Maximum time: 0.000
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.004, count: 1, Average time: 0.004, Maximum time: 0.004
+		Total:         0.005 s
+	Time (rays): 0.015 s
+	Calls                5866
+	CorrectRay Calls     1
+Capturing (34831 / 34831)...
+Capturing takes (0.004 s)
+Refining by triangulation takes 0.032 s
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Refining 2 peculiar surfaces...
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 0 / 34831
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                0
+	CorrectRay Calls     0
+Capturing (0 / 34831)...
+Capturing takes (0.000 s)
+0 surfaces refined
+Refining peculiar surfaces takes 0.002 s
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Base mesh 1 Refining...
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 0 / 34831
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                0
+	CorrectRay Calls     0
+Capturing (0 / 34831)...
+Capturing takes (0.000 s)
+Refinement input: 34831 bricks
+	Checking crit (34831 / 34831)...0 marked (0.000 s)
+Refinement result (0 iterations): 34831 bricks (0.000 s)
+-----------------------------------------------------------------------
+Refining channels...
+FYI: CNarrowChannelRefiner::RefineChannels_PRLL
+Refinement input: 34831 bricks
+	Time(refinement): 0.000 s
+Setting regions (3416 / 37820)...OK (0.000 s)
+Refinement result (1 iterations): 37820 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 3416 / 37820
+	new rays   = 327 (x=67, y=130, z=130)
+	Processing rays...
+		Rays process: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.002 s
+	Calls                327
+	CorrectRay Calls     0
+Capturing (3416 / 37820)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 0
+Level1 statistics:
+     level1_cnt_plus[1]=3416;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 37820 bricks
+	Time(refinement): 0.000 s
+Setting regions (64 / 37876)...OK (0.000 s)
+Refinement result (1 iterations): 37876 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 64 / 37876
+	new rays   = 58 (x=0, y=29, z=29)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.002 s
+	Calls                58
+	CorrectRay Calls     0
+Capturing (64 / 37876)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 1
+Level1 statistics:
+     level1_cnt_plus[1]=3480;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 2
+Level1 statistics:
+     level1_cnt_plus[1]=3480;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=0;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 37876 bricks
+	Time(refinement): 0.002 s
+Setting regions (13024 / 49272)...OK (0.000 s)
+Refinement result (1 iterations): 49272 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.001 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 13024 / 49272
+	new rays   = 1935 (x=301, y=817, z=817)
+	Processing rays...
+		Rays process: Total time: 0.002, count: 1, Average time: 0.002, Maximum time: 0.002
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.003 s
+	Correcting rays...
+		Lame vertices: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.001 s
+	Time (rays): 0.005 s
+	Calls                1935
+	CorrectRay Calls     0
+Capturing (13024 / 49272)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 3
+Level1 statistics:
+     level1_cnt_plus[1]=5965;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=9368;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 49272 bricks
+	Time(refinement): 0.000 s
+Setting regions (440 / 49657)...OK (0.000 s)
+Refinement result (1 iterations): 49657 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 440 / 49657
+	new rays   = 6 (x=6, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.002 s
+	Calls                6
+	CorrectRay Calls     0
+Capturing (440 / 49657)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 4
+Level1 statistics:
+     level1_cnt_plus[1]=6117;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=9624;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 49657 bricks
+	Time(refinement): 0.000 s
+Setting regions (32 / 49685)...OK (0.000 s)
+Refinement result (1 iterations): 49685 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 32 / 49685
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                0
+	CorrectRay Calls     0
+Capturing (32 / 49685)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 5
+Level1 statistics:
+     level1_cnt_plus[1]=6149;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=9624;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 6
+Level1 statistics:
+     level1_cnt_plus[1]=6149;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=9624;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=0;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 49685 bricks
+	Time(refinement): 0.001 s
+Setting regions (25480 / 71980)...OK (0.000 s)
+Refinement result (1 iterations): 71980 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.001 s)
+	Adding flags...OK (0.001 s)
+	new bricks = 25480 / 71980
+	new rays   = 3633 (x=485, y=1574, z=1574)
+	Processing rays...
+		Rays process: Total time: 0.002, count: 1, Average time: 0.002, Maximum time: 0.002
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.004 s
+	Correcting rays...
+		Lame vertices: Total time: 0.003, count: 3, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Emit rays:     Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Correct ray f: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.003, count: 1, Average time: 0.003, Maximum time: 0.003
+		Total:         0.004 s
+	Time (rays): 0.009 s
+	Calls                3633
+	CorrectRay Calls     0
+Capturing (25480 / 71980)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 7
+Level1 statistics:
+     level1_cnt_plus[1]=7623;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=18577;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=12216;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 71980 bricks
+	Time(refinement): 0.000 s
+Setting regions (1616 / 73394)...OK (0.000 s)
+Refinement result (1 iterations): 73394 bricks (0.002 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 1616 / 73394
+	new rays   = 198 (x=0, y=99, z=99)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.002 s
+	Calls                198
+	CorrectRay Calls     0
+Capturing (1616 / 73394)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 8
+Level1 statistics:
+     level1_cnt_plus[1]=7931;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=19326;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=12624;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 73394 bricks
+	Time(refinement): 0.000 s
+Setting regions (224 / 73590)...OK (0.000 s)
+Refinement result (1 iterations): 73590 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 224 / 73590
+	new rays   = 22 (x=0, y=11, z=11)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                22
+	CorrectRay Calls     0
+Capturing (224 / 73590)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 9
+Level1 statistics:
+     level1_cnt_plus[1]=7944;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=19473;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=12664;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 73590 bricks
+	Time(refinement): 0.000 s
+Setting regions (40 / 73625)...OK (0.000 s)
+Refinement result (1 iterations): 73625 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 40 / 73625
+	new rays   = 10 (x=0, y=5, z=5)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                10
+	CorrectRay Calls     0
+Capturing (40 / 73625)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 10
+Level1 statistics:
+     level1_cnt_plus[1]=7940;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=19504;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=12672;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 73625 bricks
+	Time(refinement): 0.000 s
+Setting regions (8 / 73632)...OK (0.000 s)
+Refinement result (1 iterations): 73632 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 8 / 73632
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                0
+	CorrectRay Calls     0
+Capturing (8 / 73632)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 11
+Level1 statistics:
+     level1_cnt_plus[1]=7940;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=19503;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=12680;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 12
+Level1 statistics:
+     level1_cnt_plus[1]=7940;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=19503;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=12680;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=0;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 73632 bricks
+	Time(refinement): 0.002 s
+Setting regions (26480 / 96802)...OK (0.000 s)
+Refinement result (1 iterations): 96802 bricks (0.005 s)
+Collecting and processing rays:
+	Adding rays...OK (0.001 s)
+	Adding flags...OK (0.001 s)
+	new bricks = 26480 / 96802
+	new rays   = 7979 (x=2323, y=2830, z=2826)
+	Processing rays...
+		Rays process: Total time: 0.005, count: 1, Average time: 0.005, Maximum time: 0.005
+		Sort xstacks: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Put xstacks:  Total time: 0.002, count: 1, Average time: 0.002, Maximum time: 0.002
+		Total:         0.008 s
+	Correcting rays...
+		Lame vertices: Total time: 0.003, count: 3, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Emit rays:     Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Correct ray f: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.004, count: 1, Average time: 0.004, Maximum time: 0.004
+		Total:         0.004 s
+	Time (rays): 0.014 s
+	Calls                7979
+	CorrectRay Calls     0
+Capturing (26480 / 96802)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 13
+Level1 statistics:
+     level1_cnt_plus[1]=12790;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=24700;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=23897;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2616;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 96802 bricks
+	Time(refinement): 0.001 s
+Setting regions (6528 / 102514)...OK (0.000 s)
+Refinement result (1 iterations): 102514 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 6528 / 102514
+	new rays   = 903 (x=159, y=374, z=370)
+	Processing rays...
+		Rays process: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.002 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.004 s
+	Calls                903
+	CorrectRay Calls     0
+Capturing (6528 / 102514)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 14
+Level1 statistics:
+     level1_cnt_plus[1]=13804;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=27776;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=25505;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2808;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 102514 bricks
+	Time(refinement): 0.000 s
+Setting regions (2752 / 104922)...OK (0.000 s)
+Refinement result (1 iterations): 104922 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 2752 / 104922
+	new rays   = 232 (x=208, y=10, z=14)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.002 s
+	Calls                232
+	CorrectRay Calls     0
+Capturing (2752 / 104922)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 15
+Level1 statistics:
+     level1_cnt_plus[1]=14302;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=29520;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=25761;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2808;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 104922 bricks
+	Time(refinement): 0.000 s
+Setting regions (616 / 105461)...OK (0.000 s)
+Refinement result (1 iterations): 105461 bricks (0.002 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 616 / 105461
+	new rays   = 130 (x=2, y=64, z=64)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.002 s
+	Calls                130
+	CorrectRay Calls     0
+Capturing (616 / 105461)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 16
+Level1 statistics:
+     level1_cnt_plus[1]=14317;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=29892;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=25921;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2808;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 105461 bricks
+	Time(refinement): 0.000 s
+Setting regions (96 / 105545)...OK (0.000 s)
+Refinement result (1 iterations): 105545 bricks (0.002 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 96 / 105545
+	new rays   = 14 (x=0, y=7, z=7)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                14
+	CorrectRay Calls     0
+Capturing (96 / 105545)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 17
+Level1 statistics:
+     level1_cnt_plus[1]=14327;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=29936;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=25953;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2808;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 105545 bricks
+	Time(refinement): 0.000 s
+Setting regions (16 / 105559)...OK (0.000 s)
+Refinement result (1 iterations): 105559 bricks (0.001 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 16 / 105559
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                0
+	CorrectRay Calls     0
+Capturing (16 / 105559)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 18
+Level1 statistics:
+     level1_cnt_plus[1]=14325;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=29952;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=25953;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2808;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 19
+Level1 statistics:
+     level1_cnt_plus[1]=14325;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=29952;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=25953;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=2808;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 105559 bricks
+	Time(refinement): 0.002 s
+Setting regions (10184 / 114470)...OK (0.000 s)
+Refinement result (1 iterations): 114470 bricks (0.007 s)
+Collecting and processing rays:
+	Adding rays...OK (0.001 s)
+	Adding flags...OK (0.001 s)
+	new bricks = 10184 / 114470
+	new rays   = 4993 (x=2088, y=1454, z=1451)
+	Processing rays...
+		Rays process: Total time: 0.003, count: 1, Average time: 0.003, Maximum time: 0.003
+		Sort xstacks: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Put xstacks:  Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.005 s
+	Correcting rays...
+		Lame vertices: Total time: 0.002, count: 3, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Emit rays:     Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Correct ray f: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.003, count: 1, Average time: 0.003, Maximum time: 0.003
+		Total:         0.003 s
+	Time (rays): 0.010 s
+	Calls                4993
+	CorrectRay Calls     0
+Capturing (10184 / 114470)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 20
+Level1 statistics:
+     level1_cnt_plus[1]=14282;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=37209;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=27441;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3128;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 114470 bricks
+	Time(refinement): 0.000 s
+Setting regions (4424 / 118341)...OK (0.000 s)
+Refinement result (1 iterations): 118341 bricks (0.004 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 4424 / 118341
+	new rays   = 1218 (x=529, y=345, z=344)
+	Processing rays...
+		Rays process: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.002 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.004 s
+	Calls                1218
+	CorrectRay Calls     0
+Capturing (4424 / 118341)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 21
+Level1 statistics:
+     level1_cnt_plus[1]=13972;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=40113;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=28647;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 118341 bricks
+	Time(refinement): 0.001 s
+Setting regions (2048 / 120133)...OK (0.000 s)
+Refinement result (1 iterations): 120133 bricks (0.004 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 2048 / 120133
+	new rays   = 396 (x=0, y=191, z=205)
+	Processing rays...
+		Rays process: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.003 s
+	Calls                396
+	CorrectRay Calls     0
+Capturing (2048 / 120133)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 22
+Level1 statistics:
+     level1_cnt_plus[1]=13852;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=41229;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=29447;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 120133 bricks
+	Time(refinement): 0.000 s
+Setting regions (648 / 120700)...OK (0.000 s)
+Refinement result (1 iterations): 120700 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 648 / 120700
+	new rays   = 126 (x=0, y=66, z=60)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                126
+	CorrectRay Calls     0
+Capturing (648 / 120700)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 23
+Level1 statistics:
+     level1_cnt_plus[1]=13837;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=41575;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=29687;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 120700 bricks
+	Time(refinement): 0.000 s
+Setting regions (200 / 120875)...OK (0.000 s)
+Refinement result (1 iterations): 120875 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 200 / 120875
+	new rays   = 24 (x=0, y=11, z=13)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.001 s
+	Calls                24
+	CorrectRay Calls     0
+Capturing (200 / 120875)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 24
+Level1 statistics:
+     level1_cnt_plus[1]=13841;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=41660;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=29775;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 120875 bricks
+	Time(refinement): 0.000 s
+Setting regions (16 / 120889)...OK (0.000 s)
+Refinement result (1 iterations): 120889 bricks (0.002 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 16 / 120889
+	new rays   = 4 (x=0, y=1, z=3)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                4
+	CorrectRay Calls     0
+Capturing (16 / 120889)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 25
+Level1 statistics:
+     level1_cnt_plus[1]=13839;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=41676;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=29775;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 120889 bricks
+	Time(refinement): 0.000 s
+Setting regions (8 / 120896)...OK (0.000 s)
+Refinement result (1 iterations): 120896 bricks (0.002 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 8 / 120896
+	new rays   = 5 (x=0, y=3, z=2)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                5
+	CorrectRay Calls     0
+Capturing (8 / 120896)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 26
+Level1 statistics:
+     level1_cnt_plus[1]=13839;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=41675;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=29783;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 27
+Level1 statistics:
+     level1_cnt_plus[1]=13839;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=41675;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=29783;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=3208;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 120896 bricks
+	Time(refinement): 0.001 s
+Setting regions (33344 / 150072)...OK (0.000 s)
+Refinement result (1 iterations): 150072 bricks (0.007 s)
+Collecting and processing rays:
+	Adding rays...OK (0.002 s)
+	Adding flags...OK (0.002 s)
+	new bricks = 33344 / 150072
+	new rays   = 12944 (x=5794, y=3583, z=3567)
+	Processing rays...
+		Rays process: Total time: 0.005, count: 1, Average time: 0.005, Maximum time: 0.005
+		Sort xstacks: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Put xstacks:  Total time: 0.003, count: 1, Average time: 0.003, Maximum time: 0.003
+		Total:         0.009 s
+	Correcting rays...
+		Lame vertices: Total time: 0.005, count: 3, Average time: 0.002, Maximum time: 0.002
+		Bad rays:      Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Emit rays:     Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Correct ray f: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.006, count: 1, Average time: 0.006, Maximum time: 0.006
+		Total:         0.006 s
+	Time (rays): 0.020 s
+	Calls                12944
+	CorrectRay Calls     0
+Capturing (33344 / 150072)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 28
+Level1 statistics:
+     level1_cnt_plus[1]=13029;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=48482;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=50977;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=5240;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 150072 bricks
+	Time(refinement): 0.001 s
+Setting regions (12264 / 160803)...OK (0.000 s)
+Refinement result (1 iterations): 160803 bricks (0.006 s)
+Collecting and processing rays:
+	Adding rays...OK (0.001 s)
+	Adding flags...OK (0.001 s)
+	new bricks = 12264 / 160803
+	new rays   = 2364 (x=596, y=881, z=887)
+	Processing rays...
+		Rays process: Total time: 0.002, count: 1, Average time: 0.002, Maximum time: 0.002
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.003 s
+	Correcting rays...
+		Lame vertices: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.001 s
+	Time (rays): 0.006 s
+	Calls                2364
+	CorrectRay Calls     0
+Capturing (12264 / 160803)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 29
+Level1 statistics:
+     level1_cnt_plus[1]=12922;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=48490;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=60693;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6360;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 160803 bricks
+	Time(refinement): 0.000 s
+Setting regions (5376 / 165507)...OK (0.000 s)
+Refinement result (1 iterations): 165507 bricks (0.005 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 5376 / 165507
+	new rays   = 1055 (x=842, y=107, z=106)
+	Processing rays...
+		Rays process: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.002 s
+	Correcting rays...
+		Lame vertices: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.001 s
+	Time (rays): 0.004 s
+	Calls                1055
+	CorrectRay Calls     0
+Capturing (5376 / 165507)...
+Capturing takes (0.001 s)
+FYI: m_iteration_count = 30
+Level1 statistics:
+     level1_cnt_plus[1]=12769;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=49511;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=64341;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6552;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 165507 bricks
+	Time(refinement): 0.000 s
+Setting regions (2712 / 167880)...OK (0.000 s)
+Refinement result (1 iterations): 167880 bricks (0.005 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 2712 / 167880
+	new rays   = 433 (x=321, y=59, z=53)
+	Processing rays...
+		Rays process: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Correcting rays...
+		Lame vertices: Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.001, count: 1, Average time: 0.001, Maximum time: 0.001
+		Total:         0.001 s
+	Time (rays): 0.003 s
+	Calls                433
+	CorrectRay Calls     0
+Capturing (2712 / 167880)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 31
+Level1 statistics:
+     level1_cnt_plus[1]=12715;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=49976;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=66099;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6760;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 167880 bricks
+	Time(refinement): 0.000 s
+Setting regions (712 / 168503)...OK (0.000 s)
+Refinement result (1 iterations): 168503 bricks (0.004 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 712 / 168503
+	new rays   = 91 (x=44, y=22, z=25)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                91
+	CorrectRay Calls     0
+Capturing (712 / 168503)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 32
+Level1 statistics:
+     level1_cnt_plus[1]=12703;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=50005;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=66625;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6840;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 168503 bricks
+	Time(refinement): 0.000 s
+Setting regions (264 / 168734)...OK (0.000 s)
+Refinement result (1 iterations): 168734 bricks (0.006 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 264 / 168734
+	new rays   = 36 (x=14, y=11, z=11)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                36
+	CorrectRay Calls     0
+Capturing (264 / 168734)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 33
+Level1 statistics:
+     level1_cnt_plus[1]=12694;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=50059;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=66763;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6888;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Refinement input: 168734 bricks
+	Time(refinement): 0.000 s
+Setting regions (32 / 168762)...OK (0.000 s)
+Refinement result (1 iterations): 168762 bricks (0.003 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 32 / 168762
+	new rays   = 4 (x=0, y=2, z=2)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Lame vertices: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Bad rays:      No data
+		Emit rays:     No data
+		Correct ray f: No data
+		Undef:         Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sum:           Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.001 s
+	Time (rays): 0.001 s
+	Calls                4
+	CorrectRay Calls     0
+Capturing (32 / 168762)...
+Capturing takes (0.000 s)
+FYI: m_iteration_count = 34
+Level1 statistics:
+     level1_cnt_plus[1]=12694;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=50057;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=66777;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6904;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+FYI: m_iteration_count = 35
+Level1 statistics:
+     level1_cnt_plus[1]=12694;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=50057;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=66777;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6904;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+Level1 statistics:
+     level1_cnt_plus[1]=12694;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=50057;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=66777;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=6904;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+
+-----------------------------------------------------------------------
+U-shapes refinement...
+Refinement input: 168762 bricks
+	Checking crit (131010 / 168762)...0 marked (0.004 s)
+Refinement result (0 iterations): 168762 bricks (0.005 s)
+Collecting and processing rays:
+	Adding rays...OK (0.000 s)
+	Adding flags...OK (0.000 s)
+	new bricks = 0 / 168762
+	new rays   = 0 (x=0, y=0, z=0)
+	Processing rays...
+		Rays process: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Sort xstacks: Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Put xstacks:  Total time: 0.000, count: 1, Average time: 0.000, Maximum time: 0.000
+		Total:         0.000 s
+	Correcting rays...
+		Total:         0.000 s
+	Time (rays): 0.001 s
+	Calls                0
+	CorrectRay Calls     0
+Capturing (0 / 168762)...
+Capturing takes (0.000 s)
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Equi Distant Refiner Objects:
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Equi Distant Refiner:
+Equi Distant Refiner takes 0.00 s
+-----------------------------------------------------------------------
+	Calls                0
+	CorrectRay Calls     0
+
+-----------------------------------------------------------------------
+Refining geometries takes 0.411 s
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Memory Working Set Current = 331.41 Mb, Memory Working Set Peak = 331.41 Mb
+Memory Private Bytes Current = 343.60 Mb, Memory Private Bytes Peak = 343.61 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+Defect ray count	1
+-----------------------------------------------------------------------
+CNarrowChannelRefiner::RedistributeLevel1_step_1_new: started...
+	PrePass:                     340755
+	Distribute level_1 on level = 0
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 0
+	Changed level 1 count = 0
+	Distribute level_1 on level = 1
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 17
+	Changed level 1 count = 0
+	Distribute level_1 on level = 2
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 29
+	Changed level 1 count = 2376
+	Distribute level_1 on level = 3
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.002 s
+	Groups count = 60
+	Changed level 1 count = 11113
+	Distribute level_1 on level = 4
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.002 s
+	Groups count = 91
+	Changed level 1 count = 17141
+	Distribute level_1 on level = 5
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 38
+	Changed level 1 count = 8959
+	Distribute level_1 on level = 6
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.003 s
+	Groups count = 24
+	Changed level 1 count = 22900
+	AfterPass:                   409835
+CNarrowChannelRefiner::RedistributeLevel1_step_1_new: finished in 0.015 s
+Level1 statistics:
+     level1_cnt_plus[1]=7335;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=28886;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=56116;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=44095;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+CNarrowChannelRefiner::RedistributeLevel1_step_2: started...
+	PrePass(step2):                     409835
+	Brick chains count: 38169
+	Level 1 changed: 87984 / 168762
+	Sum (level 1 changed): 302108
+	AfterPass(step2):                   421316
+CNarrowChannelRefiner::RedistributeLevel1_step_2: finished in 0.067 s
+Level1 statistics:
+     level1_cnt_plus[1]=7396;		level1_cnt_minus[1]=0
+     level1_cnt_plus[2]=29853;		level1_cnt_minus[2]=0
+     level1_cnt_plus[3]=47698;		level1_cnt_minus[3]=0
+     level1_cnt_plus[4]=52780;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+CNarrowChannelRefiner::RedistributeLevel1_step_3_new: started...
+	PrePass(step3):                     421316
+	Distribute level_1 on level = 0
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.002 s
+	Groups count = 1
+	Changed level 1 count = 0
+	Distribute level_1 on level = 1
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 15
+	Changed level 1 count = 1067
+	Distribute level_1 on level = 2
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 25
+	Changed level 1 count = 1230
+	Distribute level_1 on level = 3
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 15
+	Changed level 1 count = 1284
+	Distribute level_1 on level = 4
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.001 s
+	Groups count = 74
+	Changed level 1 count = 634
+	Distribute level_1 on level = 5
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.000 s
+	Groups count = 0
+	Changed level 1 count = 0
+	Distribute level_1 on level = 6
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.000 s
+	Groups count = 0
+	Changed level 1 count = 0
+	AfterPass(step3):                   428541
+CNarrowChannelRefiner::RedistributeLevel1_step_3_new: finished in 0.009 s
+Level1 statistics:
+     level1_cnt_plus[1]=7396;		level1_cnt_minus[1]=1261
+     level1_cnt_plus[2]=29853;		level1_cnt_minus[2]=2898
+     level1_cnt_plus[3]=47698;		level1_cnt_minus[3]=56
+     level1_cnt_plus[4]=52780;		level1_cnt_minus[4]=0
+     level1_cnt_plus[5]=0;		level1_cnt_minus[5]=0
+     level1_cnt_plus[6]=0;		level1_cnt_minus[6]=0
+     level1_cnt_plus[7]=0;		level1_cnt_minus[7]=0
+     level1_cnt_plus[8]=0;		level1_cnt_minus[8]=0
+     level1_cnt_plus[9]=0;		level1_cnt_minus[9]=0
+MMP (ncr): locals=28, allc_sz=325.61 MB (0.00 MB), used_sz=312.12 MB, blk_sz=(0.86 MB/1.25 MB), blks-min-max=42/46 (big 0/0)
+-----------------------------------------------------------------------
+MSH format builder (Iteration 0)
+-----------------------------------------------------------------------
+Memory Working Set Current = 100.66 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 105.48 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+Total bricks count: 168762
+-----------------------------------------------------------------------
+MSH (Real Geometry) format constructor:
+	Geom    Count = 2
+	Bodyset Count = 2
+	3D task
+	Getting parser brick sets...OK (0.002 s)
+
+	Min x-stack xeps = 3.9282e-05
+	D / dh / eps [axis=0] = (8.7, 0.00182572, 1.82572e-06)
+	D / dh / eps [axis=1] = (3, 0.00183907, 1.83907e-06)
+	D / dh / eps [axis=2] = (3, 0.00183907, 1.83907e-06)
+	Time (xeps): 0.000 s
+Level 6
+	Set (0)  size: 18876
+	Set (0)  time: 0.020 s
+	Set (1)  size: 18876
+	Set (1)  time: 0.021 s
+Level 5
+	Set (0)  size: 10832
+	Set (0)  time: 0.009 s
+	Set (1)  size: 10841
+	Set (1)  time: 0.009 s
+Level 4
+	Set (0)  size: 17114
+	Set (0)  time: 0.017 s
+	Set (1)  size: 17099
+	Set (1)  time: 0.017 s
+Level 3
+	Set (0)  size: 15434
+	Set (0)  time: 0.015 s
+	Set (1)  size: 15405
+	Set (1)  time: 0.015 s
+Level 2
+	Set (0)  size: 7123
+	Set (0)  time: 0.009 s
+	Set (1)  size: 7124
+	Set (1)  time: 0.008 s
+Level 1
+	Set (0)  size: 2123
+	Set (0)  time: 0.002 s
+	Set (1)  size: 2117
+	Set (1)  time: 0.004 s
+Level 0
+	Set (0)  size: 12896
+	Set (0)  time: 0.002 s
+	Set (1)  size: 12902
+	Set (1)  time: 0.002 s
+
+	Spread npq bricks...12 marked (0.002 s)
+
+Result:
+	Bricks number:                        168762
+
+	Memory usage:                         27.976 MB
+	Memory usage (per brick):             0.170 KB
+	Construction time:                    0.159 s
+
+	Topology features:
+	------------------
+	- High quality bricks                  100.00 % (168757)
+	- Medium quality bricks                  0.00 % (5)
+	- Bad quality bricks                     0.00 % (0)
+	- NPQ bricks                             0.18 % (308)
+	- Type-1 bricks                         25.34 % (42771)
+	- Ribs corrected bricks                  0.00 % (0)
+	- Points with geom-info (bricks)         0.03 % (46)
+	- Points with closest-info (bricks)      0.00 % (0)
+	- Triangulated by center (bricks)        0.03 % (50)
+	- Facet w-faces mergings (bricks)        0.00 % (0)
+	- To refine (bricks)                     0.00 % (0)
+	- Points-count                           0.00 % (0)
+	- T-self-intersection-all (bricks)       0.00 % (0)
+	- T-self-intersection-simple (bricks)    0.00 % (0)
+	- T-self-intersection-complex (bricks)   0.00 % (0)
+	- NPQ by reason 1 u-shape                0.00 % (0)
+	- NPQ by reason 2 tri-by-ctr             0.03 % (45)
+	- NPQ by reason 3 ray-correction         0.00 % (1)
+	- NPQ by reason 4 t-self-intersection    0.00 % (0)
+	- NPQ by reason 5 non-good               0.00 % (5)
+	- NPQ by reason 6 npq-worker             0.00 % (0)
+
+-----------------------------------------------------------------------
+Memory Working Set Current = 151.64 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 154.54 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+msh-iterations: 1
+-----------------------------------------------------------------------
+high---q-brick-count = 100.00 % (168762 168757)
+medium-q-brick-count =   0.00 % (168762 5)
+bad----q-brick-count =   0.00 % (168762 0)
+np-----q-brick-count =   0.19 % (168762 320)
+-----------------------------------------------------------------------
+Free brick parser storage...OK(0.003 s)
+-----------------------------------------------------------------------
+Memory Working Set Current = 144.75 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 147.60 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+MSH --> BCF format (Iteration 0)...
+BCF collector...(remove mode=0)
+	Time (alloc counter per brick): 0.003 s
+	Brick    count: 168762
+	Av.f all count: 124469
+	Av.s all count: 87200
+	Av.f pid count: 42871
+	Av.s pid count: 42807
+	Faces fs count: 89662
+	Faces ff count: 0
+	Faces ss count: 0
+	Faces bb count: 0
+	Faces fe count: 8001
+	Faces se count: 1898
+	Faces fw count: 99561
+	Faces af count: 370265
+	Faces as count: 270404
+	Time (all count): 	0.005 s
+	Time (bcf alloc): 	0.002 s
+	Time (shifts alloc): 	0.005 s
+	Time (shifts init): 	0.005 s
+	Time (bcf fill): 	0.010 s
+	Time (add av to faces): 0.001 s
+	Time (add faces to av): 0.005 s
+Time (bcf collect): 		0.037 s
+	AV checker...
+		Hole marker...
+	Front spread algorithm. Partition count = 28
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.005 s
+	Time (front spread): 0.005 s
+			Subdomains:               1.
+			Subdomains (cond):        1.
+			Time (subdomain constructors): 0.005 s.
+			Time (potential-hole marking): 	0.002 s
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.003 s
+			Hole av set size = 0
+			Hole checking...
+			Time (hole checking): 0.000 s.
+			0 av(s) are marked to fill 0 subdomain holes.
+		Time (hole marker): 0.011 s.
+	Time (check av): 	0.022 s
+	Subdomain checker...
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.004 s
+		Subdomains construction time: 0.004 s.
+		Subdomains sort time: 0.000 s.
+			Subdomain 0 (geom_ind=0): 124469 av
+			Subdomain 1 (geom_ind=1): 87200 av
+		gi: 0, real bodies: 1
+		gi: 0, subdomains:  1
+		gi: 1, real bodies: 0
+		gi: 1, subdomains:  1
+		Defect subdomains: 0
+	Time (check subdoms): 	0.005 s
+Time (bcf iteration total): 	0.065 s
+	Sum of fw-nb: 		49056
+	Time (fw-nb): 		0.001 s
+	Fixed mutual fw-nb:     49056 (bb: 0)
+	Time (fw-nb mutual): 	0.005 s
+	Time (fw-nb sort): 	0.001 s
+	Fw-opt BEFORE total:    99561 (fs=89662, ff=0, ss=0)
+	Fw-opt AFTER  total:    58588 (fs=48689, ff=0, ss=0, failed fw/br=0/0, big_curv=52, big_poly=0)
+	Fw-opt RESULT:          40973 (res/(fs+ff+ss) = 45.70 %)
+	Time (fw-opt): 		0.006 s
+	Time (fw-re-order): 	0.003 s
+	Sum of fw-nb: 		121787
+	Time (fw-nb): 		0.006 s
+	Fixed mutual fw-nb:     121787 (bb: 0)
+	Time (fw-nb mutual): 	0.006 s
+	Time (fw-nb sort): 	0.001 s
+	Time (rfd conservation): 	0.000 s
+	Time (rfd correct): 	0.000 s
+	Time (av convexity): 	0.004 s
+	Time (av small volume): 0.001 s
+	Time (diagonal fw-nb): 	0.027 s
+	Fixed mutual fw-nb:     0 (bb: 0)
+	Time (fw-nb mutual): 	0.003 s
+	Time (fw-nb sort): 	0.001 s
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.003 s
+	Fluid subdomains: 1
+	Faces fw-nb diff sd:    0
+	Time (fw-nb diff sd): 	0.004 s
+Time (bcf calc): 		0.074 s
+-----------------------------------------------------------------------
+Time (bcf total): 		0.139 s
+-----------------------------------------------------------------------
+bcf-iterations: 1
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Mega-cv constructor for fluid...
+	 36 av's is treated as thin
+Relative size generator (threshold = 0.005)...
+	Iteration 1 (small cluster count = 368)
+	Iteration 2 (small cluster count = 21)
+	Iteration 3 (small cluster count = 4)
+	Iteration 4 (small cluster count = 0)
+	 361 mega-cv's generated
+	 0 mega-cv's removed
+Relative size generator is completed OK (0.002 s)
+Apply fa-rules to mega-cv clusters fixes...
+	Fa-rule violation fixes:       62 of       62 (total cluster# =      393)
+OK (0.004 s)
+Convert clusters:
+	 362 mega-cv's total
+Mega-cv count: 362
+Time (mega-cv fill): 	0.000 s
+Time (mega-cv total): 	0.012 s
+-----------------------------------------------------------------------
+Mixing plane rotation regions: NO.
+Sliding mesh rotation regions: NO.
+Fluid/fluid faces: NO.
+-----------------------------------------------------------------------
+Memory Working Set Current = 234.46 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 267.84 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+----------------------------------------------------------
+BCF --> BCF.GEOMSUBDOM (bridge arrays):
+MESH (0):
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.003 s
+	Fluid Subdom Constructor: 1 subdom(s).
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.002 s
+	Solid Subdom Constructor: 1 subdom(s).
+	Front spread algorithm. Partition count = 28
+	Time (front spread): 0.000 s
+	Net Asm Subdom Constructor: 0 subdom(s).
+	GEOMSUBDOM (0): gi=0 Fluid av=124469 cv=124081 fa=370265 fw=56690 V=7.732974e+01
+	Cache data...OK
+	GEOMSUBDOM (1): gi=1 Solid av=87200 cv=87200 fa=270404 fw=50587 V=9.702647e-01
+	Cache data...OK
+	Setting nb of w-faces...OK (0.003 s).
+	Correcting nb of w-faces...
+	Time(correct_fw_nb)=0.004 s
+
+MESH (0) checking:
+	GEOMSUBDOM (0):fa_s=1609.4575553946933724 fw_s=126.4944392504534250 fw_nb=446484
+	              :d_const(74726)=1.61606e-10 d_linear(70636)=3.2348e-10
+	GEOMSUBDOM (1):fa_s=46.0917218666499195 fw_s=10.7437254729693912 fw_nb=389614
+	              :d_const(12036)=2.18468e-11 d_linear(68064)=4.03959e-09
+MESH (0) checking: OK.
+Time (MDS): 	0.071 s
+----------------------------------------------------------
+-----------------------------------------------------------------------
+Memory Working Set Current = 309.41 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 366.66 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+BCF CHECKSUM DATA (Mesh 0):
+
+BRICK |Level1| Sum:               428541
+FACE_A Area Sum:   G.Fluid        1609.4575553946913260
+FACE_A Area Sum:   G.Solid        46.0917218666501327
+FACE_W Area Sum:                  129.8190823617113665
+FACE_W Nb   Sum:                  455704
+FACE_W min curvatures sum:        -25854.05926514
+FACE_W max curvatures sum:        25528328.28014521
+AV Max Disbalance(Const) :        2.69752e-10 (cid=103878, t={1404, 48, 268}, avid=74912, pid=29360)
+AV Max Disbalance(Linear):        6.12079e-09 (cid=14479, t={1404, 272, 12}, avid=10481, pid=3797)
+-----------------------------------------------------------------------
+
+
+-----------------------------------------------------------------------
+MESHER TOPOLOGY DATA:
+
+BRICKS: Total                 168762
+BRICKS: Fluid                 124369
+BRICKS: Fluid Partial         42771
+BRICKS: Type 1                42771
+BRICKS: Max AV number         3
+BRICKS: |level1| sum          428541
+
+
+AV:     G.Total               211669
+AV:     G.Fluid               124469
+AV:     G.Solid               87200
+
+AV:     G.Fluid Thin Profile    0.03 % (36)
+AV:     G.Solid Thin Profile    0.11 % (100)
+
+AV:     G.Fluid Thin For Mega   0.03 % (36)
+AV:     G.Solid Thin For Mega   0.11 % (100)
+
+AV:     G.Fluid Non-Convex     13.85 % (17236)
+AV:     G.Solid Non-Convex     18.75 % (16349)
+
+AV:     G.Fluid Non-Ess-Convex      2.15 % (2676)
+AV:     G.Solid Non-Ess-Convex      3.67 % (3199)
+
+FACE_A: G.Fluid          (af) 370265 (partially opened 88954)
+FACE_A: G.Solid          (as) 270404 (partially opened 88976)
+
+FACE_W: G.Total                 58588       Brick/Bound
+FACE_W: G.Fluid/Solid    (fs_g) 48689       0           
+FACE_W: G.Fluid/Fluid    (ff_g) 0           0           
+FACE_W: G.Solid/Solid    (ss_g) 0           0           
+FACE_W: G.Fluid/Void     (fv_g) 0           0           
+FACE_W: G.Fluid/External (fe_g) 8001
+FACE_W: G.Solid/External (se_g) 1898
+
+AV/CV max fa count (on brick side):5
+AV/CV max fw count:                5
+AV/CV max fw poly count:           12
+
+MEMORY: Total                   64.433 MB
+MEMORY: Per Brick               0.391 KB
+-----------------------------------------------------------------------
+
+-----------------------------------------------------------------------
+Connectivities information:
+	Number of conns: 0
+-----------------------------------------------------------------------
+	Time (gap size): 	0.017 s
+-----------------------------------------------------------------------
+Memory Working Set Current = 309.45 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 366.66 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+-----------------------------------------------------------------------
+Calculating curvature and tolerance criteria...
+Curvature: min=0 (cid=0) max=1.84092 (cid=13823)
+Tolerance: min=0 (cid=0) max=0.00612467 (cid=135076)
+Calculating curvature and tolerance criteria takes 0.014 s
+-----------------------------------------------------------------------
+MESH Build(FS) finished. Time=0.991 s
+-----------------------------------------------------------------------
+Current CPU = 1 sec
+
+Nx=55
+Ny=22
+Nz=22
+Max BRICK Level=6
+Mesh Level=6
+-----------------CModelBodies2MeshMapper::CollectData started -------------------------------
+	Time (collect mesh base data): 0.002 s.
+	Time (collect model bodies mapping): 0.000 s.
+	Time (collect positive bodies mapping): 0.000 s.
+	Time (collect fluid bodies mapping): 0.000 s.
+-----------------CModelBodies2MeshMapper Report -------------------------------
+FluidDomains 1 SolidDomains 1 VoidDomains 0 
+Domains RefIndexes
+----------------- -------------------------------
+	ModelBodies
+Total resolved Bodies 0 BodySets 0
+
+--------------------------------------------------------------------------
+	Positive geometry Bodies
+Total resolved Bodies 1 BodySets 1
+BodySet 0
+	Bodies list:
+			#0	Name: ;	ID: dcd1761d-be30-42f5-a956-1679432edf01
+	Domains list:mesh type	 (0, 1)		 0 
+
+
+--------------------------------------------------------------------------
+	Fluid regions
+Total resolved Bodies 1 BodySets 1
+BodySet 0	Material: 空气; 
+	Bodies list:
+			#0	Name: ;	ID: dcd1761d-be30-42f5-a956-1679432edf01
+	Domains list:mesh type	 (0, 1)		 0 
+
+
+--------------------------------------------------------------------------
+Collect data takes...0.003 s
+-----------------CModelBodies2MeshMapper::CollectData finished successfully-------------------
+Saving initial mesh in: C:\Users\HJK\Desktop\项目\涡扇发动机\simulation_sw\1\1.fld .
+Storing results...
+	Estimated CPT size=31.715 MB.
+Write section 436 takes 0.000 s
+Write section 101 takes 0.000 s
+Write section 400 takes 0.003 s
+Write section 437 takes 0.004 s
+Write mesh/bricks section: 0.008 s
+Write section 408 takes 0.047 s
+Write section 427 takes 0.004 s
+Write msh format: 0.051 s
+Write section 406 takes 0.008 s
+Write section 405 takes 0.001 s
+Write section 401 takes 0.027 s
+Write section 402 takes 0.024 s
+Write section 407 takes 0.009 s
+Write section 421 takes 0.029 s
+Write section 404 takes 0.003 s
+Write section 416 takes 0.002 s
+Write section 411 takes 0.003 s
+Write section 413 takes 0.000 s
+Write section 432 takes 0.000 s
+Write plain bcf: 0.106 s
+Write section 448 takes 0.003 s
+Write section 446 takes 0.000 s
+Write section 516 takes 0.000 s
+	Time (write bcf): 0.168 s
+X_STACK_LIST::write_x_stack_list4: started...
+X_STACK_LIST::write_x_stack_list4: finished in 0.016 s
+Storing results takes 0.189 s
+-----------------------------------------------------------------------
+Memory Working Set Current = 349.45 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 405.92 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+Cleaning memory...
+-----------------------------------------------------------------------
+Start to free mesher data...
+MMP (gbs): locals=4, allc_sz=5.60 MB (0.00 MB), used_sz=4.74 MB, blk_sz=(0.11 MB/0.83 MB), blks-min-max=2/9 (big 0/0)
+MMP (cpt_rgs): locals=0, allc_sz=0.00 MB (0.00 MB), used_sz=0.00 MB, blk_sz=(0.00 MB/0.00 MB), blks-min-max=0/0 (big 0/0)
+MMP (slv_rgs): locals=0, allc_sz=0.00 MB (0.00 MB), used_sz=0.00 MB, blk_sz=(0.00 MB/0.00 MB), blks-min-max=0/0 (big 0/0)
+MMP (msh): locals=28, allc_sz=25.45 MB (0.00 MB), used_sz=22.93 MB, blk_sz=(0.06 MB/1.72 MB), blks-min-max=6/22 (big 0/0)
+MMP (brx): locals=28, allc_sz=60.81 MB (0.00 MB), used_sz=57.94 MB, blk_sz=(0.19 MB/0.23 MB), blks-min-max=26/28 (big 0/0)
+MMP (bcf): locals=28, allc_sz=139.55 MB (0.00 MB), used_sz=111.47 MB, blk_sz=(0.14 MB/6.66 MB), blks-min-max=15/38 (big 0/0)
+MMP (xsl): locals=28, allc_sz=5.82 MB (0.00 MB), used_sz=5.27 MB, blk_sz=(0.03 MB/0.04 MB), blks-min-max=7/11 (big 0/0)
+Free xsl...            OK	Time=0.004 s
+Free ray collector...  OK	Time=0.000 s
+Free ray intersector...OK	Time=0.000 s
+Free body sets...      OK	Time=0.002 s
+Free Geometry DB takes 0.000 s
+Free mesh conn...      OK	Time=0.000 s
+Free geomsd...         OK	Time=0.000 s
+Free mbricks...        OK	Time=0.001 s
+Free hash info...      OK	Time=0.000 s
+Free bricks-x...       OK	Time=0.000 s
+Free bcf...            OK	Time=0.004 s
+Free mesh h...         OK	Time=0.000 s
+Free bricks arr..      OK	Time=0.000 s
+Free bricks tree...    OK	Time=0.000 s
+Free mesh pools...     OK	Time=0.038 s
+Free bodies mapper...  OK	Time=0.000 s
+Free geom crits...     OK	Time=0.000 s
+Free cpt regions...    OK	Time=0.000 s
+Free peculiar surfs... OK	Time=0.000 s
+Free sw-geometries...  OK	Time=0.000 s
+Free mesher wrk data...OK	Time=0.001 s
+Total free mesher data time: 0.051 s
+-----------------------------------------------------------------------
+Copying... OK
+CPT size=18.812 MB (19725779 bytes).
+Mesh generation normally finished at	4.12.2026	22:6:20
+Mesher CPU = 1 sec
+Mesher is finished at	4.12.2026	22:6:20
+-----------------------------------------------------------------------
+Memory Working Set Current = 101.10 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 131.22 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+-----------------------------------------------------------------------
+Algebra Pool      : mem_usage = 3.69 Mb, allocated count = 0
+-----------------------------------------------------------------------
+Memory Working Set Current = 97.59 Mb, Memory Working Set Peak = 415.27 Mb
+Memory Private Bytes Current = 127.59 Mb, Memory Private Bytes Peak = 428.85 Mb
+Process Threads Number: 35
+Process Threads Number Peak: 35
+-----------------------------------------------------------------------
+Log ended at 04.12.2026	22:06:20

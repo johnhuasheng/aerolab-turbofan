@@ -1,0 +1,316 @@
+{
+  "schema": "AEROLAB-CFX1000-CAD-BOM-v2.0",
+  "engineDesignation": "AEROLAB CF-X1000 High-Bypass Two-Spool Turbofan",
+  "projectDirectory": "C:/Users/HJK/Desktop/项目/涡扇发动机",
+  "units": {
+    "modelCoordinateUnit": "engine_unit",
+    "millimetersPerUnit": 500.0,
+    "fanTipDiameterMm": 2160.0,
+    "nacelleMaxOuterDiameterMm": 2410.0,
+    "overallLengthMm": 6210.0,
+    "designBypassRatio": 8.6,
+    "designOverallPressureRatio": 39.8
+  },
+  "kinematicsSpecification": {
+    "spools": {
+      "N1_LowPressure": {
+        "direction": "+X (Counter-Clockwise looking aft)",
+        "maxRpm": 3150,
+        "drivenModules": ["MOD-01 Fan", "MOD-02 3-Stage LPC", "MOD-06 4-Stage LPT", "MOD-07 LP Splined Shaft"]
+      },
+      "N2_HighPressure": {
+        "direction": "-X (Counter-Rotating relative to N1)",
+        "maxRpm": 12600,
+        "drivenModules": ["MOD-03 6-Stage HPC", "MOD-05 2-Stage Single-Crystal HPT", "MOD-07 HP Hollow Shaft & Bevel Gear"]
+      },
+      "RDS_RadialDriveShaft": {
+        "gearRatioFromN2": 1.2,
+        "bevelTeethRatio": "24:20",
+        "maxRpm": 15120,
+        "axis": "-Y (Vertical power take-off to bottom AGB)"
+      }
+    },
+    "activeMechanisms": {
+      "translatingThrustReverser": {
+        "axialStrokeUnits": 1.02,
+        "axialStrokeMm": 510.0,
+        "blockerDoorCount": 12,
+        "blockerDoorSwingDeg": 54.0,
+        "cascadeGridCount": 8,
+        "hydraulicActuatorCount": 6
+      },
+      "gullWingMaintenanceCowls": {
+        "hingeAxisX": "Top Pylon Crown (y = +2.22, z = ±0.16)",
+        "maxOpenAngleDeg": 62.0,
+        "holdOpenStrutCount": 4
+      },
+      "variableStatorVanes_VSV": {
+        "controlledStages": ["HPC Stage 1", "HPC Stage 2", "HPC Stage 3"],
+        "unisonRingCount": 3,
+        "leverArmCount": 72,
+        "pitchScheduleDeg": { "idleClosed": -24.0, "togaOpen": 0.0 }
+      },
+      "epicyclicMainBearings": {
+        "bearingCount": 5,
+        "cageOrbitalSpeedRatio": 0.42,
+        "rollerSelfSpinRatio": -3.1,
+        "rollingElementsPerBearing": 14,
+        "totalRollingElements": 70
+      }
+    }
+  },
+  "parametricGeometryEquations": {
+    "meridionalFlowpathTables": {
+      "coreOuterRadius_units": [
+        [-3.15, 0.92], [-2.15, 1.02], [-0.65, 0.98], [1.68, 0.63],
+        [2.02, 0.86], [2.98, 0.86], [3.18, 0.72], [3.95, 0.80],
+        [5.85, 1.06], [6.25, 1.00], [7.25, 0.76], [9.00, 0.74]
+      ],
+      "nacelleInnerRadius_units": [
+        [-3.95, 2.08], [-3.35, 2.26], [-1.80, 2.30], [0.80, 2.22],
+        [3.40, 1.98], [5.35, 1.62], [9.00, 1.55]
+      ],
+      "hubInnerRadius_units": [
+        [-3.10, 0.60], [-2.05, 0.54], [-0.65, 0.50], [1.68, 0.51],
+        [2.02, 0.46], [3.18, 0.50], [3.95, 0.55], [5.85, 0.63], [7.20, 0.50]
+      ]
+    },
+    "wideChordFanBladeNURBS": {
+      "bladeCount": 22,
+      "axialStation": -2.98,
+      "hubRadiusMm": 300.0,
+      "spanMm": 780.0,
+      "tipRadiusMm": 1080.0,
+      "rootChordMm": 230.0,
+      "tipChordMm": 380.0,
+      "twistRootRad": 1.02,
+      "twistTipRad": 0.32,
+      "camberRatio": 0.055,
+      "thicknessRatioRootToTip": [0.078, 0.054],
+      "sweepLaw": "dx(eta) = 0.35 * (1.55*eta^2 - 0.68*eta^3 - 0.14*eta)",
+      "dihedralLeanLaw": "dz(eta) = 0.06 * sin(pi * eta)",
+      "airfoilThicknessLaw": "yt(xi) = 5*t*(0.2969*sqrt(xi) - 0.1260*xi - 0.3516*xi^2 + 0.2843*xi^3 - 0.1036*xi^4)"
+    },
+    "lobedExhaustMixer": {
+      "lobeCount": 16,
+      "axialStartMm": 3090.0,
+      "axialEndMm": 3460.0,
+      "meanRadiusMm": 470.0,
+      "amplitudeGrowthLaw": "A(u) = (0.025 + 0.165 * u^1.25) * 500 mm",
+      "polarContourLaw": "r(theta, u) = r_mean(u) + A(u) * cos(16 * theta)"
+    }
+  },
+  "solidWorksStepModels": [
+    { "file": "cad_solidworks/01_CFX1000_Fan_Blade_Solid.step", "solids": 1, "volumeM3": 0.0040, "bboxMm": [-1597.5, 249.0, -107.6, -1174.0, 1080.0, 101.8] },
+    { "file": "cad_solidworks/02_CFX1000_Full_Fan_Rotor_Assembly.step", "solids": 24, "volumeM3": 0.2232, "bboxMm": [-2010.0, -1080.0, -1083.9, -1174.0, 1080.0, 1083.9] },
+    { "file": "cad_solidworks/03_CFX1000_Annular_Combustor_Assembly.step", "solids": 41, "volumeM3": 0.0352, "bboxMm": [919.0, -545.0, -545.0, 1530.0, 545.0, 545.0] },
+    { "file": "cad_solidworks/04_CFX1000_16Lobe_Exhaust_Mixer.step", "solids": 1, "volumeM3": 0.0109, "bboxMm": [3090.0, -555.0, -555.0, 3460.0, 555.0, 555.0] },
+    { "file": "cad_solidworks/05_CFX1000_Turbofan_Cutaway_Assembly.step", "solids": 45, "volumeM3": 2.2022, "bboxMm": [-2010.0, -1203.1, -1203.1, 4190.0, 1203.1, 1090.3] },
+    { "file": "cad_solidworks/06_CFX1000_Internal_Fluid_Domain_CFD.step", "solids": 1, "volumeM3": 45.4912, "bboxMm": [-2600.0, -1425.0, -1425.0, 5100.0, 1425.0, 1425.0] },
+    { "file": "cad_solidworks/07_SolidWorks_Native_Blade_Macro.bas", "type": "SolidWorks_VBA_FeatureTree_Macro" }
+  ],
+  "bomSummary": {
+    "totalModules": 10,
+    "totalSubassemblies": 52,
+    "totalSculptedParts": 1889
+  },
+  "modules": [
+    {
+      "code": "MOD-01",
+      "id": "fan",
+      "name": "碳纤钛包边风扇与进气组",
+      "nameEn": "Carbon-Ti Fan & Splitter",
+      "partCount": 91,
+      "material": "3D 编织碳纤维复合材料叶身 + Ti-6Al-4V 钛合金前缘包边与燕尾榫",
+      "aerodynamicStation": "St.1.8 – St.2.2",
+      "operatingTempRangeC": [-15, 65],
+      "explodeVector": { "axial": -3.25, "radial": 0.42 },
+      "subassemblies": [
+        { "name": "防冰螺旋整流鼻锥", "partCount": 13, "stationX": -3.60, "spool": "n1", "components": ["风扇防冰整流鼻锥 ×1", "鼻锥紧固法兰螺栓 ×12"] },
+        { "name": "风扇轮盘总成", "partCount": 3, "stationX": -2.95, "spool": "n1", "components": ["整体钛合金风扇轮盘 ×1", "风扇前燕尾锁紧压环 ×1", "风扇盘后增压锥鼓 ×1"] },
+        { "name": "碳纤钛包边风扇叶片", "partCount": 22, "stationX": -2.98, "spool": "n1", "components": ["宽弦S掠扭转碳纤钛护套叶片(含燕尾榫根) ×22"] },
+        { "name": "外涵出口导叶 (OGV)", "partCount": 40, "stationX": -2.12, "spool": "stator", "components": ["外涵出口整流导叶 ×40"] },
+        { "name": "分流环与中介支板", "partCount": 13, "stationX": -2.05, "spool": "stator", "components": ["内外涵分流鼻环扇段 ×5", "中介机匣承力支板 ×8"] }
+      ]
+    },
+    {
+      "code": "MOD-02",
+      "id": "lpc",
+      "name": "低压压气机（三级增压级）",
+      "nameEn": "3-Stage LP Booster",
+      "partCount": 205,
+      "material": "Ti-6Al-4V 钛合金带篦齿盘鼓 / 17-4PH 不锈钢导叶",
+      "aerodynamicStation": "St.2.2 – St.2.5",
+      "operatingTempRangeC": [25, 185],
+      "explodeVector": { "axial": -1.85, "radial": 0.45 },
+      "subassemblies": [
+        { "name": "进口整流导叶 (IGV)", "partCount": 28, "stationX": -2.32, "spool": "stator" },
+        { "name": "第 1 级转子与叶片", "partCount": 27, "stationX": -1.62, "spool": "n1", "components": ["带篦齿转子盘 ×1", "转子叶片 ×26"] },
+        { "name": "第 1 级静子叶栅", "partCount": 28, "stationX": -1.44, "spool": "stator" },
+        { "name": "第 2 级转子与叶片", "partCount": 29, "stationX": -1.26, "spool": "n1", "components": ["带篦齿转子盘 ×1", "转子叶片 ×28"] },
+        { "name": "第 2 级静子叶栅", "partCount": 30, "stationX": -1.08, "spool": "stator" },
+        { "name": "第 3 级转子与叶片", "partCount": 31, "stationX": -0.90, "spool": "n1", "components": ["带篦齿转子盘 ×1", "转子叶片 ×30"] },
+        { "name": "第 3 级静子叶栅", "partCount": 32, "stationX": -0.72, "spool": "stator" }
+      ]
+    },
+    {
+      "code": "MOD-03",
+      "id": "hpc",
+      "name": "高压压气机与联动 VSV 机构",
+      "nameEn": "6-Stage HPC & Active VSV",
+      "partCount": 527,
+      "material": "前级 Ti-6246 钛合金 / 后级 Inconel 718 镍基高温合金",
+      "aerodynamicStation": "St.2.5 – St.3.0",
+      "operatingTempRangeC": [160, 640],
+      "explodeVector": { "axial": -0.55, "radial": 0.48 },
+      "subassemblies": [
+        { "name": "第 1 级高压转子", "partCount": 33, "stationX": -0.52, "spool": "n2" },
+        { "name": "第 1 级高压静子 (可调 VSV)", "partCount": 32, "stationX": -0.34, "kinematics": "vsvVane" },
+        { "name": "第 2 级高压转子", "partCount": 35, "stationX": -0.16, "spool": "n2" },
+        { "name": "第 2 级高压静子 (可调 VSV)", "partCount": 34, "stationX": 0.02, "kinematics": "vsvVane" },
+        { "name": "第 3 级高压转子", "partCount": 37, "stationX": 0.20, "spool": "n2" },
+        { "name": "第 3 级高压静子 (可调 VSV)", "partCount": 36, "stationX": 0.38, "kinematics": "vsvVane" },
+        { "name": "第 4 级高压转子", "partCount": 39, "stationX": 0.56, "spool": "n2" },
+        { "name": "第 4 级高压静子", "partCount": 38, "stationX": 0.74, "spool": "stator" },
+        { "name": "第 5 级高压转子", "partCount": 41, "stationX": 0.92, "spool": "n2" },
+        { "name": "第 5 级高压静子", "partCount": 40, "stationX": 1.10, "spool": "stator" },
+        { "name": "第 6 级高压转子", "partCount": 43, "stationX": 1.28, "spool": "n2" },
+        { "name": "第 6 级高压静子", "partCount": 42, "stationX": 1.46, "spool": "stator" },
+        { "name": "VSV 可变静子联动机构", "partCount": 77, "stationX": 0.05, "kinematics": "vsvRing+vsvArm", "components": ["联动钢环 ×3", "调节摇臂 ×72", "液压伺服作动筒 ×2"] }
+      ]
+    },
+    {
+      "code": "MOD-04",
+      "id": "comb",
+      "name": "环形燃烧室与双油路喷嘴",
+      "nameEn": "Annular Combustor & Fuel",
+      "partCount": 145,
+      "material": "Haynes 188 高温合金 + 36 块激光微孔陶瓷隔热瓦 + TBC 热障涂层",
+      "aerodynamicStation": "St.3.0 – St.4.0",
+      "operatingTempRangeC": [420, 1680],
+      "explodeVector": { "axial": 0.95, "radial": 0.62 },
+      "subassemblies": [
+        { "name": "气膜冷却环形火焰筒", "partCount": 15, "stationX": 2.55, "components": ["外环火焰筒扇段 ×5", "内环火焰筒扇段 ×5", "头部隔热穹顶扇段 ×5"] },
+        { "name": "陶瓷发散冷却隔热瓦", "partCount": 36, "stationX": 2.53 },
+        { "name": "双环燃油分配总管", "partCount": 2, "stationX": 1.90 },
+        { "name": "双级轴向旋流杯", "partCount": 18, "stationX": 2.04 },
+        { "name": "锻造弯头喷油嘴总成", "partCount": 54, "stationX": 1.98, "components": ["高压雾化喷油嘴 ×18", "安装座六角法兰螺栓 ×36"] },
+        { "name": "喷油嘴供油支路", "partCount": 18, "stationX": 1.92 },
+        { "name": "高能电嘴点火系统", "partCount": 2, "stationX": 2.26 }
+      ]
+    },
+    {
+      "code": "MOD-05",
+      "id": "hpt",
+      "name": "单晶气冷高压涡轮组件",
+      "nameEn": "2-Stage Single-Crystal HPT",
+      "partCount": 134,
+      "material": "CMSX-4 第二代单晶镍基超合金 + 气膜冷却与叶冠封严齿",
+      "aerodynamicStation": "St.4.0 – St.4.5",
+      "operatingTempRangeC": [520, 1520],
+      "explodeVector": { "axial": 2.05, "radial": 0.50 },
+      "subassemblies": [
+        { "name": "第 1 级气冷导向器", "partCount": 24, "stationX": 3.16, "spool": "stator" },
+        { "name": "第 1 级单晶涡轮转子", "partCount": 33, "stationX": 3.39, "spool": "n2", "components": ["粉末冶金涡轮盘 ×1", "带冠单晶涡轮叶片 ×32"] },
+        { "name": "第 2 级气冷导向器", "partCount": 26, "stationX": 3.64, "spool": "stator" },
+        { "name": "第 2 级单晶涡轮转子", "partCount": 35, "stationX": 3.87, "spool": "n2", "components": ["粉末冶金涡轮盘 ×1", "带冠单晶涡轮叶片 ×34"] },
+        { "name": "涡轮盘间紧固组件", "partCount": 16, "stationX": 3.63, "spool": "n2" }
+      ]
+    },
+    {
+      "code": "MOD-06",
+      "id": "lpt",
+      "name": "四级低压涡轮与后承力机匣",
+      "nameEn": "4-Stage LPT & Rear Frame",
+      "partCount": 281,
+      "material": "Rene 80 镍基合金 / γ-TiAl 轻质钛铝金属间化合物叶片",
+      "aerodynamicStation": "St.4.5 – St.5.0",
+      "operatingTempRangeC": [380, 960],
+      "explodeVector": { "axial": 3.35, "radial": 0.52 },
+      "subassemblies": [
+        { "name": "第 1 级低压涡轮", "partCount": 61, "stationX": 4.25, "spool": "n1+stator", "components": ["导向叶 ×28", "涡轮盘 ×1", "带冠转子叶 ×32"] },
+        { "name": "第 2 级低压涡轮", "partCount": 65, "stationX": 4.71, "spool": "n1+stator", "components": ["导向叶 ×30", "涡轮盘 ×1", "带冠转子叶 ×34"] },
+        { "name": "第 3 级低压涡轮", "partCount": 69, "stationX": 5.17, "spool": "n1+stator", "components": ["导向叶 ×32", "涡轮盘 ×1", "带冠转子叶 ×36"] },
+        { "name": "第 4 级低压涡轮", "partCount": 73, "stationX": 5.63, "spool": "n1+stator", "components": ["导向叶 ×34", "涡轮盘 ×1", "带冠转子叶 ×38"] },
+        { "name": "涡轮后承力框架 (TRF)", "partCount": 13, "stationX": 6.12, "spool": "stator", "components": ["后承力内毂 ×1", "排气承力支板 ×12"] }
+      ]
+    },
+    {
+      "code": "MOD-07",
+      "id": "shaft",
+      "name": "花键同心轴系、封严与五腔轴承",
+      "nameEn": "Splined Spools, Seals & Bearings",
+      "partCount": 113,
+      "material": "300M 超高强合金钢花键轴 / M50NiL 轴承钢 / 黄铜保持架",
+      "aerodynamicStation": "Centerline Transmission",
+      "operatingTempRangeC": [75, 195],
+      "explodeVector": { "axial": 0.0, "radial": 0.0 },
+      "subassemblies": [
+        { "name": "双同心高低压花键轴", "partCount": 5, "components": ["贯通式低压主轴 ×1", "前后24齿渐开线花键套 ×2", "防松锁紧大圆螺母 ×1", "大直径空心高压主轴 ×1"] },
+        { "name": "中央锥齿轮动力提取副", "partCount": 2, "stationX": -0.92, "components": ["高压轴24齿主动锥齿轮 ×1", "径向传动轴20齿上从动锥齿轮 ×1"] },
+        { "name": "多刃迷宫篦齿封严环", "partCount": 6 },
+        { "name": "轴承座承力锥壳", "partCount": 10 },
+        { "name": "#1 风扇主推力球轴承", "partCount": 18, "stationX": -2.72, "spool": "n1", "kinematics": "epicyclicBall" },
+        { "name": "#2 低压前滚柱轴承", "partCount": 18, "stationX": -1.82, "spool": "n1", "kinematics": "epicyclicRoller" },
+        { "name": "#3 高压前推力球轴承", "partCount": 18, "stationX": -0.72, "spool": "n2", "kinematics": "epicyclicBall" },
+        { "name": "#4 高压后滚柱轴承", "partCount": 18, "stationX": 3.98, "spool": "n2", "kinematics": "epicyclicRoller" },
+        { "name": "#5 低压后滚柱轴承", "partCount": 18, "stationX": 5.92, "spool": "n1", "kinematics": "epicyclicRoller" }
+      ]
+    },
+    {
+      "code": "MOD-08",
+      "id": "noz",
+      "name": "16瓣波瓣混合器与锯齿尾喷管",
+      "nameEn": "16-Lobe Mixer & Chevron Nozzle",
+      "partCount": 29,
+      "material": "Inconel 625 高温合金 / CMC 陶瓷基复合材料尾锥",
+      "aerodynamicStation": "St.5.0 – St.8.0",
+      "operatingTempRangeC": [280, 680],
+      "explodeVector": { "axial": 4.85, "radial": 0.45 },
+      "subassemblies": [
+        { "name": "三维波瓣排气混合器", "partCount": 5, "stationX": 6.55 },
+        { "name": "核心排气喷管与锯齿", "partCount": 23, "stationX": 7.16, "components": ["收敛喷管扇段 ×5", "核心降噪锯齿瓣 ×18"] },
+        { "name": "中心排气尾锥", "partCount": 1, "stationX": 7.20 }
+      ]
+    },
+    {
+      "code": "MOD-09",
+      "id": "case",
+      "name": "短舱、可动反推力与鸥翼舱门",
+      "nameEn": "Nacelle, Working Reverser & Cowls",
+      "partCount": 306,
+      "material": "航空珠光碳纤短舱 / 镜面防冰钛唇口 / 铝合金反推阻流门",
+      "aerodynamicStation": "Outer Nacelle & Core Casings",
+      "operatingTempRangeC": [-35, 320],
+      "explodeVector": { "axial": 0.0, "radial": 1.75 },
+      "subassemblies": [
+        { "name": "镜面防冰进气前唇口", "partCount": 5, "stationX": -3.70 },
+        { "name": "吸音内衬与包容机匣", "partCount": 5, "stationX": -2.90 },
+        { "name": "鸥翼式前风扇维护舱门", "partCount": 14, "kinematics": "gullWingCowl+cowlStrut" },
+        { "name": "可动平移反推力外滑罩", "partCount": 5, "stationX": 2.90, "kinematics": "revSleeve" },
+        { "name": "可动反推叶栅与阻流门", "partCount": 26, "stationX": 1.40, "kinematics": "blockerDoor+revRod", "components": ["反推导流叶栅框 ×8", "液压作动活塞杆 ×6", "翻转阻流门 ×12"] },
+        { "name": "外涵降噪锯齿喷口", "partCount": 20, "stationX": 5.55, "kinematics": "revSleeve" },
+        { "name": "分段式核心承力机匣", "partCount": 30 },
+        { "name": "翼吊挂架总成 (Pylon)", "partCount": 1, "stationX": 0.80 },
+        { "name": "机匣法兰紧固螺栓群", "partCount": 200 }
+      ]
+    },
+    {
+      "code": "MOD-10",
+      "id": "pipe",
+      "name": "附件齿轮箱、FADEC 与外部管网",
+      "nameEn": "AGB, FADEC & Fluid Dressings",
+      "partCount": 58,
+      "material": "铸造铝镁齿轮箱 / 321 不锈钢引气波纹管 / 航空多色流体硬管",
+      "aerodynamicStation": "Lower Accessory & Dressings",
+      "operatingTempRangeC": [20, 165],
+      "explodeVector": { "axial": -0.20, "radial": 2.15 },
+      "subassemblies": [
+        { "name": "附件齿轮箱与泵组 (AGB)", "partCount": 6, "stationX": -1.05, "components": ["AGB壳体 ×1", "旋转径向传动轴RDS ×1", "IDG发电机 ×1", "ATS空气起动机 ×1", "HMU燃油计量泵 ×1", "双联滑油泵 ×1"] },
+        { "name": "滑油箱与电子控制器", "partCount": 2, "components": ["钛合金滑油箱 ×1", "双通道FADEC电子控制器 ×1"] },
+        { "name": "高压引气与流体管路网", "partCount": 18, "components": ["防冰与环控引气波纹总管 ×2", "分色燃油/滑油/液压/传感管路 ×16"] },
+        { "name": "管路固定双耳卡箍", "partCount": 32 }
+      ]
+    }
+  ]
+}

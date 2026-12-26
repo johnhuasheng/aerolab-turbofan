@@ -1,0 +1,111 @@
+{
+    "version": 0,
+    "model_name": "CFX1000_Exhaust_FlowSim.SLDPRT",
+    "project_name": "项目(1)TakeoffSLS",
+    "config_name": "默认",
+    "project_path": "C:\\Users\\HJK\\Desktop\\项目\\涡扇发动机\\simulation_sw\\1\\1.xmlconfig",
+    "finished": true,
+    "mesh": {
+        "cells_total": 1033065,
+        "cells_fluid": 1033065,
+        "cells_solid": 576597,
+        "cells_fluid_containing_solid": 268822
+    },
+    "telemetry": {
+        "prepare_geometry_finished": "18:10:33+0800",
+        "prepare_geometry_total_time": 13,
+        "cpu_time_solver_total": 2632,
+        "iteration": 3791,
+        "travel": 2.016489361702128,
+        "phys_time": 0.0,
+        "time_step": 0.0,
+        "last_iteration_finished": "18:53:59+0800",
+        "cpu_time_per_last_iter": 1,
+        "cpu_time_left": 2238,
+        "iterations_per_travel": 1885
+    },
+    "goals": [
+        {
+            "goal": {
+                "name": "GG 力 (X) 1",
+                "unit": "force",
+                "value": 92923.45386545359,
+                "progress": 98.2,
+                "criteria": 663.0028610987194,
+                "delta": 674.7729399270029,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG 质量流量 1",
+                "unit": "mass flow",
+                "value": 102.26709065231981,
+                "progress": 100.0,
+                "criteria": 1.6261938961325648,
+                "delta": 0.3917457954893564,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG 平均值 速度 (X) 2",
+                "unit": "speed and velocity",
+                "value": 107.64213697456594,
+                "progress": 100.0,
+                "criteria": 1.7569769516962228,
+                "delta": 0.13162749439942445,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG 质量流量 3",
+                "unit": "mass flow",
+                "value": 21.462653763660462,
+                "progress": 22.2,
+                "criteria": 0.2482147313352774,
+                "delta": 1.1155969194983868,
+                "use_in_convergence": true
+            }
+        },
+        {
+            "goal": {
+                "name": "SG 平均值 速度 (X) 4",
+                "unit": "speed and velocity",
+                "value": 214.36743184869098,
+                "progress": 32.7,
+                "criteria": 2.797135834121504,
+                "delta": 8.534715797483045,
+                "use_in_convergence": true
+            }
+        }
+    ],
+    "settings": {
+        "default_fluids": [
+            "空气"
+        ],
+        "analysis_type": "external",
+        "heat_conduction_in_solids": false,
+        "radiation": false,
+        "time_dependent": false,
+        "gravity": false,
+        "flow_type": "laminar and turbulent",
+        "cavitation": false,
+        "high_mach_number": true,
+        "free_surface": false,
+        "structural": false,
+        "electromagnetism": false
+    },
+    "system_info": {
+        "product_name": "Flow Simulation 2025  x64 / 6875 / SOLVER ver. efd_dev.5608_04.02.2022+HMN_Inlet_Rework_V1+HMN_Inlet_Rework_V2",
+        "cad_version": "SOLIDWORKS 2025 SP5.0",
+        "computer_name": "DESKTOP-BOTHGK7",
+        "user_name": "HJK",
+        "os": "Windows 11 (or higher) (Version 10.0.26200)",
+        "cpu": "Intel(R) Core(TM) i7-14700HX",
+        "number_of_cores": 28,
+        "memory_avail": 19033,
+        "memory_total": 32476
+    }
+}

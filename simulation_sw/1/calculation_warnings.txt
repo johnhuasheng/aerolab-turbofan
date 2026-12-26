@@ -1,0 +1,9 @@
+2026-Dec-04 22:11:50
+Computer name:	DESKTOP-BOTHGK7
+Number of cores used in calculation:	28
+Configuration name:	默认
+Project name:	项目(1)TakeoffSLS
+
+Warnings on last iteration: 
+1. 该流场为低马赫数，不建议使用 ?高马赫数流动? 选项。 :
+	最大马赫数=1.3396

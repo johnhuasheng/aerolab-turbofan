@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>AEROLAB PRO · 高涵道比涡扇发动机全零件精雕数字孪生实验室</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{
+  --card:rgba(255,255,255,.88);--card-solid:#ffffff;
+  --ink:#121c29;--ink2:#334155;--sub:#64748b;--muted:#94a3b8;
+  --line:rgba(15,23,42,.09);--line-strong:rgba(15,23,42,.15);
+  --brand:#10b981;--brand-dark:#059669;--brand-glow:rgba(16,185,129,.28);
+  --acc:#2563eb;--warn:#f97316;--danger:#ef4444;--dark-btn:#161e2b;
+  --shadow:0 10px 32px rgba(15,28,46,.11),0 1px 2px rgba(15,28,46,.05);
+}
+body.dark{
+  --card:rgba(15,23,36,.86);--card-solid:#141f30;
+  --ink:#f1f5f9;--ink2:#cbd5e1;--sub:#94a3b8;--muted:#64748b;
+  --line:rgba(148,163,184,.13);--line-strong:rgba(148,163,184,.24);
+  --dark-btn:#3b82f6;
+  --shadow:0 12px 36px rgba(0,0,0,.48),0 1px 0 rgba(255,255,255,.06) inset;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;color:var(--ink);font-family:"Inter","Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:12.5px;background:#dfe6ef;user-select:none}
+canvas#gl{position:fixed;inset:0;z-index:1;display:block;outline:none}
+#labels{position:fixed;inset:0;z-index:5;pointer-events:none;overflow:hidden}
+
+.card{position:fixed;z-index:20;background:var(--card);border:1px solid var(--line-strong);box-shadow:var(--shadow);border-radius:13px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:background .28s,border-color .28s}
+
+/* Top Navigation Bar (Compact so all controls fit cleanly inside 1440px without scrolling!) */
+#top{top:10px;left:12px;right:12px;height:46px;display:flex;align-items:center;gap:5.5px;padding:0 10px;overflow-x:auto;overflow-y:hidden}
+#top::-webkit-scrollbar{height:0}
+.brand{display:flex;align-items:center;gap:7px;flex:none}
+.brand-mark{width:27px;height:27px;border-radius:7px;background:#121923;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.22)}
+.brand-mark svg{width:17px;height:17px}
+.brand-txt b{font-size:13.5px;letter-spacing:1.5px;font-weight:800;color:var(--ink);white-space:nowrap}
+.brand-txt b em{font-style:normal;font-size:9px;letter-spacing:.6px;background:linear-gradient(135deg,#10b981,#059669);color:#fff;padding:1px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}
+.brand-txt span{display:block;font-size:9.5px;color:var(--sub);margin-top:-1px;white-space:nowrap}
+.sp{flex:1;min-width:2px}
+
+.seg-group{display:flex;align-items:center;background:rgba(148,163,184,.14);padding:2px;border-radius:8px;gap:1.5px;flex:none}
+.seg-group button{border:none;background:transparent;box-shadow:none;padding:4.5px 7.5px;border-radius:6px;font-size:11px;font-weight:600;color:var(--ink2);cursor:pointer;transition:.15s;white-space:nowrap}
+.seg-group button:hover{color:var(--ink)}
+.seg-group button.on{background:var(--card-solid);color:var(--ink);box-shadow:0 2px 6px rgba(0,0,0,.11)}
+
+.btn{font:inherit;background:var(--card-solid);color:var(--ink2);border:1px solid var(--line-strong);border-radius:7.5px;padding:5px 8px;cursor:pointer;font-weight:600;font-size:11px;white-space:nowrap;display:inline-flex;align-items:center;gap:3.5px;transition:.15s;flex:none}
+.btn:hover{border-color:var(--brand);color:var(--brand)}
+.btn.on{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 3px 10px var(--brand-glow)}
+.btn.warn-on{background:var(--warn);color:#fff;border-color:var(--warn);box-shadow:0 3px 10px rgba(249,115,22,.32)}
+.btn.danger-on{background:var(--danger);color:#fff;border-color:var(--danger);box-shadow:0 3px 10px rgba(239,68,68,.35)}
+.btn.dark-cta{background:var(--dark-btn);color:#fff;border-color:var(--dark-btn)}
+.btn.dark-cta:hover{opacity:.9;color:#fff}
+.badge-total{padding:4.5px 10px;border-radius:20px;background:rgba(16,185,129,.12);color:var(--brand-dark);font-weight:700;font-size:11px;border:1px solid rgba(16,185,129,.26);white-space:nowrap;flex:none}
+body.dark .badge-total{color:#34d399}
+.vsep{width:1px;height:26px;background:var(--line-strong);flex:none}
+
+/* Left Explorer Panel */
+#left{top:68px;left:12px;width:262px;bottom:88px;display:flex;flex-direction:column;padding:10px 9px;overflow:hidden}
+.sec-hd{display:flex;align-items:center;justify-content:space-between;padding:0 4px 7px}
+.sec-hd h3{font-size:11px;letter-spacing:1.1px;color:var(--sub);font-weight:700;text-transform:uppercase}
+.mini-links{display:flex;gap:8px}
+.mini-links a{font-size:11px;color:var(--acc);cursor:pointer;text-decoration:none;font-weight:600}
+.mini-links a:hover{text-decoration:underline}
+.search-box{position:relative;margin-bottom:7px}
+.search-box input{width:100%;padding:6.5px 24px 6.5px 9px;border-radius:8px;border:1px solid var(--line-strong);background:rgba(148,163,184,.08);color:var(--ink);font:inherit;font-size:11.5px;outline:none}
+.search-box input:focus{border-color:var(--brand);background:var(--card-solid)}
+.search-box i{position:absolute;right:8px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--muted);cursor:pointer;font-size:12px;display:none}
+
+#list{flex:1;overflow-y:auto;padding-right:2px}
+#list::-webkit-scrollbar,#right::-webkit-scrollbar{width:4.5px}
+#list::-webkit-scrollbar-thumb,#right::-webkit-scrollbar-thumb{background:rgba(148,163,184,.35);border-radius:4px}
+.g{border-radius:8.5px;margin-bottom:2.5px;border:1px solid transparent;transition:.14s}
+.g.on{background:rgba(16,185,129,.08);border-color:rgba(16,185,129,.32)}
+.gh{display:flex;align-items:center;gap:6.5px;padding:6.5px 7px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--ink)}
+.gh:hover{background:rgba(148,163,184,.10)}
+.gh .dot{width:8.5px;height:8.5px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(255,255,255,.65)}
+.gh .gn{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
+.gh .cnt{font-size:10.5px;color:var(--sub);font-variant-numeric:tabular-nums}
+.gh .eye{width:20px;height:20px;border-radius:5px;display:inline-flex;align-items:center;justify-content:center;color:var(--sub);font-size:11.5px;border:none;background:transparent;cursor:pointer;padding:0}
+.gh .eye:hover{background:rgba(148,163,184,.2);color:var(--ink)}
+.g.hid{opacity:.42}
+.subs{display:none;padding:2px 4px 5px 20px}
+.g.open .subs{display:block}
+.s{padding:4px 7px;border-radius:6px;cursor:pointer;color:var(--ink2);display:flex;align-items:center;font-size:11px;gap:5px}
+.s:hover{background:rgba(148,163,184,.12)}
+.s.on{background:rgba(249,115,22,.15);color:#ea580c;font-weight:700}
+body.dark .s.on{color:#fb923c}
+.s em{margin-left:auto;font-style:normal;color:var(--muted);font-size:10px;font-variant-numeric:tabular-nums}
+
+.flow-legend{padding-top:7px;margin-top:5px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:4px 6px;font-size:10.5px;color:var(--sub)}
+.flow-legend span{display:flex;align-items:center;gap:5px}
+.flow-legend i{width:7.5px;height:7.5px;border-radius:50%;display:inline-block}
+
+/* Center Overlays */
+#heroTitle{position:fixed;z-index:12;left:286px;top:68px;pointer-events:none;padding:6px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#heroTitle h1{font-size:19px;font-weight:800;letter-spacing:.8px;color:var(--ink)}
+#heroTitle p{font-size:10px;letter-spacing:1.2px;color:var(--sub);font-weight:600;margin-top:1px}
+
+#topFloatBar{position:fixed;z-index:18;left:50%;top:68px;transform:translateX(-50%);padding:5.5px 13px;border-radius:22px;display:flex;align-items:center;gap:9px;font-size:11px}
+#topFloatBar label{font-weight:700;color:var(--ink2);white-space:nowrap}
+#topFloatBar input[type=range]{width:115px;accent-color:var(--brand);cursor:pointer}
+#topFloatBar select{font:inherit;font-size:11px;border:1px solid var(--line-strong);border-radius:6px;padding:2px 5px;background:var(--card-solid);color:var(--ink);outline:none}
+
+#laserBar{position:fixed;z-index:18;left:50%;top:108px;transform:translateX(-50%);padding:5.5px 14px;border-radius:20px;display:none;align-items:center;gap:9px;font-size:11px;border-color:rgba(6,182,212,.45)}
+#laserBar input[type=range]{width:145px;accent-color:#06b6d4;cursor:pointer}
+#laserBar select{font:inherit;font-size:11px;border:1px solid var(--line-strong);border-radius:6px;padding:2px 8px;background:var(--card-solid);color:var(--ink);outline:none;min-width:104px}
+
+#camBar{position:fixed;z-index:18;left:286px;bottom:94px;display:flex;gap:4.5px;flex-wrap:wrap}
+#camBar button{padding:4.5px 8.5px;font-size:11px;border-radius:7px;opacity:.92}
+
+#thermalLegend{position:fixed;z-index:18;right:332px;top:68px;padding:6px 11px;border-radius:10px;display:none;align-items:center;gap:7px;font-size:10.5px;font-weight:700}
+#thermalLegend .grad{width:110px;height:7.5px;border-radius:4px;background:linear-gradient(90deg,#1d4ed8,#06b6d4,#22c55e,#eab308,#f97316,#ef4444,#fff7ed)}
+
+#banner{position:fixed;z-index:24;left:286px;top:68px;background:#0f172a;color:#f8fafc;padding:6.5px 14px;border-radius:18px;font-size:11px;font-weight:600;box-shadow:0 6px 22px rgba(0,0,0,.32);display:none;align-items:center;gap:9px;max-width:calc(100vw - 750px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border:1px solid rgba(56,189,248,.35)}
+#banner button{padding:3px 9px;font-size:11px;border-radius:12px;background:#10b981;color:#fff;border:none;cursor:pointer;font-weight:700}
+
+/* Right Panel with Tabs */
+#right{top:68px;right:12px;width:308px;bottom:88px;padding:11px 13px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.rtabs{display:flex;background:rgba(148,163,184,.14);padding:2.5px;border-radius:8px;gap:2px}
+.rtabs button{flex:1;border:none;background:transparent;padding:5px 6px;border-radius:6px;font:inherit;font-size:11.5px;font-weight:700;color:var(--sub);cursor:pointer}
+.rtabs button.on{background:var(--card-solid);color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.09)}
+
+.mod-tag{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:700;padding:2px 7px;border-radius:5px;background:rgba(37,99,235,.12);color:var(--acc)}
+body.dark .mod-tag{color:#60a5fa}
+#infoTitle{font-size:15.5px;font-weight:800;margin:5px 0 2px;line-height:1.3}
+#infoSub{font-size:11px;color:var(--sub);margin-bottom:7px}
+.act-row{display:flex;gap:6px;margin-bottom:7px}
+.act-row .btn{flex:1;justify-content:center;padding:5px 7px;font-size:11px}
+.kv-grid{display:grid;grid-template-columns:1fr 1fr;gap:5.5px;margin-bottom:7px}
+.kv-box{background:rgba(148,163,184,.09);border:1px solid var(--line);border-radius:7.5px;padding:5.5px 7.5px}
+.kv-box span{display:block;font-size:10px;color:var(--sub)}
+.kv-box b{display:block;font-size:11.5px;font-weight:700;color:var(--ink);margin-top:2px;line-height:1.28}
+#infoDesc{font-size:11.5px;line-height:1.65;color:var(--ink2)}
+.bullet-list{margin-top:6px;padding-left:14px;color:var(--sub);font-size:11px;line-height:1.56}
+.bullet-list li{margin-bottom:2.5px}
+
+/* Lab & Test-Cell Controls inside Right Panel */
+.lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:5.5px;margin-top:4px}
+.lab-grid .btn{justify-content:center;padding:6.5px 6px}
+
+.telem-box{margin-top:auto;padding-top:9px;border-top:1px solid var(--line-strong)}
+.telem-grid{display:grid;grid-template-columns:1fr 1fr;gap:5.5px;margin-top:5px}
+.t-card{background:rgba(148,163,184,.08);border-radius:7.5px;padding:5.5px 8px;border:1px solid var(--line)}
+.t-card span{font-size:10px;color:var(--sub);display:block}
+.t-card b{font-size:16px;font-weight:800;font-variant-numeric:tabular-nums}
+.t-card u{font-size:10px;text-decoration:none;color:var(--sub);margin-left:2px}
+.chart-wrap{margin-top:7px;background:rgba(148,163,184,.07);border:1px solid var(--line);border-radius:8px;padding:6px 7px 4px}
+.chart-hd{display:flex;justify-content:space-between;font-size:10px;color:var(--sub);margin-bottom:2px}
+.chart-hd em{font-style:normal;display:flex;gap:7px}
+
+/* Bottom Simulation Control Dock */
+#dock{left:12px;right:12px;bottom:10px;height:66px;display:flex;align-items:center;gap:8px;padding:0 12px;overflow-x:auto;overflow-y:hidden}
+#dock::-webkit-scrollbar{height:0}
+#bRun{background:linear-gradient(135deg,#22c55e,#10b981);color:#fff;border:none;padding:8px 13px;border-radius:8.5px;font-weight:700;font-size:12px;box-shadow:0 4px 12px rgba(16,185,129,.34);cursor:pointer;white-space:nowrap;flex:none}
+#bRun.paused{background:var(--card-solid);color:var(--ink2);border:1px solid var(--line-strong);box-shadow:none}
+.preset-row{display:flex;gap:3.5px;flex:none}
+.preset-row button{padding:5px 7.5px;font-size:11px;border-radius:6px}
+.thr-box{display:flex;flex-direction:column;gap:3px;min-width:135px;flex:1;max-width:205px}
+.thr-box label{display:flex;justify-content:space-between;font-size:10.5px;color:var(--sub);font-weight:600}
+.thr-box label b{color:var(--ink);font-variant-numeric:tabular-nums}
+.thr-box input[type=range]{width:100%;accent-color:var(--brand);cursor:pointer}
+
+.rpm-gauge{min-width:104px;flex:none}
+.rpm-gauge .ghd{display:flex;justify-content:space-between;align-items:baseline;gap:4px}
+.rpm-gauge .ghd span{font-size:10px;color:var(--sub);font-weight:600}
+.rpm-gauge .ghd small{font-size:9.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rpm-gauge b{font-size:17px;font-weight:800;font-variant-numeric:tabular-nums}
+.rpm-gauge .bar{height:4px;background:rgba(148,163,184,.22);border-radius:3px;overflow:hidden;margin-top:2px}
+.rpm-gauge .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#10b981,#eab308,#ef4444)}
+
+.tog-group{display:flex;gap:4.5px;flex:none}
+
+/* 3D Callout Pins */
+.lb{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;transition:opacity .2s}
+.lb span{background:var(--card-solid);border:1px solid var(--line-strong);border-radius:14px;padding:2.5px 9px;font-size:10.5px;font-weight:700;color:var(--ink);box-shadow:0 3px 10px rgba(0,0,0,.13);white-space:nowrap}
+.lb:after{content:"";width:1px;height:26px;background:linear-gradient(var(--sub),transparent);order:1}
+.lb:before{content:"";order:2;width:6px;height:6px;border-radius:50%;background:var(--brand);margin-top:-3px;box-shadow:0 0 0 3px rgba(16,185,129,.25)}
+
+#tip{position:fixed;z-index:40;pointer-events:none;background:#0f172a;color:#f8fafc;padding:5px 10px;border-radius:7px;font-size:11px;font-weight:600;display:none;box-shadow:0 4px 14px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.12)}
+#load{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;background:#eef2f6;color:#121c29;font-weight:700;letter-spacing:2px;transition:opacity .45s}
+
+/* Scientific CFD & Thermodynamics Workbench Modal (Draggable + Zero-Overflow Dockable!) */
+#sciModal{position:fixed;z-index:60;left:50%;top:50%;transform:translate(-50%,-50%);width:min(930px,calc(100vw - 32px));max-height:calc(100vh - 84px);display:none;flex-direction:column;overflow:hidden;border:1px solid rgba(14,165,233,.48);box-shadow:0 24px 64px rgba(10,20,38,.36)}
+#sciModal.open{display:flex}
+#sciModal.docked{left:auto!important;top:66px!important;right:12px!important;bottom:86px!important;transform:none!important;width:436px;max-height:none}
+#sciModal.docked .sci-body{grid-template-columns:1fr;overflow-x:hidden;padding:10px 11px}
+#sciModal.docked .sci-hd h2 em{display:none}
+#sciModal.docked .sci-tabs button{padding:5px 7px;font-size:10.5px}
+.sci-hd{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;background:linear-gradient(90deg,rgba(14,165,233,.15),rgba(16,185,129,.11));border-bottom:1px solid var(--line-strong);cursor:move}
+.sci-hd h2{font-size:13px;font-weight:800;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.sci-hd h2 em{font-style:normal;font-size:9px;background:#0284c7;color:#fff;padding:2px 6px;border-radius:10px;flex:none}
+.sci-tabs{display:flex;gap:4px;padding:7px 14px 0;background:rgba(148,163,184,.05);border-bottom:1px solid var(--line)}
+.sci-tabs button{border:none;background:transparent;padding:6px 12px;font:inherit;font-size:11.5px;font-weight:700;color:var(--sub);cursor:pointer;border-bottom:2.5px solid transparent;margin-bottom:-1px}
+.sci-tabs button.on{color:#0284c7;border-bottom-color:#0284c7}
+body.dark .sci-tabs button.on{color:#38bdf8;border-bottom-color:#38bdf8}
+.sci-body{display:grid;grid-template-columns:1.15fr 1fr;gap:12px;padding:12px 14px;overflow-y:auto}
+.sci-col{display:flex;flex-direction:column;gap:9px;min-width:0}
+.sci-box{background:rgba(148,163,184,.08);border:1px solid var(--line-strong);border-radius:10px;padding:9px 11px}
+.sci-box h4{font-size:11.5px;font-weight:800;color:var(--ink);margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;gap:6px}
+#lbmCanvas{width:100%;height:202px;border-radius:8px;background:#0f172a;display:block;border:1px solid rgba(148,163,184,.28)}
+.sci-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:6px}
+.sci-sl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.sci-sl div label{display:flex;justify-content:space-between;font-size:10.5px;color:var(--sub);font-weight:600;margin-bottom:2px}
+.sci-sl div label b{color:var(--ink);font-variant-numeric:tabular-nums}
+.sci-sl input[type=range]{width:100%;accent-color:#0ea5e9;cursor:pointer}
+.sci-meta{display:flex;justify-content:space-between;font-size:10px;color:var(--sub);margin-top:5px;font-family:Consolas,monospace}
+.sci-kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:6px}
+.sci-kpi div{background:var(--card-solid);border:1px solid var(--line);border-radius:7px;padding:5px 7px}
+.sci-kpi span{display:block;font-size:9.5px;color:var(--sub)}
+.sci-kpi b{font-size:12.5px;font-weight:800;font-variant-numeric:tabular-nums}
+.st-tbl{width:100%;border-collapse:collapse;font-size:10.5px;margin-top:5px;font-variant-numeric:tabular-nums}
+.st-tbl th{text-align:left;color:var(--sub);font-weight:700;padding:3px 4px;border-bottom:1px solid var(--line-strong)}
+.st-tbl td{padding:2.5px 4px;border-bottom:1px dashed var(--line);color:var(--ink2)}
+.st-tbl td:first-child{font-weight:700;color:var(--acc)}
+.drop-zone{border:1.5px dashed rgba(14,165,233,.5);border-radius:8px;padding:7px 10px;text-align:center;font-size:11px;color:var(--ink2);cursor:pointer;background:rgba(14,165,233,.05);transition:.15s}
+.drop-zone:hover{background:rgba(14,165,233,.12);border-color:#0284c7}
+.btn.sci-btn{background:linear-gradient(135deg,#0284c7,#0ea5e9);color:#fff;border:none;box-shadow:0 3px 10px rgba(14,165,233,.32)}
+.btn.sci-btn:hover{opacity:.92;color:#fff}
+#insituBar{position:fixed;z-index:18;left:286px;top:124px;padding:4.5px 11px;border-radius:18px;display:none;align-items:center;gap:7px;font-size:10.5px;border-color:rgba(14,165,233,.48)}
+
+/* ---- Responsive: laptops (1366/1440) and 1280×720 projectors ---- */
+@media (max-width:1480px){
+  #top{gap:4px;padding:0 8px}
+  .brand-txt span{display:none}
+  .seg-group button{padding:4.5px 6px}
+  .btn{padding:5px 6.5px}
+  .vsep{display:none}
+  #left{width:230px}
+  #right{width:282px}
+  #heroTitle,#camBar,#banner,#insituBar{left:254px}
+  #thermalLegend{right:306px}
+  #banner{max-width:calc(100vw - 580px)}
+}
+@media (max-width:1366px){
+  .brand-txt{display:none}
+  .badge-total{display:none}
+  .seg-group button{padding:4px 5px;font-size:10.5px}
+  .btn{padding:4.5px 5.5px;font-size:10.5px}
+  #left{width:212px}
+  #right{width:262px}
+  #heroTitle,#camBar,#banner,#insituBar{left:234px}
+  #thermalLegend{right:286px}
+  #heroTitle h1{font-size:16px}
+  #banner{max-width:calc(100vw - 540px)}
+}
+@media (max-width:1100px){
+  #heroTitle{display:none}
+  #topFloatBar{top:66px}
+  #left{width:190px}
+  #right{width:236px}
+  #camBar,#banner,#insituBar{left:212px}
+  #thermalLegend{right:260px}
+}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="labels"></div>
+
+<!-- Top Navigation Bar -->
+<div id="top" class="card">
+  <div class="brand">
+    <div class="brand-mark">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.2">
+        <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/>
+        <path d="M12 3v6.5M19.8 7.5l-5.6 3.2M19.8 16.5l-5.6-3.2M12 21v-6.5M4.2 16.5l5.6-3.2M4.2 7.5l5.6 3.2"/>
+      </svg>
+    </div>
+    <div class="brand-txt">
+      <b>AEROLAB<em>ULTIMATE</em></b>
+      <span>涡扇数字孪生与CFD实验室</span>
+    </div>
+  </div>
+
+  <div class="sp"></div>
+
+  <div class="seg-group" id="modeSeg">
+    <button data-mode="asm" class="on">装配总成</button>
+    <button data-mode="exp">爆炸拆解</button>
+    <button data-mode="flat">标本平铺墙</button>
+  </div>
+  <button class="btn dark-cta" id="bReset">复位</button>
+
+  <div class="vsep"></div>
+
+  <!-- 4 Shell / Cowl Modes including Hinged Gull-Wing Maintenance Cowls! -->
+  <div class="seg-group" id="shellSeg">
+    <button data-shell="cut" class="on">半剖机匣</button>
+    <button data-shell="cowl">鸥翼开舱</button>
+    <button data-shell="xray">X光透视</button>
+    <button data-shell="full">完整短舱</button>
+  </div>
+
+  <button class="btn" id="bLaser" title="开启激光轴向 CT 扫描剖面刀">激光CT剖切</button>
+
+  <div class="vsep"></div>
+
+  <!-- 3 Shader Modes: PBR Metal / Thermal IR / CAD Blueprint -->
+  <div class="seg-group" id="visSeg">
+    <button data-vis="pbr" class="on">真实金属</button>
+    <button data-vis="therm">热力云图</button>
+    <button data-vis="blue">工程蓝图</button>
+  </div>
+
+  <button class="btn" id="bInsituCFD" title="在 3D 涡扇剖切面原位嵌入实时 D2Q9 LBM CFD 数值流场云图">🌊 3D原位CFD</button>
+  <button class="btn sci-btn" id="bSciLab" title="打开实时布雷顿热力学、叶栅速度三角形与 CFD 数值实验室">🔬 热力与CFD</button>
+  <button class="btn" id="bTheme" title="切换浅色影棚 / 深空暗房">暗房</button>
+  <button class="btn" id="bShot" title="导出无损高清渲染图 PNG">导出渲染图</button>
+  <div class="badge-total" id="cntBadge">加载中…</div>
+</div>
+
+<!-- Center Viewport Floating Overlays -->
+<div id="heroTitle">
+  <h1>涡扇发动机</h1>
+  <p id="subStatus">CF-X1000 HIGH-BYPASS TURBOFAN · 半剖立体视口</p>
+</div>
+
+<div id="topFloatBar" class="card">
+  <label>无级拆解 <span id="expPct">0%</span></label>
+  <input id="expSlider" type="range" min="0" max="140" value="0">
+  <select id="expMode" title="拆解方向模式">
+    <option value="all">全向爆炸</option>
+    <option value="axial">仅轴向拉开</option>
+    <option value="radial">仅径向剥离</option>
+  </select>
+</div>
+
+<div id="laserBar" class="card">
+  <label style="color:#0891b2;font-weight:700">激光 CT 轴向剖面 <span id="laserVal">-4.1m</span></label>
+  <input id="laserSlider" type="range" min="-420" max="820" value="-120">
+  <select id="laserType">
+    <option value="1">轴向横截扫描</option>
+    <option value="2">周向扇区扫描</option>
+  </select>
+</div>
+
+<div id="insituBar" class="card">
+  <span style="font-weight:800;color:#0284c7">🌊 3D 原位子午面 LBM-CFD 云图</span>
+  <div class="seg-group" id="insituFldSeg">
+    <button data-ifld="speed" class="on">速度 |u|</button>
+    <button data-ifld="vorticity">涡量 ω</button>
+    <button data-ifld="pressure">静压 Cp</button>
+  </div>
+  <label style="color:var(--sub);font-weight:600">不透明度 <input id="insituAlpha" type="range" min="25" max="100" value="88" style="width:72px;vertical-align:middle;accent-color:#0284c7"></label>
+</div>
+
+<div id="thermalLegend" class="card">
+  <span>-20℃</span><div class="grad"></div><span>1680℃</span>
+</div>
+
+<div id="camBar">
+  <button class="btn" data-cam="iso">等轴测</button>
+  <button class="btn" data-cam="front">进气正面</button>
+  <button class="btn" data-cam="side">侧剖正视</button>
+  <button class="btn" data-cam="comb">燃烧室微距</button>
+  <button class="btn" data-cam="gear">锥齿轮轴承</button>
+  <button class="btn" data-cam="rear">波瓣尾喷口</button>
+</div>
+
+<div id="banner">
+  <span id="bannerTxt"></span>
+  <button id="bannerBtn">退出并恢复</button>
+</div>
+
+<!-- Left Subsystem & Part Explorer -->
+<div id="left" class="card">
+  <div class="sec-hd">
+    <h3>全机结构树</h3>
+    <div class="mini-links">
+      <a id="lkShowAll">全部显示</a>
+      <a id="lkCollapse">收起</a>
+    </div>
+  </div>
+  <div class="search-box">
+    <input id="searchInp" type="text" placeholder="搜索零件（如：碳纤、锥齿轮、阻流门、喷油嘴）">
+    <i id="searchClr">✕</i>
+  </div>
+  <div id="list"></div>
+  <div class="flow-legend">
+    <span><i style="background:#38bdf8"></i>外涵冷流</span>
+    <span><i style="background:#f59e0b"></i>反推折返流</span>
+    <span><i style="background:#f97316"></i>旋流燃烧区</span>
+    <span><i style="background:#ef4444"></i>高温膨胀燃气</span>
+  </div>
+</div>
+
+<!-- Right Inspector & Test-Cell Lab Panel -->
+<div id="right" class="card">
+  <div class="rtabs">
+    <button class="on" data-tab="part">部件精雕档案</button>
+    <button data-tab="lab">动态机构与试车实验</button>
+  </div>
+
+  <!-- Tab 1: Part Inspector -->
+  <div id="tabPart">
+    <div class="sec-hd" style="padding:0 0 4px">
+      <span class="mod-tag" id="infoCode">SYSTEM OVERVIEW</span>
+      <span style="font-size:10.5px;color:var(--sub);font-weight:600" id="vsvReadout">VSV -10.8°</span>
+    </div>
+    <div id="infoTitle">CF-X1000 高涵道比涡扇发动机</div>
+    <div id="infoSub">第四代碳纤钛包边风扇 · 全可动反推与 VSV 机构</div>
+    <div class="act-row">
+      <button class="btn" id="bFocus">聚焦拉近</button>
+      <button class="btn" id="bSolo">孤立微距</button>
+      <button class="btn" id="bExportSTL" title="导出当前选中零件/组件（未选则导出全机）为 SolidWorks / ANSYS / 3D打印可直接打开的二进制 .STL 模型 (单位: mm)">📦 导出STL</button>
+      <button class="btn" id="bExportJSON" title="导出当前选中零件/模块（未选则导出全机 1889 个零件完整 BOM 坐标、四元数、材质与三维几何）为标准 .JSON 文件">📄 导出JSON</button>
+    </div>
+    <div class="kv-grid">
+      <div class="kv-box"><span>工程材料牌号</span><b id="kvMat">—</b></div>
+      <div class="kv-box"><span>当前工况估算温度</span><b id="kvTemp">—</b></div>
+      <div class="kv-box"><span>机械运动学耦合</span><b id="kvSpin">—</b></div>
+      <div class="kv-box"><span>气动站点 / 规格</span><b id="kvStat">—</b></div>
+    </div>
+    <p id="infoDesc"></p>
+    <ul class="bullet-list" id="infoBullets"></ul>
+  </div>
+
+  <!-- Tab 2: Active Mechanisms & Test-Cell Experiments -->
+  <div id="tabLab" style="display:none">
+    <div class="sec-hd" style="padding:0 0 4px"><h3>航线可动机构控制</h3></div>
+    <div class="lab-grid">
+      <button class="btn" id="bRevLab">开启反推力 (REV)</button>
+      <button class="btn" id="bCowlLab">鸥翼机务开舱</button>
+      <button class="btn" id="bAutoStartLab">⚡ 冷机点火序列</button>
+      <button class="btn" id="bSurgeLab">⚠️ 压气机喘振实验</button>
+    </div>
+    <div class="sec-hd" style="padding:10px 0 4px"><h3>试车台环境与辅助</h3></div>
+    <div class="lab-grid">
+      <button class="btn on" id="bStand">试车标定导轨台</button>
+      <button class="btn on" id="bBloom">HDR 光学辉光</button>
+    </div>
+    <p style="font-size:11px;line-height:1.62;color:var(--sub);margin-top:8px">
+      <b>试车台操作指南：</b><br>
+      • <b>开启反推力</b>：外滑罩后移、12 块阻流门下摆封堵外涵，冷流经叶栅向斜前方折返制动。<br>
+      • <b>冷机点火序列</b>：完整演绎 ATS 起动机带转 N2 → 高能电嘴蓝白电弧放电 → 喷油轰燃 → 慢车自持。<br>
+      • <b>喘振边界实验</b>（脚本化演示）：叠加预设周期扰动，展示高压压气机失速气流倒灌、燃烧室回火脉动与转速推力震荡；一维模型只提供喘振裕度判据，不模拟喘振动态。
+    </p>
+  </div>
+
+  <!-- Live Telemetry & Station P-T Chart -->
+  <div class="telem-box">
+    <div class="sec-hd" style="padding:0">
+      <h3>实时热力气动遥测</h3>
+      <span style="font-size:10.5px;color:var(--brand);font-weight:700" id="regimeTxt">PART POWER</span>
+    </div>
+    <div class="telem-grid">
+      <div class="t-card"><span>净推力 Thrust</span><b id="sT">0</b><u>kN</u></div>
+      <div class="t-card"><span>涡轮前温度 TIT</span><b id="sE">0</b><u>℃</u></div>
+      <div class="t-card"><span>总压比 OPR</span><b id="sP">0</b><u>:1</u></div>
+      <div class="t-card"><span>总空气流量</span><b id="sF">0</b><u>kg/s</u></div>
+    </div>
+    <div class="chart-wrap">
+      <div class="chart-hd">
+        <span>轴向截面气动分布 (St.2→8)</span>
+        <em><span style="color:#3b82f6">━ 总压 Pt</span><span style="color:#f97316">━ 总温 Tt</span></em>
+      </div>
+      <svg id="ptChart" viewBox="0 0 260 64" width="100%" height="64">
+        <line x1="8" y1="50" x2="252" y2="50" stroke="rgba(148,163,184,.3)" stroke-width="1"/>
+        <polyline id="plPress" fill="none" stroke="#3b82f6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="14,48 54,44 102,20 146,22 184,36 220,45 247,48"/>
+        <polyline id="plTemp" fill="none" stroke="#f97316" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" points="14,49 54,46 102,34 146,10 184,22 220,34 247,40"/>
+        <g font-size="8.5" fill="#94a3b8" text-anchor="middle">
+          <text x="14" y="61">风扇</text>
+          <text x="54" y="61">LPC</text>
+          <text x="102" y="61">HPC</text>
+          <text x="146" y="61">燃烧室</text>
+          <text x="184" y="61">HPT</text>
+          <text x="220" y="61">LPT</text>
+          <text x="247" y="61">尾喷</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- Bottom Simulation Control Dock -->
+<div id="dock" class="card">
+  <button id="bRun">▶ 运行中</button>
+  <button class="btn" id="bAutoStart" title="演绎完整冷机起动点火序列">⚡ 点火起动</button>
+  <div class="preset-row">
+    <button class="btn" data-thr="0">停机</button>
+    <button class="btn" data-thr="22">慢车</button>
+    <button class="btn on" data-thr="55">巡航</button>
+    <button class="btn" data-thr="100">TOGA</button>
+  </div>
+  <button class="btn" id="bRev" title="展开/收起平移外罩式反推力系统 (快捷键 R)">反推 REV</button>
+  <div class="vsep"></div>
+  <div class="thr-box">
+    <label><span>油门推力 (PLA)</span><b id="thv">55%</b></label>
+    <input id="thr" type="range" min="0" max="100" value="55">
+  </div>
+  <div class="rpm-gauge">
+    <div class="ghd"><span>N1 风扇</span><small id="n1rpm">0 RPM</small></div>
+    <b id="n1">0.0</b>%
+    <div class="bar"><i id="n1b"></i></div>
+  </div>
+  <div class="rpm-gauge">
+    <div class="ghd"><span>N2 核心</span><small id="n2rpm">0 RPM</small></div>
+    <b id="n2">0.0</b>%
+    <div class="bar"><i id="n2b"></i></div>
+  </div>
+  <div class="vsep"></div>
+  <div class="tog-group">
+    <button class="btn on" id="bFlow">流线</button>
+    <button class="btn on" id="bLab">标注</button>
+    <button class="btn" id="bRot">旋转</button>
+    <button class="btn" id="bAudio" title="开启/关闭实时物理合成涡扇声效">🔊 声效</button>
+  </div>
+</div>
+
+<!-- Scientific CFD & Thermodynamics Workbench Modal -->
+<div id="sciModal" class="card">
+  <div class="sci-hd" id="sciDragHd">
+    <h2>🔬 气动热力循环 · 叶栅速度三角形 · 实时 CFD 实验室 <em>N-S LBM + BRAYTON + HPC MAP</em></h2>
+    <div style="display:flex;gap:5px">
+      <button class="btn" id="bExportReport" title="导出当前工况全站点热力学与速度三角形工程计算书 CSV">📊 导出CSV</button>
+      <button class="btn" id="bExportSimJSON" title="导出当前工况布雷顿循环、速度三角形、LBM 与 FVM 激波/马赫环完整仿真数据 .JSON">📄 导出JSON</button>
+      <button class="btn" id="bSciDock" title="停靠至右侧分屏以便同时观察左侧 3D 发动机">◫ 右侧分屏</button>
+      <button class="btn" id="bSciClose">✕</button>
+    </div>
+  </div>
+  <div class="sci-tabs" id="sciPageTabs">
+    <button class="on" data-spage="cfd">① 实时 LBM 流场 &amp; 布雷顿循环</button>
+    <button data-spage="aero">② 叶栅速度三角形 &amp; 喘振特性图</button>
+    <button data-spage="fvm">③ 可压缩 FVM 激波/马赫环 &amp; 网格残差</button>
+  </div>
+
+  <!-- Page 1: Real-Time D2Q9 LBM CFD + Brayton Cycle & T-s Diagram -->
+  <div class="sci-body" id="sciPageCfd">
+    <div class="sci-col">
+      <div class="sci-box">
+        <h4>
+          <span>实时二维粘性流场 CFD 求解器 (D2Q9 格子玻尔兹曼法)</span>
+          <span id="lbmStallBadge" style="font-size:10px;padding:1.5px 7px;border-radius:10px;background:rgba(16,185,129,.15);color:#059669">附着定常流</span>
+        </h4>
+        <canvas id="lbmCanvas" width="396" height="198"></canvas>
+        <div class="sci-row">
+          <div class="seg-group" id="lbmGeoSeg">
+            <button data-geo="cascade" class="on">NACA 叶栅绕流</button>
+            <button data-geo="meridional">1:1 发动机子午流道</button>
+          </div>
+          <div class="seg-group" id="lbmFldSeg">
+            <button data-fld="speed" class="on">速度 |u|</button>
+            <button data-fld="vorticity">涡量 ω</button>
+            <button data-fld="pressure">静压 Cp</button>
+          </div>
+          <button class="btn" id="bLbmReset">重置</button>
+        </div>
+        <div class="sci-sl">
+          <div>
+            <label><span>叶片攻角 α (拉高诱发失速涡街)</span><b id="lbmAoaVal">10°</b></label>
+            <input id="lbmAoa" type="range" min="0" max="26" value="10">
+          </div>
+          <div>
+            <label><span>雷诺数 Re (粘性调控)</span><b id="lbmReVal">280</b></label>
+            <input id="lbmRe" type="range" min="80" max="750" value="280">
+          </div>
+        </div>
+        <div class="sci-meta">
+          <span id="lbmStatL">Grid: 220×100 · Bilinear + Iso-Contours</span>
+          <span id="lbmStatR">Step: 160 · τ = 0.542</span>
+        </div>
+      </div>
+
+      <div class="sci-box">
+        <h4>
+          <span>ANSYS Fluent / OpenFOAM 外部 CSV 导入 &amp; 3D 原位耦合</span>
+          <span id="cfdNodeBadge" style="font-size:10px;color:var(--sub)">未加载 3D 矢量场</span>
+        </h4>
+        <div class="drop-zone" id="cfdDropZone">
+          📂 点击选择或拖拽 Fluent / ParaView 导出的 <b>.csv</b> 流场文件（如 cfx1000_fluent_sample.csv）
+          <input id="cfdFileInp" type="file" accept=".csv,.txt" style="display:none">
+        </div>
+        <div class="sci-row">
+          <button class="btn on" id="bLoadSampleCFD">⚡ 载入 3D 速度矢量场</button>
+          <select id="cfdColorBy" style="font:inherit;font-size:11px;border:1px solid var(--line-strong);border-radius:7px;padding:4px 7px;background:var(--card-solid);color:var(--ink)">
+            <option value="temperature">按静温着色 (T)</option>
+            <option value="pressure">按静压着色 (P)</option>
+            <option value="speed">按速度着色 (|V|)</option>
+            <option value="mach">按马赫数着色 (Ma)</option>
+          </select>
+          <button class="btn" id="bClearCFD">清除矢量</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sci-col">
+      <div class="sci-box">
+        <h4>
+          <span>一维可压缩布雷顿循环求解器 (ISA 大气 + 轴功平衡)</span>
+          <span style="display:flex;gap:4px">
+            <button class="btn" id="bEnvSL" style="padding:2px 6px;font-size:10px">海平面起飞</button>
+            <button class="btn" id="bEnvCRZ" style="padding:2px 6px;font-size:10px">11km巡航</button>
+          </span>
+        </h4>
+        <div class="sci-sl">
+          <div>
+            <label><span>飞行高度 H (ISA 标准大气)</span><b id="envAltVal">0 m</b></label>
+            <input id="envAlt" type="range" min="0" max="14000" step="500" value="0">
+          </div>
+          <div>
+            <label><span>飞行马赫数 Ma₀</span><b id="envMaVal">0.00</b></label>
+            <input id="envMa" type="range" min="0" max="88" value="0">
+          </div>
+          <div>
+            <label><span>涵道比 BPR</span><b id="envBprVal">8.6</b></label>
+            <input id="envBpr" type="range" min="40" max="120" value="86">
+          </div>
+          <div>
+            <label><span>压气机等熵效率 ηc</span><b id="envEtaVal">89%</b></label>
+            <input id="envEta" type="range" min="80" max="93" value="89">
+          </div>
+        </div>
+        <div class="sci-kpi">
+          <div><span>比推力 Fs</span><b id="kFs">0</b> <small>N·s/kg</small></div>
+          <div><span>耗油率 TSFC</span><b id="kTsfc">0</b> <small>g/kN·s</small></div>
+          <div><span>热效率 ηth</span><b id="kEth">0%</b></div>
+          <div><span>推进效率 ηp</span><b id="kEp">0%</b></div>
+          <div><span>核心喷管状态</span><b id="kCoreNoz">—</b></div>
+          <div><span>外涵喷管状态</span><b id="kBypNoz">—</b></div>
+        </div>
+      </div>
+
+      <div class="sci-box">
+        <h4><span>实时温熵循环图 (T-s Diagram) &amp; 全截面数值表</span><span id="atmSummary" style="font-size:10px;color:var(--sub)">T₀=288K · P₀=101.3kPa</span></h4>
+        <svg id="tsChart" viewBox="0 0 360 112" width="100%" height="112" style="background:rgba(15,23,42,.04);border-radius:7px;border:1px solid var(--line)">
+          <line x1="34" y1="95" x2="346" y2="95" stroke="rgba(148,163,184,.5)" stroke-width="1"/>
+          <line x1="34" y1="10" x2="34" y2="95" stroke="rgba(148,163,184,.5)" stroke-width="1"/>
+          <text x="190" y="108" font-size="9" fill="#64748b" text-anchor="middle">比熵增 Δs [J/(kg·K)] →</text>
+          <text x="12" y="54" font-size="9" fill="#64748b" text-anchor="middle" transform="rotate(-90 12 54)">总温 Tt [K]</text>
+          <polyline id="tsCoreLine" fill="none" stroke="#f97316" stroke-width="2.4" stroke-linejoin="round"/>
+          <polyline id="tsBypLine" fill="none" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="4,3"/>
+          <g id="tsDots"></g>
+        </svg>
+        <table class="st-tbl">
+          <thead><tr><th>站点</th><th>位置</th><th>总温 Tt (K)</th><th>总压 Pt (kPa)</th><th title="St.0/St.8/St.13 为计算值，其余为该截面典型设计马赫数">Ma*</th></tr></thead>
+          <tbody id="stTbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page 2: Turbomachinery Stage Velocity Triangles & HPC Compressor Surge Map! -->
+  <div class="sci-body" id="sciPageAero" style="display:none">
+    <div class="sci-col">
+      <div class="sci-box">
+        <h4>
+          <span>叶轮机械级间速度三角形 (欧拉功方程 w = U·ΔCu)</span>
+          <select id="vtStageSel" style="font:inherit;font-size:11px;border:1px solid var(--line-strong);border-radius:6px;padding:2px 6px;background:var(--card-solid);color:var(--ink)">
+            <option value="fan">MOD-01 宽弦风扇代表级</option>
+            <option value="lpc">MOD-02 低压增压级 Stg.2</option>
+            <option value="hpc" selected>MOD-03 高压压气机 Stg.3 (含VSV)</option>
+            <option value="hpt">MOD-05 单晶高压涡轮 Stg.1</option>
+            <option value="lpt">MOD-06 低压涡轮 Stg.2</option>
+          </select>
+        </h4>
+        <svg id="vtSvg" viewBox="0 0 400 205" width="100%" height="205" style="background:#0f172a;border-radius:8px;border:1px solid rgba(148,163,184,.28)"></svg>
+        <div class="sci-kpi">
+          <div><span>圆周速度 U</span><b id="vtU">0</b> <small>m/s</small></div>
+          <div><span>欧拉比功 wu</span><b id="vtWork">0</b> <small>kJ/kg</small></div>
+          <div><span>反力度 Ω</span><b id="vtReact">0.50</b></div>
+          <div><span>进口绝对/相对角</span><b id="vtAng1">0° / 0°</b></div>
+          <div><span>出口绝对/相对角</span><b id="vtAng2">0° / 0°</b></div>
+          <div><span>扩散因子 DF</span><b id="vtDF">0.42</b></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sci-col">
+      <div class="sci-box">
+        <h4>
+          <span>高压压气机特性图与共同工作线 (HPC Surge Map)</span>
+          <span id="smBadge" style="font-size:10px;padding:1.5px 7px;border-radius:10px;background:rgba(16,185,129,.15);color:#059669">喘振裕度 SM 24%</span>
+        </h4>
+        <svg id="hpcMapSvg" viewBox="0 0 380 215" width="100%" height="215" style="background:#0f172a;border-radius:8px;border:1px solid rgba(148,163,184,.28)"></svg>
+        <div class="sci-row" style="justify-content:space-between">
+          <span style="font-size:10.5px;color:var(--sub)">点击右侧按钮可观察工作点越过红色喘振边界线（脚本化演示）：</span>
+          <button class="btn" id="bSurgeFromMap">⚠️ 触发喘振越界实验</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page 3: 2nd-Order Compressible Euler Finite Volume Method (FVM) Shocks, Mach Diamonds, Mesh & Residuals! -->
+  <div class="sci-body" id="sciPageFvm" style="display:none">
+    <div class="sci-col">
+      <div class="sci-box">
+        <h4>
+          <span id="fvmTitle">二阶可压缩欧拉有限体积法 (MUSCL-HLL FVM)</span>
+          <span id="fvmRangeBadge" style="font-size:10px;padding:1.5px 7px;border-radius:10px;background:rgba(14,165,233,.15);color:#0284c7">Ma 0.24 ~ 2.08</span>
+        </h4>
+        <canvas id="fvmCanvas" width="440" height="208" style="width:100%;height:208px;border-radius:8px;background:#090f1d;display:block;border:1px solid rgba(148,163,184,.28)"></canvas>
+        <div class="sci-row">
+          <div class="seg-group" id="fvmCaseSeg">
+            <button data-fcase="diamonds" class="on">尾喷马赫环 (NPR=5.2)</button>
+            <button data-fcase="cascade">风扇叶尖激波系 (Ma=1.42)</button>
+          </div>
+          <div class="seg-group" id="fvmFldSeg">
+            <button data-ffld="mach" class="on">马赫数 Ma</button>
+            <button data-ffld="schlieren">数值纹影 |∇ρ|</button>
+            <button data-ffld="press">静压比 P/P∞</button>
+          </div>
+          <button class="btn on" id="bFvmMesh" title="叠加显示真实贴体/结构化有限体积计算网格">🕸 FVM网格</button>
+        </div>
+        <div class="sci-meta">
+          <span id="fvmMetaL">FVM Grid: 168×112 · MUSCL-VanAlbada + Roe-HLL + SSP-RK2</span>
+          <span id="fvmMetaR">ParaView: cfd_fvm/exhaust_mach_diamonds.vtk</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="sci-col">
+      <div class="sci-box">
+        <h4>
+          <span id="fvmProfTitle">喷流轴线激波串定量截线 (马赫数 Ma &amp; 静压比 P/P∞)</span>
+          <span style="font-size:9.5px;color:var(--sub)">Prandtl-Meyer 膨胀 + 斜激波反射</span>
+        </h4>
+        <svg id="fvmProfSvg" viewBox="0 0 380 116" width="100%" height="116" style="background:#0f172a;border-radius:8px;border:1px solid rgba(148,163,184,.28)"></svg>
+      </div>
+
+      <div class="sci-box">
+        <h4>
+          <span>四方程守恒律 L2 残差收敛曲线 (log₁₀ ‖∂U/∂t‖₂)</span>
+          <span style="font-size:9.5px;color:#10b981;font-weight:700" id="fvmConvBadge">残差曲线</span>
+        </h4>
+        <svg id="fvmResSvg" viewBox="0 0 380 108" width="100%" height="108" style="background:#0f172a;border-radius:8px;border:1px solid rgba(148,163,184,.28)"></svg>
+        <div style="font-size:10px;color:var(--sub);margin-top:5px;line-height:1.45">
+          <b>工业软件联动资产：</b>同目录已配套 SolidWorks 原生精确 NURBS 实体库 <code>cad_solidworks/*.step</code> (6套) 与 ParaView 三维流场 <code>cfd_fvm/*.vtk</code>。
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="tip"></div>
+<div id="load">
+  <div>AEROLAB ULTIMATE · 正在装配精雕涡扇总成与物理计算引擎…</div>
+</div>
+
+<script>/*THREE*/</script>
+<script>/*SHADERS*/</script>
+<script>/*AUDIO*/</script>
+<script>/*THERMO*/</script>
+<script>/*LBM*/</script>
+<script>/*CFDIMP*/</script>
+<script>/*FVMDATA*/</script>
+<script>/*CAD*/</script>
+<script>/*ASSEMBLY*/</script>
+<script>/*MAIN*/</script>
+</body>
+</html>

@@ -1,0 +1,1675 @@
+{
+ "0": {
+  "name": "风扇防冰整流鼻锥",
+  "group": "fan",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 8.366694565629953,
+  "bodies": 1
+ },
+ "1": {
+  "name": "鼻锥紧固法兰螺栓 #01",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.031134877430896987,
+  "bodies": 1
+ },
+ "2": {
+  "name": "整体钛合金风扇轮盘",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 231.94397979708643,
+  "bodies": 1
+ },
+ "3": {
+  "name": "风扇前燕尾锁紧压环",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 11.203657218865374,
+  "bodies": 1
+ },
+ "4": {
+  "name": "风扇盘后增压锥鼓",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 76.43650786155354,
+  "bodies": 1
+ },
+ "5": {
+  "name": "碳纤钛包边宽弦风扇叶片 #01",
+  "group": "fan",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 5.249486189375369,
+  "bodies": 1
+ },
+ "6": {
+  "name": "外涵出口整流导叶 #01",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 4.588552819357126,
+  "bodies": 1
+ },
+ "7": {
+  "name": "内外涵分流鼻环 S1",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 35.185937240720115,
+  "bodies": 1
+ },
+ "8": {
+  "name": "内外涵分流鼻环 S2",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 16.91726938017397,
+  "bodies": 1
+ },
+ "9": {
+  "name": "内外涵分流鼻环 S3",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 30.5837458947982,
+  "bodies": 1
+ },
+ "10": {
+  "name": "内外涵分流鼻环 S4",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 21.519460726095982,
+  "bodies": 1
+ },
+ "11": {
+  "name": "内外涵分流鼻环 S5",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 6.3334687033296095,
+  "bodies": 1
+ },
+ "12": {
+  "name": "中介机匣承力支板 #01",
+  "group": "fan",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 3.5687863435519773,
+  "bodies": 1
+ },
+ "13": {
+  "name": "LPC 进口导叶 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.7442634196322704,
+  "bodies": 1
+ },
+ "14": {
+  "name": "LPC 第1级带篦齿转子盘",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 41.012978909869084,
+  "bodies": 1
+ },
+ "15": {
+  "name": "LPC 第1级转子叶片 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.7858875964359864,
+  "bodies": 1
+ },
+ "16": {
+  "name": "LPC 第1级静子叶片 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.6152279197346351,
+  "bodies": 1
+ },
+ "17": {
+  "name": "LPC 第2级带篦齿转子盘",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 39.89786904783527,
+  "bodies": 1
+ },
+ "18": {
+  "name": "LPC 第2级转子叶片 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.7515473829775228,
+  "bodies": 1
+ },
+ "19": {
+  "name": "LPC 第2级静子叶片 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.5886973966406327,
+  "bodies": 1
+ },
+ "20": {
+  "name": "LPC 第3级带篦齿转子盘",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 38.79594005890304,
+  "bodies": 1
+ },
+ "21": {
+  "name": "LPC 第3级转子叶片 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.7218196066702027,
+  "bodies": 1
+ },
+ "22": {
+  "name": "LPC 第3级静子叶片 #01",
+  "group": "lpc",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 0.5655357297243482,
+  "bodies": 1
+ },
+ "23": {
+  "name": "HPC 第1级转子轮盘",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 58.2112807886374,
+  "bodies": 1
+ },
+ "24": {
+  "name": "HPC 第1级转子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.7626869397460296,
+  "bodies": 1
+ },
+ "25": {
+  "name": "HPC 第1级可变静子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.4103645270651185,
+  "bodies": 1
+ },
+ "26": {
+  "name": "VSV 第1级联动钢环",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 5.423810413891516,
+  "bodies": 1
+ },
+ "27": {
+  "name": "VSV 调节摇臂 S1-01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.07890583012140423,
+  "bodies": 1
+ },
+ "28": {
+  "name": "HPC 第2级转子轮盘",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 58.42524893776337,
+  "bodies": 1
+ },
+ "29": {
+  "name": "HPC 第2级转子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.662376397824178,
+  "bodies": 1
+ },
+ "30": {
+  "name": "HPC 第2级可变静子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.35089438250574617,
+  "bodies": 1
+ },
+ "31": {
+  "name": "VSV 第2级联动钢环",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 5.144055164019234,
+  "bodies": 1
+ },
+ "32": {
+  "name": "HPC 第3级转子轮盘",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 58.66889303800087,
+  "bodies": 1
+ },
+ "33": {
+  "name": "HPC 第3级转子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.5724475583152732,
+  "bodies": 1
+ },
+ "34": {
+  "name": "HPC 第3级可变静子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.2969853900505774,
+  "bodies": 1
+ },
+ "35": {
+  "name": "VSV 第3级联动钢环",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 4.864299914147092,
+  "bodies": 1
+ },
+ "36": {
+  "name": "HPC 第4级转子轮盘",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 58.858326359046615,
+  "bodies": 1
+ },
+ "37": {
+  "name": "HPC 第4级转子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.49193320428618276,
+  "bodies": 1
+ },
+ "38": {
+  "name": "HPC 第4级静子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.3987667477686072,
+  "bodies": 1
+ },
+ "39": {
+  "name": "HPC 第5级转子轮盘",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 59.10247936510739,
+  "bodies": 1
+ },
+ "40": {
+  "name": "HPC 第5级转子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.4200683319676569,
+  "bodies": 1
+ },
+ "41": {
+  "name": "HPC 第5级静子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.33291771453507585,
+  "bodies": 1
+ },
+ "42": {
+  "name": "HPC 第6级转子轮盘",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 50.74230086963507,
+  "bodies": 1
+ },
+ "43": {
+  "name": "HPC 第6级转子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.3560128256575462,
+  "bodies": 1
+ },
+ "44": {
+  "name": "HPC 第6级静子叶片 #01",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.2742494552568413,
+  "bodies": 1
+ },
+ "45": {
+  "name": "VSV 液压伺服作动筒 #1",
+  "group": "hpc",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 9.518811067438115,
+  "bodies": 1
+ },
+ "46": {
+  "name": "燃烧室外环火焰筒 S1",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 51.52205821813466,
+  "bodies": 1
+ },
+ "47": {
+  "name": "燃烧室外环火焰筒 S2",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 24.77161634019194,
+  "bodies": 1
+ },
+ "48": {
+  "name": "燃烧室外环火焰筒 S3",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 44.7831622542897,
+  "bodies": 1
+ },
+ "49": {
+  "name": "燃烧室外环火焰筒 S4",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 31.51051230403673,
+  "bodies": 1
+ },
+ "50": {
+  "name": "燃烧室外环火焰筒 S5",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 9.273970479264225,
+  "bodies": 1
+ },
+ "51": {
+  "name": "燃烧室内环火焰筒 S1",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 26.76765832111862,
+  "bodies": 1
+ },
+ "52": {
+  "name": "燃烧室内环火焰筒 S2",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 12.869791797694688,
+  "bodies": 1
+ },
+ "53": {
+  "name": "燃烧室内环火焰筒 S3",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 23.266546935815487,
+  "bodies": 1
+ },
+ "54": {
+  "name": "燃烧室内环火焰筒 S4",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 16.370903182997885,
+  "bodies": 1
+ },
+ "55": {
+  "name": "燃烧室内环火焰筒 S5",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 4.818178497801342,
+  "bodies": 1
+ },
+ "56": {
+  "name": "火焰筒头部隔热穹顶 S1",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 25.65934426520339,
+  "bodies": 1
+ },
+ "57": {
+  "name": "火焰筒头部隔热穹顶 S2",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 12.336918470675476,
+  "bodies": 1
+ },
+ "58": {
+  "name": "火焰筒头部隔热穹顶 S3",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 22.303196287349085,
+  "bodies": 1
+ },
+ "59": {
+  "name": "火焰筒头部隔热穹顶 S4",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 15.693066448529784,
+  "bodies": 1
+ },
+ "60": {
+  "name": "火焰筒头部隔热穹顶 S5",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 4.6186819677366024,
+  "bodies": 1
+ },
+ "61": {
+  "name": "陶瓷热障隔热瓦 #01",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 0.9648089743183387,
+  "bodies": 1
+ },
+ "62": {
+  "name": "主油路环形分配总管",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 11.215155203982224,
+  "bodies": 1
+ },
+ "63": {
+  "name": "副油路环形分配总管",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 6.505666202310005,
+  "bodies": 1
+ },
+ "64": {
+  "name": "燃烧室头部旋流器 #01",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 4.203419618924577,
+  "bodies": 1
+ },
+ "65": {
+  "name": "高压雾化喷油嘴 #01",
+  "group": "comb",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 0.8251169612837661,
+  "bodies": 1
+ },
+ "66": {
+  "name": "喷油嘴法兰螺栓 #01-1",
+  "group": "comb",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 0.017735476383902653,
+  "bodies": 1
+ },
+ "67": {
+  "name": "喷油嘴供油支路 1",
+  "group": "comb",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 0.11899346402330223,
+  "bodies": 1
+ },
+ "68": {
+  "name": "高能电嘴点火器 #1",
+  "group": "comb",
+  "material": "GH3536 (Hastelloy X) 固溶",
+  "mass_kg": 0.6514336740387537,
+  "bodies": 1
+ },
+ "69": {
+  "name": "HPT 第1级导向叶片 #01",
+  "group": "hpt",
+  "material": "DD6 (CMSX-4) 镍基单晶 <001>",
+  "mass_kg": 1.6096240508611805,
+  "bodies": 1
+ },
+ "70": {
+  "name": "HPT 第1级粉末合金涡轮盘",
+  "group": "hpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 89.71525555266146,
+  "bodies": 1
+ },
+ "71": {
+  "name": "HPT 第1级带冠单晶叶片 #01",
+  "group": "hpt",
+  "material": "DD6 (CMSX-4) 镍基单晶 <001>",
+  "mass_kg": 1.3115874466791422,
+  "bodies": 1
+ },
+ "72": {
+  "name": "HPT 第2级导向叶片 #01",
+  "group": "hpt",
+  "material": "DD6 (CMSX-4) 镍基单晶 <001>",
+  "mass_kg": 1.5965024546102122,
+  "bodies": 1
+ },
+ "73": {
+  "name": "HPT 第2级粉末合金涡轮盘",
+  "group": "hpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 82.96829730647511,
+  "bodies": 1
+ },
+ "74": {
+  "name": "HPT 第2级带冠单晶叶片 #01",
+  "group": "hpt",
+  "material": "DD6 (CMSX-4) 镍基单晶 <001>",
+  "mass_kg": 1.3570580086805868,
+  "bodies": 1
+ },
+ "75": {
+  "name": "HPT 盘间穿心螺栓 #01",
+  "group": "hpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 0.1691737222865816,
+  "bodies": 1
+ },
+ "76": {
+  "name": "LPT 第1级导向叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.5021573861238444,
+  "bodies": 1
+ },
+ "77": {
+  "name": "LPT 第1级涡轮盘",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 92.13133009820403,
+  "bodies": 1
+ },
+ "78": {
+  "name": "LPT 第1级带冠涡轮叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.6534886934667496,
+  "bodies": 1
+ },
+ "79": {
+  "name": "LPT 第2级导向叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.623120904220378,
+  "bodies": 1
+ },
+ "80": {
+  "name": "LPT 第2级涡轮盘",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 96.59988029355642,
+  "bodies": 1
+ },
+ "81": {
+  "name": "LPT 第2级带冠涡轮叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.7562334204307077,
+  "bodies": 1
+ },
+ "82": {
+  "name": "LPT 第3级导向叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.74545000841703,
+  "bodies": 1
+ },
+ "83": {
+  "name": "LPT 第3级涡轮盘",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 101.16105981307648,
+  "bodies": 1
+ },
+ "84": {
+  "name": "LPT 第3级带冠涡轮叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.860151820641546,
+  "bodies": 1
+ },
+ "85": {
+  "name": "LPT 第4级导向叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.8682299193675589,
+  "bodies": 1
+ },
+ "86": {
+  "name": "LPT 第4级涡轮盘",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 91.15805332994599,
+  "bodies": 1
+ },
+ "87": {
+  "name": "LPT 第4级带冠涡轮叶片 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 1.965073073486945,
+  "bodies": 1
+ },
+ "88": {
+  "name": "涡轮后承力机匣内毂",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 55.4034260588591,
+  "bodies": 1
+ },
+ "89": {
+  "name": "TRF 排气承力支板 #01",
+  "group": "lpt",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 6.882226847171663,
+  "bodies": 1
+ },
+ "90": {
+  "name": "贯通式低压转子主轴 (LP Shaft)",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 175.58355399989904,
+  "bodies": 1
+ },
+ "91": {
+  "name": "风扇端 24 齿渐开线花键套",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 22.36017007791448,
+  "bodies": 1
+ },
+ "92": {
+  "name": "低压涡轮端渐开线花键套",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 32.601481541783784,
+  "bodies": 1
+ },
+ "93": {
+  "name": "风扇主轴防松锁紧大圆螺母",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 7.406642315522292,
+  "bodies": 1
+ },
+ "94": {
+  "name": "大直径空心高压主轴 (HP Shaft)",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 202.892960454956,
+  "bodies": 1
+ },
+ "95": {
+  "name": "高压轴 24 齿主动锥齿轮",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 8.503821419443328,
+  "bodies": 1
+ },
+ "96": {
+  "name": "径向传动上从动锥齿轮",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 11.050384683931167,
+  "bodies": 1
+ },
+ "97": {
+  "name": "轴承腔四刃迷宫气封环 #1",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 5.129757464879152,
+  "bodies": 1
+ },
+ "98": {
+  "name": "轴承腔四刃迷宫气封环 #2",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 5.129757464879155,
+  "bodies": 1
+ },
+ "99": {
+  "name": "轴承腔四刃迷宫气封环 #3",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 8.659477917382514,
+  "bodies": 1
+ },
+ "100": {
+  "name": "轴承腔四刃迷宫气封环 #4",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 8.659477917382508,
+  "bodies": 1
+ },
+ "101": {
+  "name": "轴承腔四刃迷宫气封环 #5",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 8.659477917382517,
+  "bodies": 1
+ },
+ "102": {
+  "name": "轴承腔四刃迷宫气封环 #6",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 5.423900835921106,
+  "bodies": 1
+ },
+ "103": {
+  "name": "前轴承腔圆锥支承壳 S1",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 26.559861320411837,
+  "bodies": 1
+ },
+ "104": {
+  "name": "前轴承腔圆锥支承壳 S2",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 12.76988376303587,
+  "bodies": 1
+ },
+ "105": {
+  "name": "前轴承腔圆锥支承壳 S3",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 23.085929019520137,
+  "bodies": 1
+ },
+ "106": {
+  "name": "前轴承腔圆锥支承壳 S4",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 16.243816063927625,
+  "bodies": 1
+ },
+ "107": {
+  "name": "前轴承腔圆锥支承壳 S5",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 4.780775037674132,
+  "bodies": 1
+ },
+ "108": {
+  "name": "高压前轴承支承座锥 S1",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 13.00755950979247,
+  "bodies": 1
+ },
+ "109": {
+  "name": "高压前轴承支承座锥 S2",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 6.253986832874241,
+  "bodies": 1
+ },
+ "110": {
+  "name": "高压前轴承支承座锥 S3",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 11.3062185053456,
+  "bodies": 1
+ },
+ "111": {
+  "name": "高压前轴承支承座锥 S4",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 7.955327837321133,
+  "bodies": 1
+ },
+ "112": {
+  "name": "高压前轴承支承座锥 S5",
+  "group": "shaft",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 2.3413607117626416,
+  "bodies": 1
+ },
+ "113": {
+  "name": "#1 风扇主推力球轴承 · 内圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 4.6165267172957325,
+  "bodies": 1
+ },
+ "114": {
+  "name": "#1 风扇主推力球轴承 · 外圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 18.756355305469928,
+  "bodies": 1
+ },
+ "115": {
+  "name": "#1 风扇主推力球轴承 · 黄铜实体保持架",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 5.142715747937809,
+  "bodies": 1
+ },
+ "116": {
+  "name": "#1 风扇主推力球轴承 · 钢珠 #01",
+  "group": "shaft",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 0.5889689624764249,
+  "bodies": 1
+ },
+ "117": {
+  "name": "#1 风扇主推力球轴承 · 滑油喷射润滑嘴",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 0.0813359746862462,
+  "bodies": 2
+ },
+ "118": {
+  "name": "#2 低压前滚柱轴承 · 内圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 4.616526717295731,
+  "bodies": 1
+ },
+ "119": {
+  "name": "#2 低压前滚柱轴承 · 外圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 18.756355305469928,
+  "bodies": 1
+ },
+ "120": {
+  "name": "#2 低压前滚柱轴承 · 黄铜实体保持架",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 5.142715479028972,
+  "bodies": 1
+ },
+ "121": {
+  "name": "#2 低压前滚柱轴承 · 滚子 #01",
+  "group": "shaft",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 0.7920256899633079,
+  "bodies": 1
+ },
+ "122": {
+  "name": "#3 高压前推力球轴承 · 内圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 7.921878397354296,
+  "bodies": 1
+ },
+ "123": {
+  "name": "#3 高压前推力球轴承 · 外圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 26.016879939845392,
+  "bodies": 1
+ },
+ "124": {
+  "name": "#3 高压前推力球轴承 · 黄铜实体保持架",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 7.240912203195893,
+  "bodies": 1
+ },
+ "125": {
+  "name": "#4 高压后滚柱轴承 · 内圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 7.921878397354292,
+  "bodies": 1
+ },
+ "126": {
+  "name": "#4 高压后滚柱轴承 · 外圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 26.016879939845392,
+  "bodies": 1
+ },
+ "127": {
+  "name": "#4 高压后滚柱轴承 · 黄铜实体保持架",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 7.240912084661716,
+  "bodies": 1
+ },
+ "128": {
+  "name": "#5 低压后滚柱轴承 · 内圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 4.8919726906339465,
+  "bodies": 1
+ },
+ "129": {
+  "name": "#5 低压后滚柱轴承 · 外圈",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 19.361399025001234,
+  "bodies": 1
+ },
+ "130": {
+  "name": "#5 低压后滚柱轴承 · 黄铜实体保持架",
+  "group": "shaft",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 5.3175656932161575,
+  "bodies": 1
+ },
+ "131": {
+  "name": "16瓣波瓣混合器扇段 S1",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 19.363791367851718,
+  "bodies": 1
+ },
+ "132": {
+  "name": "16瓣波瓣混合器扇段 S2",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 9.348342818981557,
+  "bodies": 1
+ },
+ "133": {
+  "name": "16瓣波瓣混合器扇段 S3",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 16.87837215376974,
+  "bodies": 1
+ },
+ "134": {
+  "name": "16瓣波瓣混合器扇段 S4",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 11.818137894462724,
+  "bodies": 1
+ },
+ "135": {
+  "name": "16瓣波瓣混合器扇段 S5",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 3.5162200077080583,
+  "bodies": 1
+ },
+ "136": {
+  "name": "核心尾喷管收敛段 S1",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 79.68373429880414,
+  "bodies": 1
+ },
+ "137": {
+  "name": "核心尾喷管收敛段 S2",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 38.311646756166155,
+  "bodies": 1
+ },
+ "138": {
+  "name": "核心尾喷管收敛段 S3",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 69.26139454722002,
+  "bodies": 1
+ },
+ "139": {
+  "name": "核心尾喷管收敛段 S4",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 48.73398650775005,
+  "bodies": 1
+ },
+ "140": {
+  "name": "核心尾喷管收敛段 S5",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 14.343072173784915,
+  "bodies": 1
+ },
+ "141": {
+  "name": "核心降噪锯齿瓣 #01",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 0.9934088237611859,
+  "bodies": 1
+ },
+ "142": {
+  "name": "耐高温中心排气尾锥",
+  "group": "noz",
+  "material": "GH3625 (Inconel 625) 退火",
+  "mass_kg": 51.90163194249487,
+  "bodies": 1
+ },
+ "143": {
+  "name": "钛铬防冰进气道唇口 S1",
+  "group": "case",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 42.54004844659412,
+  "bodies": 1
+ },
+ "144": {
+  "name": "钛铬防冰进气道唇口 S2",
+  "group": "case",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 20.907445373057605,
+  "bodies": 1
+ },
+ "145": {
+  "name": "钛铬防冰进气道唇口 S3",
+  "group": "case",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 37.09042393282069,
+  "bodies": 1
+ },
+ "146": {
+  "name": "钛铬防冰进气道唇口 S4",
+  "group": "case",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 26.35706974328478,
+  "bodies": 1
+ },
+ "147": {
+  "name": "钛铬防冰进气道唇口 S5",
+  "group": "case",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 8.374777095163575,
+  "bodies": 1
+ },
+ "148": {
+  "name": "前风扇蜂窝吸音衬层 S1",
+  "group": "case",
+  "material": "铝蜂窝夹层声衬 (等效)",
+  "mass_kg": 17.246376155355307,
+  "bodies": 1
+ },
+ "149": {
+  "name": "前风扇蜂窝吸音衬层 S2",
+  "group": "case",
+  "material": "铝蜂窝夹层声衬 (等效)",
+  "mass_kg": 8.291994306017946,
+  "bodies": 1
+ },
+ "150": {
+  "name": "前风扇蜂窝吸音衬层 S3",
+  "group": "case",
+  "material": "铝蜂窝夹层声衬 (等效)",
+  "mass_kg": 14.990613503712227,
+  "bodies": 1
+ },
+ "151": {
+  "name": "前风扇蜂窝吸音衬层 S4",
+  "group": "case",
+  "material": "铝蜂窝夹层声衬 (等效)",
+  "mass_kg": 10.54775695766123,
+  "bodies": 1
+ },
+ "152": {
+  "name": "前风扇蜂窝吸音衬层 S5",
+  "group": "case",
+  "material": "铝蜂窝夹层声衬 (等效)",
+  "mass_kg": 3.104347707963961,
+  "bodies": 1
+ },
+ "153": {
+  "name": "前风扇铰链短舱门 S1",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 52.06049590032008,
+  "bodies": 1
+ },
+ "154": {
+  "name": "前风扇铰链短舱门 S2",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 25.43156641293037,
+  "bodies": 1
+ },
+ "155": {
+  "name": "前风扇铰链短舱门 S3",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 45.352210980841846,
+  "bodies": 1
+ },
+ "156": {
+  "name": "前风扇铰链短舱门 S4",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 32.139851233114186,
+  "bodies": 1
+ },
+ "157": {
+  "name": "前风扇铰链短舱门 S5",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 10.004318160390385,
+  "bodies": 1
+ },
+ "158": {
+  "name": "中前段外涵固定罩 S1",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 28.257321013038723,
+  "bodies": 1
+ },
+ "159": {
+  "name": "中前段外涵固定罩 S2",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 13.8000894701517,
+  "bodies": 1
+ },
+ "160": {
+  "name": "中前段外涵固定罩 S3",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 24.615295950309417,
+  "bodies": 1
+ },
+ "161": {
+  "name": "中前段外涵固定罩 S4",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 17.44211442952871,
+  "bodies": 1
+ },
+ "162": {
+  "name": "中前段外涵固定罩 S5",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 5.424413117687781,
+  "bodies": 1
+ },
+ "163": {
+  "name": "反推力平移外滑罩 (Translating Cowl) S1",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 91.01009817196756,
+  "bodies": 1
+ },
+ "164": {
+  "name": "反推力平移外滑罩 (Translating Cowl) S2",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 44.559798918951934,
+  "bodies": 1
+ },
+ "165": {
+  "name": "反推力平移外滑罩 (Translating Cowl) S3",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 79.30846958730837,
+  "bodies": 1
+ },
+ "166": {
+  "name": "反推力平移外滑罩 (Translating Cowl) S4",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 56.26142737031778,
+  "bodies": 1
+ },
+ "167": {
+  "name": "反推力平移外滑罩 (Translating Cowl) S5",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 17.649204993770592,
+  "bodies": 1
+ },
+ "168": {
+  "name": "机务开舱液压撑杆 #1",
+  "group": "case",
+  "material": "ZL114A 铸铝 (A357-T6)",
+  "mass_kg": 0.93943764483006,
+  "bodies": 1
+ },
+ "169": {
+  "name": "反推力导流叶栅框 #01",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.687236289767226,
+  "bodies": 1
+ },
+ "170": {
+  "name": "反推力导流叶栅框 #02",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.687236289767357,
+  "bodies": 1
+ },
+ "171": {
+  "name": "反推力导流叶栅框 #03",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.687236289767373,
+  "bodies": 1
+ },
+ "172": {
+  "name": "反推力导流叶栅框 #04",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.687236289767402,
+  "bodies": 1
+ },
+ "173": {
+  "name": "反推力导流叶栅框 #05",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.6872362897673,
+  "bodies": 1
+ },
+ "174": {
+  "name": "反推力导流叶栅框 #06",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.687236289767382,
+  "bodies": 1
+ },
+ "175": {
+  "name": "反推力导流叶栅框 #07",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.687236289767332,
+  "bodies": 1
+ },
+ "176": {
+  "name": "反推力导流叶栅框 #08",
+  "group": "case",
+  "material": "T800/环氧 准各向同性层合板",
+  "mass_kg": 14.68723628976733,
+  "bodies": 1
+ },
+ "177": {
+  "name": "反推液压作动活塞杆 #1",
+  "group": "case",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 1.7482080560627116,
+  "bodies": 1
+ },
+ "178": {
+  "name": "反推外涵阻流门 #01",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 9.022320210578025,
+  "bodies": 1
+ },
+ "179": {
+  "name": "外涵尾缘锯齿瓣 #01",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 1.4737785309623712,
+  "bodies": 1
+ },
+ "180": {
+  "name": "低压压气机机匣 S1",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 23.747220454038583,
+  "bodies": 1
+ },
+ "181": {
+  "name": "低压压气机机匣 S2",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 11.786947289372813,
+  "bodies": 1
+ },
+ "182": {
+  "name": "低压压气机机匣 S3",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 21.07483896714979,
+  "bodies": 1
+ },
+ "183": {
+  "name": "低压压气机机匣 S4",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 15.275561899911263,
+  "bodies": 1
+ },
+ "184": {
+  "name": "低压压气机机匣 S5",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 4.924765176048817,
+  "bodies": 1
+ },
+ "185": {
+  "name": "高压压气机前机匣 S1",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 21.353164477777636,
+  "bodies": 1
+ },
+ "186": {
+  "name": "高压压气机前机匣 S2",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 10.624111489723159,
+  "bodies": 1
+ },
+ "187": {
+  "name": "高压压气机前机匣 S3",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 18.352033689718926,
+  "bodies": 1
+ },
+ "188": {
+  "name": "高压压气机前机匣 S4",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 13.326943999352316,
+  "bodies": 1
+ },
+ "189": {
+  "name": "高压压气机前机匣 S5",
+  "group": "case",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 4.349787718668754,
+  "bodies": 1
+ },
+ "190": {
+  "name": "高压压气机后机匣 S1",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 32.40435937538057,
+  "bodies": 1
+ },
+ "191": {
+  "name": "高压压气机后机匣 S2",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 15.390183048443653,
+  "bodies": 1
+ },
+ "192": {
+  "name": "高压压气机后机匣 S3",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 28.32681917287001,
+  "bodies": 1
+ },
+ "193": {
+  "name": "高压压气机后机匣 S4",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 20.295865307372477,
+  "bodies": 1
+ },
+ "194": {
+  "name": "高压压气机后机匣 S5",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 6.841082022397635,
+  "bodies": 1
+ },
+ "195": {
+  "name": "燃烧室承压外机匣 S1",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 35.32217558676362,
+  "bodies": 1
+ },
+ "196": {
+  "name": "燃烧室承压外机匣 S2",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 17.540423936129745,
+  "bodies": 1
+ },
+ "197": {
+  "name": "燃烧室承压外机匣 S3",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 30.867868426247732,
+  "bodies": 1
+ },
+ "198": {
+  "name": "燃烧室承压外机匣 S4",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 21.95928759614611,
+  "bodies": 1
+ },
+ "199": {
+  "name": "燃烧室承压外机匣 S5",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 7.413281900501222,
+  "bodies": 1
+ },
+ "200": {
+  "name": "高压涡轮主动间隙机匣 S1",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 30.59827925595105,
+  "bodies": 1
+ },
+ "201": {
+  "name": "高压涡轮主动间隙机匣 S2",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 15.235251864691584,
+  "bodies": 1
+ },
+ "202": {
+  "name": "高压涡轮主动间隙机匣 S3",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 26.728068511864766,
+  "bodies": 1
+ },
+ "203": {
+  "name": "高压涡轮主动间隙机匣 S4",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 19.105462063683785,
+  "bodies": 1
+ },
+ "204": {
+  "name": "高压涡轮主动间隙机匣 S5",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 6.334810867804376,
+  "bodies": 1
+ },
+ "205": {
+  "name": "低压涡轮锥形机匣 S1",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 62.71629666230756,
+  "bodies": 1
+ },
+ "206": {
+  "name": "低压涡轮锥形机匣 S2",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 31.612113615060412,
+  "bodies": 1
+ },
+ "207": {
+  "name": "低压涡轮锥形机匣 S3",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 55.482981635609185,
+  "bodies": 1
+ },
+ "208": {
+  "name": "低压涡轮锥形机匣 S4",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 39.65063757909051,
+  "bodies": 1
+ },
+ "209": {
+  "name": "低压涡轮锥形机匣 S5",
+  "group": "case",
+  "material": "GH4169 (Inconel 718) 时效",
+  "mass_kg": 13.125673754534603,
+  "bodies": 1
+ },
+ "210": {
+  "name": "航空发动机翼吊主挂架",
+  "group": "case",
+  "material": "7075-T6 铝合金",
+  "mass_kg": 420.1832005793004,
+  "bodies": 1
+ },
+ "211": {
+  "name": "弧形铸铝附件齿轮箱壳体 (AGB)",
+  "group": "pipe",
+  "material": "ZL114A 铸铝 (A357-T6)",
+  "mass_kg": 65.44592140714929,
+  "bodies": 1
+ },
+ "212": {
+  "name": "旋转径向动力传动轴 (RDS)",
+  "group": "pipe",
+  "material": "Cr4Mo4V (M50) 轴承钢",
+  "mass_kg": 8.652561043931348,
+  "bodies": 1
+ },
+ "213": {
+  "name": "集成驱动发电机 (IDG)",
+  "group": "pipe",
+  "material": "ZL114A 铸铝 (A357-T6)",
+  "mass_kg": 22.115589101224238,
+  "bodies": 1
+ },
+ "214": {
+  "name": "空气涡轮起动机 (ATS)",
+  "group": "pipe",
+  "material": "ZL114A 铸铝 (A357-T6)",
+  "mass_kg": 15.073765856879826,
+  "bodies": 1
+ },
+ "215": {
+  "name": "高压燃油泵与计量单元 (HMU)",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 27.98931576583667,
+  "bodies": 1
+ },
+ "216": {
+  "name": "双联滑油供回油泵",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 17.60452851394682,
+  "bodies": 1
+ },
+ "217": {
+  "name": "钛合金滑油箱总成",
+  "group": "pipe",
+  "material": "TC4 (Ti-6Al-4V) 固溶时效",
+  "mass_kg": 49.78730931113474,
+  "bodies": 1
+ },
+ "218": {
+  "name": "FADEC 双通道全权限数字控制器",
+  "group": "pipe",
+  "material": "ZL114A 铸铝 (A357-T6)",
+  "mass_kg": 13.185738705175348,
+  "bodies": 1
+ },
+ "219": {
+  "name": "五级防冰引气波纹总管",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 30.011010859530288,
+  "bodies": 1
+ },
+ "220": {
+  "name": "九级环控高压引气总管",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 30.0118060748,
+  "bodies": 1
+ },
+ "221": {
+  "name": "高压燃油输送硬管 #01",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 2.1755574607617243,
+  "bodies": 1
+ },
+ "222": {
+  "name": "不锈钢双耳管夹 #1",
+  "group": "pipe",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 0.07535818548813732,
+  "bodies": 1
+ },
+ "223": {
+  "name": "轴承腔滑油供油管 #02",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 4.082823215778491,
+  "bodies": 1
+ },
+ "224": {
+  "name": "VSV 液压控制压力管 #03",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 6.659968704403911,
+  "bodies": 1
+ },
+ "225": {
+  "name": "滑油回油散热管路 #04",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 2.1965151411828616,
+  "bodies": 1
+ },
+ "226": {
+  "name": "FADEC 热电偶传感线束 #05",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 4.045909758906045,
+  "bodies": 1
+ },
+ "227": {
+  "name": "高压燃油输送硬管 #06",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 6.686883559488821,
+  "bodies": 1
+ },
+ "228": {
+  "name": "轴承腔滑油供油管 #07",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 2.1806144338523397,
+  "bodies": 1
+ },
+ "229": {
+  "name": "VSV 液压控制压力管 #08",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 4.040231089140756,
+  "bodies": 1
+ },
+ "230": {
+  "name": "滑油回油散热管路 #09",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 6.697942318599879,
+  "bodies": 1
+ },
+ "231": {
+  "name": "FADEC 热电偶传感线束 #10",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 2.2090552351422637,
+  "bodies": 1
+ },
+ "232": {
+  "name": "高压燃油输送硬管 #11",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 4.045573053693206,
+  "bodies": 1
+ },
+ "233": {
+  "name": "轴承腔滑油供油管 #12",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 6.73181573104595,
+  "bodies": 1
+ },
+ "234": {
+  "name": "VSV 液压控制压力管 #13",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 2.1756540298114633,
+  "bodies": 1
+ },
+ "235": {
+  "name": "滑油回油散热管路 #14",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 4.082330706165064,
+  "bodies": 1
+ },
+ "236": {
+  "name": "FADEC 热电偶传感线束 #15",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 6.6584723613008805,
+  "bodies": 1
+ },
+ "237": {
+  "name": "高压燃油输送硬管 #16",
+  "group": "pipe",
+  "material": "1Cr18Ni9Ti (AISI 321) 镀铬",
+  "mass_kg": 2.1967719900279197,
+  "bodies": 1
+ },
+ "238": {
+  "name": "法兰六角紧固螺栓 F1-01",
+  "group": "case",
+  "material": "40CrNiMoA (AISI 4340) 调质",
+  "mass_kg": 0.08434897257434486,
+  "bodies": 1
+ }
+}

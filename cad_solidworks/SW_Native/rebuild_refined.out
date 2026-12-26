@@ -1,0 +1,253 @@
+=== building 239 parts ===
+[000] 风扇防冰整流鼻锥                     leaves 1/1  bbox err 0.0%  detail-miss 0  2.2s
+[001] 鼻锥紧固法兰螺栓 #01                 leaves 4/4  bbox err 0.0%  detail-miss 0  4.5s
+[002] 整体钛合金风扇轮盘                    leaves 1/1  bbox err 0.1%  detail-miss 0  2.8s
+[003] 风扇前燕尾锁紧压环                    leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[004] 风扇盘后增压锥鼓                     leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[005] 碳纤钛包边宽弦风扇叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 0  15.8s
+[006] 外涵出口整流导叶 #01                 leaves 3/3  bbox err 0.2%  detail-miss 0  10.4s
+[007] 内外涵分流鼻环 S1                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.1s
+[008] 内外涵分流鼻环 S2                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[009] 内外涵分流鼻环 S3                   leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[010] 内外涵分流鼻环 S4                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[011] 内外涵分流鼻环 S5                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[012] 中介机匣承力支板 #01                 leaves 3/3  bbox err 4.0%  detail-miss 0  7.4s
+[013] LPC 进口导叶 #01                 leaves 3/3  bbox err 0.5%  detail-miss 0  9.0s
+[014] LPC 第1级带篦齿转子盘                leaves 1/1  bbox err 0.0%  detail-miss 0  2.8s
+[015] LPC 第1级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 0  9.8s
+[016] LPC 第1级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 0  8.6s
+[017] LPC 第2级带篦齿转子盘                leaves 1/1  bbox err 0.0%  detail-miss 0  2.8s
+[018] LPC 第2级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 0  9.8s
+[019] LPC 第2级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 0  8.6s
+[020] LPC 第3级带篦齿转子盘                leaves 1/1  bbox err 0.0%  detail-miss 0  2.9s
+[021] LPC 第3级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 0  9.7s
+[022] LPC 第3级静子叶片 #01              leaves 3/3  bbox err 0.3%  detail-miss 0  8.6s
+[023] HPC 第1级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.3s
+[024] HPC 第1级转子叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 0  8.6s
+[025] HPC 第1级可变静子叶片 #01            leaves 2/2  bbox err 0.4%  detail-miss 0  8.3s
+[026] VSV 第1级联动钢环                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.1s
+[027] VSV 调节摇臂 S1-01               leaves 3/3  bbox err 0.7%  detail-miss 0  3.5s
+[028] HPC 第2级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.3s
+[029] HPC 第2级转子叶片 #01              leaves 3/3  bbox err 0.9%  detail-miss 0  8.9s
+[030] HPC 第2级可变静子叶片 #01            leaves 2/2  bbox err 0.4%  detail-miss 0  8.3s
+[031] VSV 第2级联动钢环                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.1s
+[032] HPC 第3级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.2s
+[033] HPC 第3级转子叶片 #01              leaves 3/3  bbox err 1.0%  detail-miss 0  8.9s
+[034] HPC 第3级可变静子叶片 #01            leaves 2/2  bbox err 0.4%  detail-miss 0  8.9s
+[035] VSV 第3级联动钢环                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[036] HPC 第4级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.3s
+[037] HPC 第4级转子叶片 #01              leaves 3/3  bbox err 1.2%  detail-miss 0  9.4s
+[038] HPC 第4级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 0  9.2s
+[039] HPC 第5级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.3s
+[040] HPC 第5级转子叶片 #01              leaves 3/3  bbox err 1.5%  detail-miss 0  9.5s
+[041] HPC 第5级静子叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 0  9.2s
+[042] HPC 第6级转子轮盘                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.1s
+[043] HPC 第6级转子叶片 #01              leaves 3/3  bbox err 1.8%  detail-miss 0  9.7s
+[044] HPC 第6级静子叶片 #01              leaves 3/3  bbox err 0.5%  detail-miss 0  9.3s
+[045] VSV 液压伺服作动筒 #1               leaves 8/8  bbox err 0.0%  detail-miss 0  4.3s
+[046] 燃烧室外环火焰筒 S1                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.1s
+[047] 燃烧室外环火焰筒 S2                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[048] 燃烧室外环火焰筒 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[049] 燃烧室外环火焰筒 S4                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[050] 燃烧室外环火焰筒 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[051] 燃烧室内环火焰筒 S1                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[052] 燃烧室内环火焰筒 S2                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[053] 燃烧室内环火焰筒 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[054] 燃烧室内环火焰筒 S4                  leaves 1/1  bbox err 0.1%  detail-miss 0  1.9s
+[055] 燃烧室内环火焰筒 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.1s
+[056] 火焰筒头部隔热穹顶 S1                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[057] 火焰筒头部隔热穹顶 S2                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[058] 火焰筒头部隔热穹顶 S3                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.9s
+[059] 火焰筒头部隔热穹顶 S4                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[060] 火焰筒头部隔热穹顶 S5                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[061] 陶瓷热障隔热瓦 #01                  leaves 1/1  bbox err 1.0%  detail-miss 0  2.2s
+[062] 主油路环形分配总管                    leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[063] 副油路环形分配总管                    leaves 1/1  bbox err 0.0%  detail-miss 0  2.0s
+[064] 燃烧室头部旋流器 #01                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.1s
+[065] 高压雾化喷油嘴 #01                  leaves 5/5  bbox err 0.3%  detail-miss 0  5.7s
+[066] 喷油嘴法兰螺栓 #01-1                leaves 4/4  bbox err 0.0%  detail-miss 0  4.6s
+[067] 喷油嘴供油支路 1                    leaves 3/3  bbox err 1.5%  detail-miss 0  3.4s
+[068] 高能电嘴点火器 #1                   leaves 3/3  bbox err 0.3%  detail-miss 0  3.6s
+[069] HPT 第1级导向叶片 #01              leaves 3/3  bbox err 1.3%  detail-miss 0  10.7s
+[070] HPT 第1级粉末合金涡轮盘               leaves 1/1  bbox err 0.0%  detail-miss 0  3.3s
+[071] HPT 第1级带冠单晶叶片 #01            leaves 6/6  bbox err 1.5%  detail-miss 0  13.7s
+[072] HPT 第2级导向叶片 #01              leaves 3/3  bbox err 1.1%  detail-miss 0  10.8s
+[073] HPT 第2级粉末合金涡轮盘               leaves 1/1  bbox err 0.0%  detail-miss 0  2.9s
+[074] HPT 第2级带冠单晶叶片 #01            leaves 6/6  bbox err 1.4%  detail-miss 0  13.8s
+[075] HPT 盘间穿心螺栓 #01               leaves 4/4  bbox err 0.0%  detail-miss 0  4.6s
+[076] LPT 第1级导向叶片 #01              leaves 3/3  bbox err 0.8%  detail-miss 0  9.9s
+[077] LPT 第1级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  3.1s
+[078] LPT 第1级带冠涡轮叶片 #01            leaves 6/6  bbox err 1.2%  detail-miss 0  13.9s
+[079] LPT 第2级导向叶片 #01              leaves 3/3  bbox err 0.6%  detail-miss 0  10.0s
+[080] LPT 第2级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  3.1s
+[081] LPT 第2级带冠涡轮叶片 #01            leaves 6/6  bbox err 1.1%  detail-miss 0  13.8s
+[082] LPT 第3级导向叶片 #01              leaves 3/3  bbox err 0.5%  detail-miss 0  10.2s
+[083] LPT 第3级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  3.5s
+[084] LPT 第3级带冠涡轮叶片 #01            leaves 6/6  bbox err 0.9%  detail-miss 0  13.9s
+[085] LPT 第4级导向叶片 #01              leaves 3/3  bbox err 0.4%  detail-miss 0  10.6s
+[086] LPT 第4级涡轮盘                   leaves 1/1  bbox err 0.0%  detail-miss 0  3.2s
+[087] LPT 第4级带冠涡轮叶片 #01            leaves 6/6  bbox err 0.9%  detail-miss 0  13.7s
+[088] 涡轮后承力机匣内毂                    leaves 1/1  bbox err 0.1%  detail-miss 0  2.0s
+[089] TRF 排气承力支板 #01               leaves 3/3  bbox err 2.9%  detail-miss 0  7.9s
+[090] 贯通式低压转子主轴 (LP Shaft)         leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[091] 风扇端 24 齿渐开线花键套               leaves 25/25  bbox err 0.0%  detail-miss 0  21.4s
+[092] 低压涡轮端渐开线花键套                  leaves 25/25  bbox err 0.0%  detail-miss 0  21.5s
+[093] 风扇主轴防松锁紧大圆螺母                 leaves 13/13  bbox err 0.0%  detail-miss 0  11.1s
+[094] 大直径空心高压主轴 (HP Shaft)         leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[095] 高压轴 24 齿主动锥齿轮                leaves 25/25  bbox err 0.5%  detail-miss 0  21.7s
+[096] 径向传动上从动锥齿轮                   leaves 21/21  bbox err 0.3%  detail-miss 0  17.3s
+[097] 轴承腔四刃迷宫气封环 #1                leaves 1/1  bbox err 2.4%  detail-miss 0  3.0s
+[098] 轴承腔四刃迷宫气封环 #2                leaves 1/1  bbox err 2.4%  detail-miss 0  2.3s
+[099] 轴承腔四刃迷宫气封环 #3                leaves 1/1  bbox err 1.5%  detail-miss 0  2.6s
+[100] 轴承腔四刃迷宫气封环 #4                leaves 1/1  bbox err 1.5%  detail-miss 0  2.6s
+[101] 轴承腔四刃迷宫气封环 #5                leaves 1/1  bbox err 1.5%  detail-miss 0  2.5s
+[102] 轴承腔四刃迷宫气封环 #6                leaves 1/1  bbox err 2.3%  detail-miss 0  2.5s
+[103] 前轴承腔圆锥支承壳 S1                 leaves 1/1  bbox err 0.3%  detail-miss 0  2.6s
+[104] 前轴承腔圆锥支承壳 S2                 leaves 1/1  bbox err 0.3%  detail-miss 0  3.2s
+[105] 前轴承腔圆锥支承壳 S3                 leaves 1/1  bbox err 0.3%  detail-miss 0  2.5s
+[106] 前轴承腔圆锥支承壳 S4                 leaves 1/1  bbox err 0.3%  detail-miss 0  2.4s
+[107] 前轴承腔圆锥支承壳 S5                 leaves 1/1  bbox err 0.3%  detail-miss 0  2.6s
+[108] 高压前轴承支承座锥 S1                 leaves 1/1  bbox err 0.4%  detail-miss 0  2.6s
+[109] 高压前轴承支承座锥 S2                 leaves 1/1  bbox err 0.7%  detail-miss 0  2.4s
+[110] 高压前轴承支承座锥 S3                 leaves 1/1  bbox err 0.5%  detail-miss 0  2.4s
+[111] 高压前轴承支承座锥 S4                 leaves 1/1  bbox err 0.6%  detail-miss 0  2.4s
+[112] 高压前轴承支承座锥 S5                 leaves 1/1  bbox err 0.7%  detail-miss 0  2.4s
+[113] #1 风扇主推力球轴承 · 内圈             leaves 1/1  bbox err 0.5%  detail-miss 0  2.5s
+[114] #1 风扇主推力球轴承 · 外圈             leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[115] #1 风扇主推力球轴承 · 黄铜实体保持架        leaves 16/16  bbox err 0.0%  detail-miss 0  13.4s
+[116] #1 风扇主推力球轴承 · 钢珠 #01         leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[117] #1 风扇主推力球轴承 · 滑油喷射润滑嘴        leaves 2/2  bbox err 0.8%  detail-miss 0  3.1s
+[118] #2 低压前滚柱轴承 · 内圈              leaves 1/1  bbox err 0.5%  detail-miss 0  2.4s
+[119] #2 低压前滚柱轴承 · 外圈              leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[120] #2 低压前滚柱轴承 · 黄铜实体保持架         leaves 16/16  bbox err 0.0%  detail-miss 0  14.1s
+[121] #2 低压前滚柱轴承 · 滚子 #01          leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[122] #3 高压前推力球轴承 · 内圈             leaves 1/1  bbox err 0.3%  detail-miss 0  2.4s
+[123] #3 高压前推力球轴承 · 外圈             leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[124] #3 高压前推力球轴承 · 黄铜实体保持架        leaves 16/16  bbox err 0.0%  detail-miss 0  13.1s
+[125] #4 高压后滚柱轴承 · 内圈              leaves 1/1  bbox err 0.3%  detail-miss 0  2.3s
+[126] #4 高压后滚柱轴承 · 外圈              leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[127] #4 高压后滚柱轴承 · 黄铜实体保持架         leaves 16/16  bbox err 0.0%  detail-miss 0  13.9s
+[128] #5 低压后滚柱轴承 · 内圈              leaves 1/1  bbox err 0.5%  detail-miss 0  2.2s
+[129] #5 低压后滚柱轴承 · 外圈              leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[130] #5 低压后滚柱轴承 · 黄铜实体保持架         leaves 16/16  bbox err 0.0%  detail-miss 0  13.6s
+[131] 16瓣波瓣混合器扇段 S1                leaves 1/1  bbox err 1.2%  detail-miss 0  10.0s
+[132] 16瓣波瓣混合器扇段 S2                leaves 1/1  bbox err 1.9%  detail-miss 0  8.4s
+[133] 16瓣波瓣混合器扇段 S3                leaves 1/1  bbox err 0.9%  detail-miss 0  9.8s
+[134] 16瓣波瓣混合器扇段 S4                leaves 1/1  bbox err 1.3%  detail-miss 0  8.6s
+[135] 16瓣波瓣混合器扇段 S5                leaves 1/1  bbox err 0.0%  detail-miss 0  8.1s
+[136] 核心尾喷管收敛段 S1                  leaves 1/1  bbox err 0.2%  detail-miss 0  2.4s
+[137] 核心尾喷管收敛段 S2                  leaves 1/1  bbox err 0.3%  detail-miss 0  2.3s
+[138] 核心尾喷管收敛段 S3                  leaves 1/1  bbox err 0.2%  detail-miss 0  2.4s
+[139] 核心尾喷管收敛段 S4                  leaves 1/1  bbox err 0.3%  detail-miss 0  2.3s
+[140] 核心尾喷管收敛段 S5                  leaves 1/1  bbox err 0.3%  detail-miss 0  2.4s
+[141] 核心降噪锯齿瓣 #01                  leaves 1/1  bbox err 5.1%  detail-miss 0  8.2s
+[142] 耐高温中心排气尾锥                    leaves 1/1  bbox err 0.0%  detail-miss 0  2.7s
+[143] 钛铬防冰进气道唇口 S1                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[144] 钛铬防冰进气道唇口 S2                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[145] 钛铬防冰进气道唇口 S3                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[146] 钛铬防冰进气道唇口 S4                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[147] 钛铬防冰进气道唇口 S5                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[148] 前风扇蜂窝吸音衬层 S1                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[149] 前风扇蜂窝吸音衬层 S2                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[150] 前风扇蜂窝吸音衬层 S3                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.5s
+[151] 前风扇蜂窝吸音衬层 S4                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[152] 前风扇蜂窝吸音衬层 S5                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[153] 前风扇铰链短舱门 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.0s
+[154] 前风扇铰链短舱门 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.7s
+[155] 前风扇铰链短舱门 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.5s
+[156] 前风扇铰链短舱门 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[157] 前风扇铰链短舱门 S5                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.6s
+[158] 中前段外涵固定罩 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[159] 中前段外涵固定罩 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[160] 中前段外涵固定罩 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.3s
+[161] 中前段外涵固定罩 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[162] 中前段外涵固定罩 S5                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[163] 反推力平移外滑罩 (Translating Cowl) S1 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[164] 反推力平移外滑罩 (Translating Cowl) S2 leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[165] 反推力平移外滑罩 (Translating Cowl) S3 leaves 1/1  bbox err 0.1%  detail-miss 0  2.5s
+[166] 反推力平移外滑罩 (Translating Cowl) S4 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[167] 反推力平移外滑罩 (Translating Cowl) S5 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[168] 机务开舱液压撑杆 #1                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[169] 反推力导流叶栅框 #01                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.6s
+[170] 反推力导流叶栅框 #02                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.3s
+[171] 反推力导流叶栅框 #03                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.6s
+[172] 反推力导流叶栅框 #04                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[173] 反推力导流叶栅框 #05                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[174] 反推力导流叶栅框 #06                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.3s
+[175] 反推力导流叶栅框 #07                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.2s
+[176] 反推力导流叶栅框 #08                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.3s
+[177] 反推液压作动活塞杆 #1                 leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[178] 反推外涵阻流门 #01                  leaves 4/4  bbox err 0.1%  detail-miss 0  4.3s
+[179] 外涵尾缘锯齿瓣 #01                  leaves 1/1  bbox err 6.7%  detail-miss 0  8.4s
+[180] 低压压气机机匣 S1                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[181] 低压压气机机匣 S2                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[182] 低压压气机机匣 S3                   leaves 1/1  bbox err 0.1%  detail-miss 0  2.3s
+[183] 低压压气机机匣 S4                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[184] 低压压气机机匣 S5                   leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[185] 高压压气机前机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[186] 高压压气机前机匣 S2                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.5s
+[187] 高压压气机前机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.3s
+[188] 高压压气机前机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.8s
+[189] 高压压气机前机匣 S5                  leaves 1/1  bbox err 0.2%  detail-miss 0  2.4s
+[190] 高压压气机后机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[191] 高压压气机后机匣 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  3.0s
+[192] 高压压气机后机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.5s
+[193] 高压压气机后机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[194] 高压压气机后机匣 S5                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[195] 燃烧室承压外机匣 S1                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[196] 燃烧室承压外机匣 S2                  leaves 1/1  bbox err 0.5%  detail-miss 0  2.7s
+[197] 燃烧室承压外机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[198] 燃烧室承压外机匣 S4                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.6s
+[199] 燃烧室承压外机匣 S5                  leaves 1/1  bbox err 0.8%  detail-miss 0  2.6s
+[200] 高压涡轮主动间隙机匣 S1                leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[201] 高压涡轮主动间隙机匣 S2                leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[202] 高压涡轮主动间隙机匣 S3                leaves 1/1  bbox err 0.1%  detail-miss 0  2.6s
+[203] 高压涡轮主动间隙机匣 S4                leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[204] 高压涡轮主动间隙机匣 S5                leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[205] 低压涡轮锥形机匣 S1                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.5s
+[206] 低压涡轮锥形机匣 S2                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.4s
+[207] 低压涡轮锥形机匣 S3                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[208] 低压涡轮锥形机匣 S4                  leaves 1/1  bbox err 0.0%  detail-miss 0  2.3s
+[209] 低压涡轮锥形机匣 S5                  leaves 1/1  bbox err 0.1%  detail-miss 0  2.4s
+[210] 航空发动机翼吊主挂架                   leaves 3/3  bbox err 0.7%  detail-miss 0  4.4s
+[211] 弧形铸铝附件齿轮箱壳体 (AGB)            leaves 18/18  bbox err 0.2%  detail-miss 0  17.9s
+[212] 旋转径向动力传动轴 (RDS)              leaves 20/20  bbox err 0.2%  detail-miss 0  16.7s
+[213] 集成驱动发电机 (IDG)                leaves 12/12  bbox err 0.0%  detail-miss 0  7.4s
+[214] 空气涡轮起动机 (ATS)                leaves 9/9  bbox err 0.0%  detail-miss 0  5.4s
+[215] 高压燃油泵与计量单元 (HMU)             leaves 7/7  bbox err 0.0%  detail-miss 0  4.3s
+[216] 双联滑油供回油泵                     leaves 6/6  bbox err 0.0%  detail-miss 0  4.1s
+[217] 钛合金滑油箱总成                     leaves 5/5  bbox err 0.0%  detail-miss 0  3.9s
+[218] FADEC 双通道全权限数字控制器            leaves 15/15  bbox err 0.0%  detail-miss 0  11.8s
+[219] 五级防冰引气波纹总管                   leaves 1/1  bbox err 0.0%  detail-miss 0  1.9s
+[220] 九级环控高压引气总管                   leaves 1/1  bbox err 0.0%  detail-miss 0  1.8s
+[221] 高压燃油输送硬管 #01                 leaves 1/1  bbox err 0.6%  detail-miss 0  1.7s
+[222] 不锈钢双耳管夹 #1                   leaves 3/3  bbox err 0.0%  detail-miss 0  4.2s
+[223] 轴承腔滑油供油管 #02                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[224] VSV 液压控制压力管 #03              leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[225] 滑油回油散热管路 #04                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.7s
+[226] FADEC 热电偶传感线束 #05            leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[227] 高压燃油输送硬管 #06                 leaves 1/1  bbox err 0.0%  detail-miss 0  1.8s
+[228] 轴承腔滑油供油管 #07                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[229] VSV 液压控制压力管 #08              leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[230] 滑油回油散热管路 #09                 leaves 1/1  bbox err 0.4%  detail-miss 0  1.9s
+[231] FADEC 热电偶传感线束 #10            leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[232] 高压燃油输送硬管 #11                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.7s
+[233] 轴承腔滑油供油管 #12                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[234] VSV 液压控制压力管 #13              leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[235] 滑油回油散热管路 #14                 leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[236] FADEC 热电偶传感线束 #15            leaves 1/1  bbox err 0.1%  detail-miss 0  1.8s
+[237] 高压燃油输送硬管 #16                 leaves 1/1  bbox err 0.1%  detail-miss 0  2.1s
+[238] 法兰六角紧固螺栓 F1-01               leaves 4/4  bbox err 0.0%  detail-miss 0  5.2s
+parts done: 236/239 clean; issues: [12, 141, 179]
+subassembly MOD-01 91 comps, save err 0, 33s
+subassembly MOD-02 205 comps, save err 0, 6s
+subassembly MOD-03 527 comps, save err 0, 17s
+subassembly MOD-04 145 comps, save err 0, 5s
+subassembly MOD-05 134 comps, save err 0, 5s
+subassembly MOD-06 281 comps, save err 0, 8s
+subassembly MOD-07 113 comps, save err 0, 7s
+subassembly MOD-08 29 comps, save err 0, 3s
+subassembly MOD-09 306 comps, save err 0, 11s
+subassembly MOD-10 58 comps, save err 0, 4s
+top assembly: 10 sub-assemblies, save err 0
+total 1254s

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>AEROLAB · 涡扇发动机 3D 拆解与运行仿真</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--ink:#1c2733;--sub:#6a7a8a;--line:rgba(30,60,90,.14);--acc:#0a7cff;--acc2:#ff7a1a;--card:rgba(255,255,255,.82)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden;color:var(--ink);font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:13px;background:#e9eef4}
+#bg{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 38%,#ffffff 0%,#eef2f7 48%,#d5dde7 100%)}
+#bg:after{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.35;mask-image:radial-gradient(ellipse at 50% 45%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 45%,#000 20%,transparent 75%)}
+canvas#gl{position:fixed;inset:0;display:block;outline:none}
+.card{position:fixed;z-index:10;background:var(--card);border:1px solid rgba(255,255,255,.9);box-shadow:0 8px 30px rgba(30,60,100,.14),0 1px 0 rgba(255,255,255,.8) inset;border-radius:14px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+#top{top:14px;left:16px;right:16px;height:52px;display:flex;align-items:center;gap:18px;padding:0 18px}
+#logo{font-weight:800;font-size:19px;letter-spacing:5px;color:#0d2a47}
+#logo i{color:var(--acc);font-style:normal}
+#top .t{color:var(--sub)}
+#top .sp{flex:1}
+.chip{padding:5px 12px;border-radius:20px;background:#eaf3ff;color:#0a64d0;font-weight:600}
+#left{top:80px;left:16px;width:262px;bottom:104px;padding:12px 10px;overflow:auto}
+h3{font-size:11px;letter-spacing:2px;color:var(--sub);margin:2px 8px 8px;font-weight:700}
+.g{border-radius:9px;margin-bottom:2px}
+.gh{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:9px;cursor:pointer;font-weight:600}
+.gh:hover{background:#eef4fb}
+.g.on>.gh{background:#e3efff;color:#0a64d0}
+.gh i{width:11px;height:11px;border-radius:50%;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(0,0,0,.12)}
+.gh em{margin-left:auto;font-style:normal;color:var(--sub);font-weight:500;font-size:12px}
+.subs{display:none;padding:2px 0 6px 28px}
+.g.open .subs{display:block}
+.s{padding:4px 8px;border-radius:6px;cursor:pointer;color:#47586a;display:flex;font-size:12px}
+.s:hover{background:#eef4fb}.s.on{background:#fff1e4;color:#c25800}
+.s em{margin-left:auto;font-style:normal;color:#9aa8b6}
+#right{top:80px;right:16px;width:300px;padding:16px;max-height:calc(100% - 200px);overflow:auto}
+#info .t{font-size:17px;font-weight:700;margin:2px 0 4px}
+#info .tag{display:inline-block;background:#eaf3ff;color:#0a64d0;padding:2px 9px;border-radius:12px;font-size:11px;font-weight:600}
+#info .k{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line);color:var(--sub)}
+#info .k b{color:var(--ink);font-weight:600;text-align:right}
+#info p{line-height:1.75;color:#4a5b6c;margin-top:10px}
+#stats{right:16px;bottom:104px;width:300px;padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+#stats div span{display:block;font-size:11px;color:var(--sub)}
+#stats div b{font-size:19px;font-weight:700}
+#stats div u{font-size:11px;text-decoration:none;color:var(--sub);margin-left:3px}
+#dock{left:16px;right:16px;bottom:16px;height:74px;display:flex;align-items:center;gap:10px;padding:0 16px;overflow:hidden}
+button{font:inherit;background:#fff;color:#27384a;border:1px solid #d3dce6;border-radius:9px;padding:9px 13px;cursor:pointer;white-space:nowrap;font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.05);transition:.15s}
+button:hover{border-color:var(--acc);color:var(--acc)}
+button.on{background:var(--acc);color:#fff;border-color:var(--acc);box-shadow:0 4px 12px rgba(10,124,255,.35)}
+button.pri{background:#0d2a47;color:#fff;border-color:#0d2a47}
+.vsep{width:1px;height:34px;background:var(--line);margin:0 4px}
+.sl{display:flex;flex-direction:column;gap:5px;min-width:170px}
+.sl label{display:flex;justify-content:space-between;font-size:11px;color:var(--sub)}
+.sl label b{color:var(--ink)}
+input[type=range]{width:100%;accent-color:var(--acc)}
+.gauge{min-width:98px}
+.gauge label{font-size:11px;color:var(--sub);display:block}
+.gauge b{font-size:21px;font-weight:700}
+.gauge .bar{height:5px;background:#dfe7f0;border-radius:3px;overflow:hidden;margin-top:3px}
+.gauge .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#0a7cff,#ffb020,#ff5a2a)}
+#labels{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.lb{position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;transition:opacity .25s}
+.lb span{background:#fff;border:1px solid #cfd9e5;border-radius:14px;padding:3px 10px;font-size:11.5px;font-weight:700;color:#17324d;box-shadow:0 3px 10px rgba(30,60,100,.16);white-space:nowrap}
+.lb:after{content:"";width:1px;height:34px;background:linear-gradient(#7aa6d6,transparent)}
+.lb:before{content:"";order:2;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-top:-3px;box-shadow:0 0 0 3px rgba(10,124,255,.25)}
+.lb:after{order:1}
+#tip{position:fixed;z-index:20;pointer-events:none;background:#0d2a47;color:#fff;padding:5px 10px;border-radius:8px;font-size:12px;display:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#hint{position:fixed;z-index:6;left:50%;bottom:98px;transform:translateX(-50%);font-size:12px;color:var(--sub);background:rgba(255,255,255,.7);padding:4px 14px;border-radius:14px}
+#load{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:#eef2f7;font-size:15px;letter-spacing:3px;color:#0d2a47;transition:opacity .5s}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<canvas id="gl"></canvas>
+<div id="labels"></div>
+<div id="top" class="card"><div id="logo">AERO<i>LAB</i></div><div class="t">涡扇发动机 · 3D 拆解与运行仿真</div><div class="sp"></div><div class="chip" id="cnt"></div></div>
+<div id="left" class="card"><h3>子系统清单</h3><div id="list"></div></div>
+<div id="right" class="card"><h3>部件信息</h3><div id="info"></div></div>
+<div id="stats" class="card">
+ <div><span>净推力</span><b id="sT">0</b><u>kN</u></div>
+ <div><span>涡轮前温度</span><b id="sE">0</b><u>℃</u></div>
+ <div><span>总压比</span><b id="sP">0</b><u>:1</u></div>
+ <div><span>空气流量</span><b id="sF">0</b><u>kg/s</u></div>
+</div>
+<div id="hint">拖动旋转 · 滚轮缩放 · 点击零件查看详情</div>
+<div id="dock" class="card">
+ <button id="bExp">爆炸视图</button>
+ <button id="bFlat">全零件平铺</button>
+ <button id="bAsm" class="pri">一键装配</button>
+ <div class="vsep"></div>
+ <button id="bCut">剖视</button>
+ <button id="bFlow" class="on">气流</button>
+ <button id="bLab" class="on">标注</button>
+ <button id="bRun" class="on">运转</button>
+ <button id="bRot">自动旋转</button>
+ <div class="vsep"></div>
+ <div class="sl"><label><span>油门推力</span><b id="thv">40%</b></label><input id="thr" type="range" min="0" max="100" value="40"></div>
+ <div class="gauge"><label>N1 低压转速</label><b id="n1">0</b>%<div class="bar"><i id="n1b"></i></div></div>
+ <div class="gauge"><label>N2 高压转速</label><b id="n2">0</b>%<div class="bar"><i id="n2b"></i></div></div>
+</div>
+<div id="tip"></div>
+<div id="load">AEROLAB · 正在装配 1,382 个零件…</div>
+<script>/*THREE*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
